@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=31">
   <script src="js/config.js?v=29"></script>
 </head>
 <body data-page="preliminary">
@@ -24,19 +24,23 @@
     <div class="card pr">
       <div class="prhead">
         <h3>Benchmark readouts</h3>
-        <span class="prmeta">45 adjudicated readouts · first disclosed 7 Nov to 8 Dec 2026</span>
         <a class="prlink" href="results.html">All readouts →</a>
       </div>
+      <ol class="tline">
+        <li><b>Oct 2026</b><span>Evidence dossiers built for the 5,809 benchmark trials</span></li>
+        <li><b>6 Nov</b><span>Forecasts locked</span></li>
+        <li><b>7 Nov to 8 Dec</b><span>45 readouts adjudicated under prespecified rules</span></li>
+      </ol>
       <div class="prtable">
         <table class="t">
-          <thead><tr><th>Method</th><th class="num">ROC AUC</th><th class="num">Accuracy</th>
+          <thead><tr><th>Method</th><th class="num">ROC AUC</th><th class="num">AP</th>
             <th class="num">Sensitivity</th><th class="num">Specificity</th></tr></thead>
           <tbody>
-            <tr><td class="name">GPT 5 reasoning expert</td><td class="num">0.642</td><td class="num">57.8%</td><td class="num">53.8% (14/26)</td><td class="num">63.2% (12/19)</td></tr>
-            <tr><td class="name">Claude Opus 5.5 reasoning expert</td><td class="num">0.780</td><td class="num">73.3%</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
-            <tr><td class="name">Claude Opus 5.5 zero shot</td><td class="num">0.809</td><td class="num">73.3%</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
-            <tr><td class="name">GPT 6.1 Sol zero shot</td><td class="num">0.784</td><td class="num">64.4%</td><td class="num">96.2% (25/26)</td><td class="num">21.1% (4/19)</td></tr>
-            <tr><td class="name">Claude Fable 5.2 reasoning expert</td><td class="num">0.830</td><td class="num">71.1%</td><td class="num">88.5% (23/26)</td><td class="num">47.4% (9/19)</td></tr>
+            <tr><td class="name">GPT 5 reasoning expert</td><td class="num">0.642</td><td class="num">0.720</td><td class="num">53.8% (14/26)</td><td class="num">63.2% (12/19)</td></tr>
+            <tr><td class="name">Claude Opus 5.5 reasoning expert</td><td class="num">0.780</td><td class="num">0.852</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
+            <tr><td class="name">Claude Opus 5.5 zero shot</td><td class="num">0.809</td><td class="num">0.859</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
+            <tr><td class="name">GPT 6.1 Sol zero shot</td><td class="num">0.784</td><td class="num">0.850</td><td class="num">96.2% (25/26)</td><td class="num">21.1% (4/19)</td></tr>
+            <tr><td class="name">Claude Fable 5.2 reasoning expert</td><td class="num">0.830</td><td class="num">0.892</td><td class="num">88.5% (23/26)</td><td class="num">47.4% (9/19)</td></tr>
           </tbody>
         </table>
       </div>
@@ -45,9 +49,13 @@
     <div class="card pr">
       <div class="prhead">
         <h3>Initial cohort</h3>
-        <span class="prmeta">69 adjudicated readouts</span>
         <a class="prlink" href="results.html">All readouts →</a>
       </div>
+      <ol class="tline">
+        <li><b>5 to 9 Jul 2026</b><span>Evidence dossiers built for the 694 pending trials</span></li>
+        <li><b>29 Jul</b><span>Forecasts of the reasoning expert recorded</span></li>
+        <li><b>30 Jul to 20 Oct</b><span>69 readouts adjudicated under prespecified rules</span></li>
+      </ol>
       <div class="prbody">
         <div class="prnums">
           <div class="prnum"><div class="v">0.819</div><div class="l">ROC AUC</div></div>
