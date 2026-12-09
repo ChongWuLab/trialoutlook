@@ -11,15 +11,18 @@ A prospective benchmark for clinical trial outcome forecasts.
   successes as failures.
 - **Prospective benchmark of 5,809 ongoing trials** of US listed companies, with forecasts recorded before outcome
   disclosure. The trial list is public; anyone can submit forecasts for the open trials (see the Contribute page).
-  The 470 trials whose outcome was first disclosed before 5 November 2026 are closed
-  (`downloads/trialoutlook_benchmark_closed_470_nct_ids.csv`); the other 5,339 are open
-  (`downloads/trialoutlook_benchmark_open_5339_nct_ids.csv`).
+  The 583 trials whose outcome had been disclosed by 8 December 2026 are closed
+  (`downloads/trialoutlook_benchmark_closed_583_nct_ids.csv`); the other 5,226 are open
+  (`downloads/trialoutlook_benchmark_open_5226_nct_ids.csv`).
+- **45 benchmark readouts** first disclosed from 7 November to 8 December 2026: 26 successes, 19 failures. ROC AUC on
+  these trials: GPT 5 reasoning expert 0.642, Claude Opus 5.5 reasoning expert 0.780, Claude Opus 5.5 zero shot 0.809,
+  GPT 6.1 Sol zero shot 0.784, Claude Fable 5.2 reasoning expert 0.830 (see the Preliminary results page).
 - **Prespecified adjudication**: trials are classified by whether the reported results satisfy the prespecified criteria
   for the primary endpoints; trials terminated before completion are failures unless attainment of the primary endpoint
   has been reported; everything else stays unresolved. Every label links its primary source.
 
-The site publishes the 69 adjudicated readouts with their evidence and the reasoning expert's recorded forecasts, and
-the benchmark trial list (NCT ID, company, phase, drug, drug targets and disease). Evidence dossiers, model inputs and the forecast values of the benchmark trials are not
+The site publishes the adjudicated readouts (the 45 benchmark readouts and the 69 of the initial cohort) with their
+evidence, and the benchmark trial list (NCT ID, company, phase, drug, drug targets and disease). Evidence dossiers, model inputs and the forecast values of the benchmark trials are not
 published.
 
 ## Repository layout
@@ -33,7 +36,7 @@ css/          styling
 js/config.js  deployment config: site name, domain, repo, paper (edit here only)
 js/           page logic
 data/         compact JSON consumed by the pages
-downloads/    the 69 adjudicated readouts (CSV), the benchmark trial list with status, and the NCT IDs of all,
+downloads/    the adjudicated readouts (CSV), the benchmark trial list with status, and the NCT IDs of all,
               closed and open benchmark trials (CSV)
 submissions/  accepted forecast CSVs, stored by the automatic check of the submission form
 .github/      submission issue form and the workflow that checks and stores submissions

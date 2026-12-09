@@ -389,3 +389,14 @@ ul.plain li:first-child { border-top: 0; }
   .prlink { margin-left: 0; }
   .prfig img { width: 720px; max-width: none; }
 }
+
+/* ---------- preliminary results table, ledger groups (8 Dec 2026) ---------- */
+.prtable { overflow-x: auto; }
+.prtable table.t td.name { white-space: normal; min-width: 200px; }
+.prtable table.t { font-size: 16px; }
+.prtable table.t th, .prtable table.t th.num { font-size: 12.5px; }
+.prtable table.t .num { font-size: 15px; }
+.tabulator-row.tabulator-group { background: var(--sunk); border-bottom: 1px solid var(--line-strong); padding: 10px 12px;
+  font-size: 13px; font-weight: 500; }
+.tabulator-row.tabulator-group .gcount { color: var(--muted); font-weight: 400; margin-left: 10px; }
+.tabulator-row.tabulator-group .tabulator-arrow { display: none; }

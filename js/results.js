@@ -1,16 +1,18 @@
-// TrialOutlook results: the readout ledger of the adjudicated prospective trials with the reasoning expert's forecast.
+// TrialOutlook results: the readout ledger of the adjudicated prospective trials, benchmark readouts first, then the
+// initial cohort.
 
 (async function () {
   const rows = await loadJSON("data/readouts.json");
 
-  function scoreFmt(c) {
-    const v = c.getValue(); if (v == null) return "";
-    const ok = (v >= 0.5) === (c.getRow().getData().outcome === "success");
-    return `<span class="sc ${ok ? "right" : "wrong"}">${f3(v)}</span>`;
-  }
+  const GROUP = {
+    benchmark: "Benchmark trials · first disclosed 7 Nov to 8 Dec 2026",
+    initial: "Initial cohort · adjudicated by 20 Oct 2026",
+  };
   const table = new Tabulator("#grid", {
     data: rows, layout: "fitDataStretch", columnDefaults: { headerWordWrap: true }, height: "680px",
     initialSort: [{ column: "date", dir: "desc" }],
+    groupBy: "group", groupValues: [["benchmark", "initial"]], groupToggleElement: false,
+    groupHeader: (v, n) => `${GROUP[v] || v}<span class="gcount">${n} readouts</span>`,
     columns: [
       { title: "NCT ID", field: "nct", width: 128, frozen: true, formatter: (c) => nctLink(c.getValue()) },
       { title: "Readout", field: "date", width: 116, formatter: (c) => `<span class="mono">${fmtDate(c.getValue())}</span>` },
@@ -20,7 +22,6 @@
       { title: "Adjudication evidence", field: "evidence", width: 360, cssClass: "wrap", headerSort: false },
       { title: "Source", field: "url", width: 150, headerSort: false,
         formatter: (c) => (c.getValue() ? `<a href="${esc(c.getValue())}" target="_blank" rel="noopener">${hostOf(c.getValue())} ↗</a>` : "") },
-      { title: "Reasoning expert", field: "score", width: 104, hozAlign: "right", formatter: scoreFmt, sorter: "number" },
       { title: "Intervention (registry)", field: "intervention", width: 220, cssClass: "wrap" },
       { title: "Sponsor", field: "sponsor", width: 180, cssClass: "wrap" },
     ],

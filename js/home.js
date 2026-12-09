@@ -15,8 +15,9 @@
 
   // worked example: XPORT-EC-042, a failure predicted by the reasoning expert
   const c = rows.find((r) => r.nct === "NCT05611931");
-  if (c) {
-    const ok = (c.score >= 0.5) === (c.outcome === "success");
+  const score = R.example && R.example.nct === "NCT05611931" ? R.example.score : null;
+  if (c && score != null) {
+    const ok = (score >= 0.5) === (c.outcome === "success");
     document.getElementById("case").innerHTML = `
       <div class="cardlabel">Example readout</div>
       <div class="trialid">${c.nct} · phase ${c.phase} · read out ${fmtDate(c.date)}</div>
@@ -24,7 +25,7 @@
       ${pill("Failure · primary PFS endpoint missed", "fail")}
       <div class="calls" style="margin-top:16px">
         <div><span>Reasoning expert, recorded ${fmtDate(P.recorded)}</span>
-          <b class="${ok ? "ok" : "bad"}">${f3(c.score)} · ${c.score >= 0.5 ? "success" : "failure"} ${ok ? "✓" : "✗"}</b></div>
+          <b class="${ok ? "ok" : "bad"}">${f3(score)} · ${score >= 0.5 ? "success" : "failure"} ${ok ? "✓" : "✗"}</b></div>
       </div>
       <div class="foot">${esc(c.evidence)}. <a href="${esc(c.url)}" target="_blank" rel="noopener">Source ↗</a></div>`;
   }

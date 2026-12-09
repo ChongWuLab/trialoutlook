@@ -1,13 +1,13 @@
 name: Forecast submission
-description: Submit forecasts for the 5,339 open trials of the 5,809 trial prospective benchmark.
+description: Submit forecasts for the 5,226 open trials of the 5,809 trial prospective benchmark.
 title: "Forecast submission: "
 labels: ["submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Only the 5,339 open trials are accepted (list: downloads/trialoutlook_benchmark_open_5339_nct_ids.csv); rows for
-        the 470 closed trials are not stored. Forecasts are scored only for trials that were still pending when this
+        Only the 5,226 open trials are accepted (list: downloads/trialoutlook_benchmark_open_5226_nct_ids.csv); rows for
+        the 583 closed trials are not stored. Forecasts are scored only for trials that were still pending when this
         submission was recorded.
         The submission time is the time this issue is opened (or last edited). An automatic check replies within a few
         minutes; accepted files are stored in the `submissions` folder of this repository with their recorded time.

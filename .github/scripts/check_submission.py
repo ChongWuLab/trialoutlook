@@ -9,8 +9,8 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BENCH = os.path.join(ROOT, "downloads", "trialoutlook_benchmark_5809_nct_ids.csv")
-# Trials whose outcome was first disclosed before 5 November 2026: rows for them are skipped, not stored.
-CLOSED = os.path.join(ROOT, "downloads", "trialoutlook_benchmark_closed_470_nct_ids.csv")
+# Trials whose outcome had been disclosed by 8 December 2026: rows for them are skipped, not stored.
+CLOSED = os.path.join(ROOT, "downloads", "trialoutlook_benchmark_closed_583_nct_ids.csv")
 OUT = os.path.join(ROOT, "check")
 MAX_BYTES = 10 * 1024 * 1024
 URL_RE = re.compile(r"https://github\.com/(?:user-attachments/files/\d+/[^\s)\]]+|[\w.-]+/[\w.-]+/files/\d+/[^\s)\]]+)")
@@ -101,11 +101,11 @@ def main():
                     rows.append([nct, f"{float(p):g}", model, gen])
             if skipped and rows:
                 notes.append((f"{len(skipped)} rows were" if len(skipped) > 1 else "1 row was") +
-                             " for closed trials (outcome first disclosed before 5 November 2026) and not stored: " +
+                             " for closed trials (outcome disclosed by 8 December 2026) and not stored: " +
                              ", ".join(skipped[:10]) + (", ..." if len(skipped) > 10 else "") + ".")
             if not rows and not errors:
-                errors.append("Every row is for a closed trial (outcome first disclosed before 5 November 2026); only open "
-                              "trials are accepted, see downloads/trialoutlook_benchmark_open_5339_nct_ids.csv."
+                errors.append("Every row is for a closed trial (outcome disclosed by 8 December 2026); only open "
+                              "trials are accepted, see downloads/trialoutlook_benchmark_open_5226_nct_ids.csv."
                               if skipped else "The CSV has no forecast rows.")
             if len(models) > 1: errors.append("model_name must be the same in every row (found " + ", ".join(sorted(models)) + ").")
             if method and models and method not in models:

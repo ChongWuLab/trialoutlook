@@ -1,5 +1,6 @@
 // TrialOutlook benchmark: the 5,809 trials of the prospective benchmark as a table, one tab per phase,
-// with a search box under every column heading and a status filter (open or closed at the 5 November 2026 cutoff).
+// with a search box under every column heading and a status filter (open, or closed once an outcome is disclosed;
+// status as of 8 December 2026).
 
 (async function () {
   const B = await loadJSON("data/benchmark.json");

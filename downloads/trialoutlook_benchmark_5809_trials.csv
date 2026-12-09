@@ -51,7 +51,7 @@ NCT02393794,Bristol Myers Squibb (BMY) [collaborator]; Bristol-Myers Squibb (BMY
 NCT02406222,Bristol Myers Squibb (BMY),2,Pomalidomide,CRBN,Relapsed and Refractory Multiple Myeloma,closed
 NCT02436707,Johnson & Johnson (JNJ) [collaborator]; Karyopharm (KPTI),2,"Ibrutinib, Selinexor","BTK, XPO1",Relapsed or Refractory Aggressive B-Cell Lymphoma,open
 NCT02451982,Bristol-Myers Squibb (BMY),2,"GVAX pancreatic cancer, Nivolumab, Urelumab, BMS-986253","CSF2, PDCD1, TNFRSF9, CXCL8",Resectable Pancreatic Adenocarcinoma,open
-NCT02452008,Eli Lilly and Company (LLY),2,LY2157299,TGFBR1,Metastatic Castration-resistant Prostate Cancer,open
+NCT02452008,Eli Lilly and Company (LLY),2,LY2157299,TGFBR1,Metastatic Castration-resistant Prostate Cancer,closed
 NCT02476786,Abbott Laboratories (via Exact Sciences) (ABT),2,"Anastrozole, Exemestane, Fulvestrant, Tamoxifen, Goserelin","CYP19A1, ESR1, GNRHR",Estrogen Receptor-positive Operable Breast Cancer,open
 NCT02494882,Incyte (INCY) [collaborator]; Novartis AG (NVS),1,Ruxolitinib,"JAK1, JAK2",Newly Diagnosed Philadelphia chromosome-positive Acute Lymphoblastic Leukemia,open
 NCT02494986,Johnson & Johnson (JNJ),2,Rilpivirine,HIV-1 pol (reverse transcriptase),HIV-1 Infection,open
@@ -127,7 +127,7 @@ NCT03004287,Johnson & Johnson (JNJ),2,"Daratumumab, Carfilzomib","CD38, PSMB5",M
 NCT03006068,AbbVie (ABBV),3,Upadacitinib,JAK1,Ulcerative Colitis,open
 NCT03013998,Syndax Pharmaceuticals (SNDX),2/3,"Samalizumab, BI 836858, AG-221, Entospletinib, Pevonedistat, AG-120, Gilteritinib, AZD5153, Venetoclax, TP-0903, AZD5991, ZE46-0134, ficlatuzumab, Bleximenib, Revumenib","CD200, CD33, IDH2, SYK, UBA3, IDH1, FLT3, BRD4, BCL2, AXL, MCL1, IRAK4, HGF, MEN1",Previously Untreated Acute Myeloid Leukemia | Relapsed/Refractory Acute Myeloid Leukemia,open
 NCT03026140,Bristol-Myers Squibb (BMY),2,"Nivolumab, Ipilimumab, Relatlimab, BMS-986253, Celecoxib","PDCD1, CTLA4, LAG3, CXCL8, PTGS2",Early-stage Colon Cancer,open
-NCT03033914,Bristol-Myers Squibb (BMY),1/2,Nivolumab,PDCD1,Higher-risk Classical Hodgkin Lymphoma,open
+NCT03033914,Bristol-Myers Squibb (BMY),1/2,Nivolumab,PDCD1,Higher-risk Classical Hodgkin Lymphoma,closed
 NCT03040973,Novartis AG (NVS),2,Capmatinib,MET,cMET-dependent Advanced Solid Tumors,open
 NCT03044613,Bristol-Myers Squibb (BMY),1,"Nivolumab, Relatlimab","PDCD1, LAG3",Stage II/III Gastric Cancer | Stage II/III Esophageal Cancer | Stage II/III Gastroesophageal Cancer,closed
 NCT03055598,Akebia (AKBA),4,Ferric Citrate,,End Stage Renal Disease | Chronic Kidney Disease,open
@@ -147,10 +147,10 @@ NCT03122522,Bristol-Myers Squibb (BMY),2,"ipilimumab, nivolumab","CTLA4, PDCD1",
 NCT03145181,Johnson & Johnson (JNJ),1,Teclistamab,"CD3E, TNFRSF17",Relapsed or Refractory Multiple Myeloma,open
 NCT03153202,Merck & Co (MRK),1/2,"Ibrutinib, Pembrolizumab","BTK, PDCD1",Chronic Lymphocytic Leukemia | Mantle Cell Lymphoma,open
 NCT03158064,AstraZeneca (AZN),2,"Durvalumab, Tremelimumab","CD274, CTLA4",Relapsed/Refractory Germ Cell Tumor | Relapsed/Refractory Nonseminomatous Germ Cell Tumor | Relapsed/Refractory Seminoma | Relapsed/Refractory Germinomatous Germ Cell Tumor | Relapsed/Refractory Dysgerminoma | Relapsed/Refractory Pineal Germ Cell Tumor,closed
-NCT03162536,Merck & Co. (MRK),1/2,Nemtabrutinib,BTK,Relapsed or Refractory B-Cell Lymphoma | Relapsed or Refractory Small Lymphocytic Lymphoma | Relapsed or Refractory Chronic Lymphocytic Leukemia | Relapsed or Refractory Waldenstrom Macroglobulinemia | Relapsed or Refractory Mantle Cell Lymphoma | Relapsed or Refractory Diffuse Large B-Cell Lymphoma | Richter's Transformation | Relapsed or Refractory Follicular Lymphoma | Relapsed or Refractory Marginal Zone Lymphoma,open
+NCT03162536,Merck & Co. (MRK),1/2,Nemtabrutinib,BTK,Relapsed or Refractory B-Cell Lymphoma | Relapsed or Refractory Small Lymphocytic Lymphoma | Relapsed or Refractory Chronic Lymphocytic Leukemia | Relapsed or Refractory Waldenstrom Macroglobulinemia | Relapsed or Refractory Mantle Cell Lymphoma | Relapsed or Refractory Diffuse Large B-Cell Lymphoma | Richter's Transformation | Relapsed or Refractory Follicular Lymphoma | Relapsed or Refractory Marginal Zone Lymphoma,closed
 NCT03162627,AstraZeneca (AZN),1,"Selumetinib, Olaparib","MAP2K1, MAP2K2, PARP1, PARP2",Breast Cancer | Digestive System Cancer | Female Genital Cancer | Male Genital Cancer | Thyroid Cancer | Endocrine Gland Cancer,open
 NCT03175224,Apollomics (APLM),2,APL-101,MET,Advanced Solid Tumors | Renal Cancer | Gastric Cancer | Gastroesophageal Junction Adenocarcinoma | Non-Small Cell Lung Cancer | Lung Cancer | Brain Tumor | Glioblastoma Multiforme | Thyroid Cancer | Pancreatic Cancer | Colon Cancer,open
-NCT03179930,Merck & Co (MRK) [collaborator]; Syndax Pharmaceuticals (SNDX),2,"Entinostat, Pembrolizumab","HDAC1, HDAC3, PDCD1",Relapsed or Refractory Lymphoma,open
+NCT03179930,Merck & Co (MRK) [collaborator]; Syndax Pharmaceuticals (SNDX),2,"Entinostat, Pembrolizumab","HDAC1, HDAC3, PDCD1",Relapsed or Refractory Lymphoma,closed
 NCT03190278,Cellectis (CLLS),1,UCART123v1.2,IL3RA,Relapsed/Refractory Acute Myeloid Leukemia,closed
 NCT03202303,Jazz Pharmaceuticals (JAZZ),2,Cannabidivarin,TRPV1,Autism Spectrum Disorder,open
 NCT03216525,Merck & Co (MRK),3,Alvimopan,OPRM1,Bladder Cancer,open
@@ -238,7 +238,7 @@ NCT03500445,Johnson & Johnson (JNJ) [collaborator]; Amgen (AMGN),2,"Daratumumab,
 NCT03501381,Syndax Pharmaceuticals (SNDX),2,"Entinostat, Interleukin-2","HDAC1, HDAC3, IL2RA, IL2RB, IL2RG",Renal Cell Carcinoma,closed
 NCT03504163,Merck & Co (MRK),2,"Pembrolizumab, Bacillus Calmette-Guérin",PDCD1,High-risk T1 Non-Muscle-Invasive Bladder Cancer | High-grade Non-Muscle-Invasive Upper Tract Urothelial Carcinoma,closed
 NCT03515798,Merck & Co (MRK),2,Pembrolizumab,PDCD1,HER2-negative Inflammatory Breast Cancer,closed
-NCT03516708,Incyte (INCY),1/2,Epacadostat,IDO1,Locally Advanced Rectal Cancer,open
+NCT03516708,Incyte (INCY),1/2,Epacadostat,IDO1,Locally Advanced Rectal Cancer,closed
 NCT03519230,BeOne Medicines (ONC),3,Pamiparib,"PARP1, PARP2",Platinum-sensitive Recurrent Ovarian Cancer,open
 NCT03521830,Bristol-Myers Squibb (BMY),2,"Nivolumab, Relatlimab, Ipilimumab","PDCD1, LAG3, CTLA4",Locally Advanced Unresectable or Metastatic Basal Cell Carcinoma,closed
 NCT03523442,Johnson & Johnson (JNJ),1,Apalutamide,AR,Metastatic Castration-Resistant Prostate Cancer,open
@@ -279,7 +279,7 @@ NCT03603795,Novartis AG (NVS),2,Eltrombopag,MPL,Acute Myeloid Leukemia,open
 NCT03604198,Corcept Therapeutics (CORT),2,relacorilant,NR3C1,Cushing Syndrome,open
 NCT03605550,PTC Therapeutics (PTCT),1,PTC596,TUBB,Pediatric Newly Diagnosed High Grade Glioma | Pediatric Newly Diagnosed Diffuse Intrinsic Pontine Glioma,open
 NCT03607890,Bristol-Myers Squibb (BMY),2,"Nivolumab, Relatlimab","PDCD1, LAG3",PD-(L)1 Inhibitor-refractory Microsatellite Instability-High Solid Tumors | Microsatellite Instability-High Solid Tumors,open
-NCT03609047,Pfizer (PFE),2,Palbociclib,"CDK4, CDK6",Stage II Breast Cancer | Stage III Breast Cancer,open
+NCT03609047,Pfizer (PFE),2,Palbociclib,"CDK4, CDK6",Stage II Breast Cancer | Stage III Breast Cancer,closed
 NCT03610711,Bristol-Myers Squibb (BMY),1/2,"Nivolumab, Relatlimab","PDCD1, LAG3",Advanced Esophagogastric Cancer,open
 NCT03610971,Incyte (INCY),2,Ruxolitinib,"JAK1, JAK2",Chronic Phase Chronic Myeloid Leukemia,open
 NCT03611868,Ascentage Pharma (AAPG) [lead]; Merck & Co (MRK),1/2,APG-115,MDM2,Unresectable or Metastatic Melanoma | Advanced Solid Tumors | Melanoma | Uveal Melanoma | Cutaneous Melanoma | Mucosal Melanoma | Malignant Peripheral Nerve Sheath Tumor,open
@@ -304,7 +304,7 @@ NCT03684278,Merck & Co (MRK),2,Infliximab,TNF,Acute Pancreatitis,open
 NCT03686124,Immatics (IMTX),1/2,"IMA203, IMA203CD8",PRAME,Refractory Solid Tumors | Recurrent Solid Tumors | Recurrent and/or Refractory Solid Tumors,open
 NCT03688178,Celldex Therapeutics (CLDX),2,"Human CMV pp65-LAMP mRNA-pulsed autologous DCs, Varlilumab","UL83, CD27",Glioblastoma,open
 NCT03694158,Regeneron (REGN) [collaborator]; Merck & Co (MRK) [collaborator]; Sanofi (SNY),4,Dupilumab,IL4R,Asthma,open
-NCT03705234,Novartis AG (NVS),3,Inclisiran,PCSK9,Atherosclerotic Cardiovascular Disease,open
+NCT03705234,Novartis AG (NVS),3,Inclisiran,PCSK9,Atherosclerotic Cardiovascular Disease,closed
 NCT03709758,AbbVie (ABBV),1,Venetoclax,BCL2,Acute Myeloid Leukemia,closed
 NCT03711032,Merck & Co (MRK),3,Pembrolizumab,PDCD1,High-risk Non-Muscle Invasive Bladder Cancer,open
 NCT03715933,Inhibrx Biosciences (INBX),1,INBRX-109,TNFRSF10B,Ewing Sarcoma | Colorectal Adenocarcinoma,open
@@ -319,7 +319,7 @@ NCT03732950,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Recurrent Fallopian Tube Carc
 NCT03734198,Johnson & Johnson (JNJ),2,"Ibrutinib, Daratumumab","BTK, CD38",Relapsed/Refractory Chronic Lymphocytic Leukemia with p53 Dysfunction,open
 NCT03736889,BeOne Medicines (ONC),2,Tislelizumab,PDCD1,Microsatellite Instability-High or Mismatch Repair Deficient Solid Tumors,closed
 NCT03737955,Pfizer (PFE),2,Gemtuzumab Ozogamicin,CD33,Measurable Residual Disease-positive Acute Myeloid Leukemia,open
-NCT03739021,Pacira BioSciences (PCRX),2/3,Exparel,SCN,Chronic Shoulder Pain,open
+NCT03739021,Pacira BioSciences (PCRX),2/3,Exparel,SCN,Chronic Shoulder Pain,closed
 NCT03740334,Novartis (NVS),1,"Ribociclib, Everolimus","CDK4, CDK6, MTOR",Relapsed Acute Lymphoblastic Leukemia,open
 NCT03740893,AstraZeneca (AZN),2,"AZD6738, Olaparib, Durvalumab","ATR, PARP1, PARP2, CD274",Neoadjuvant Treatment Resistant Residual Triple Negative Breast Cancer,open
 NCT03741426,AstraZeneca (AZN),2,"Olaparib, Cediranib, Volrustomig, Rilvegostomig","PARP1, PARP2, FLT1, FLT4, KDR, CTLA4, PDCD1, TIGIT",Renal Cell Carcinoma,open
@@ -353,7 +353,7 @@ NCT03815890,Bristol-Myers Squibb (BMY),2,"Nivolumab, Ipilimumab","PDCD1, CTLA4",
 NCT03819465,AstraZeneca (AZN),1,"Durvalumab, Danvatirsen, Oleclumab, MEDI5752, AZD2936","CD274, STAT3, NT5E, CTLA4, PDCD1, TIGIT",Metastatic Non-Small Cell Lung Cancer,open
 NCT03820830,Pfizer (PFE),3,Palbociclib,"CDK4, CDK6",HR-positive/HER2-negative Isolated Locoregional Recurrent Breast Cancer,open
 NCT03821246,Arcus Biosciences (RCUS),2,"Atezolizumab, Tocilizumab, Etrumadenant","CD274, IL6R, ADORA2A, ADORA2B",Localized Prostate Adenocarcinoma | Localized Prostate Cancer,open
-NCT03821935,AbbVie (ABBV),1,"Livmoniplimab, Budigalimab","LRRC32, TGFB1, PDCD1",Locally Advanced or Metastatic Solid Tumors,open
+NCT03821935,AbbVie (ABBV),1,"Livmoniplimab, Budigalimab","LRRC32, TGFB1, PDCD1",Locally Advanced or Metastatic Solid Tumors,closed
 NCT03824483,BeOne Medicines (ONC),2,"Zanubrutinib, Obinutuzumab, Venetoclax","BTK, MS4A1, BCL2",Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma,closed
 NCT03825796,Jazz Pharmaceuticals (JAZZ),2,"Liposome-encapsulated Daunorubicin-Cytarabine, Enasidenib Mesylate","DNA polymerase, TOP2A, IDH2",Relapsed Acute Myeloid Leukemia,open
 NCT03828201,Novartis AG (NVS) [collaborator]; Pfizer (PFE),2,"Bedaquiline, Delamanid, Levofloxacin, Linezolid, Clofazimine","atpE, ddn, gyrA, gyrB, parC, parE, rrl",Multidrug-Resistant Tuberculosis,open
@@ -368,7 +368,7 @@ NCT03836040,Amgen (AMGN) [lead]; Novartis (NVS),3,Erenumab,"CALCRL, RAMP1",Pedia
 NCT03836352,Merck & Co (MRK),2,"DPX-Survivac (survivin peptide vaccine), Pembrolizumab, Cyclophosphamide","BIRC5, PDCD1",Ovarian Cancer | Hepatocellular Carcinoma | Non-Small Cell Lung Cancer | Bladder Cancer | Microsatellite Instability-High Solid Tumors,closed
 NCT03837821,Eli Lilly and Company (LLY),Early 1,Abemaciclib,"CDK4, CDK6",Urothelial Bladder Cancer,closed
 NCT03838926,Vanda Pharmaceuticals (VNDA),1,Trichostatin A,HDAC,Relapsed or Refractory Hematologic Malignancies,open
-NCT03839498,Pfizer (PFE),2,Axitinib,"FLT1, FLT4, KDR",Pheochromocytoma | Paraganglioma,open
+NCT03839498,Pfizer (PFE),2,Axitinib,"FLT1, FLT4, KDR",Pheochromocytoma | Paraganglioma,closed
 NCT03844048,AbbVie (ABBV),3,Venetoclax,BCL2,Chronic Lymphocytic Leukemia | Acute Myeloid Leukemia | Multiple Myeloma | Non-Hodgkin Lymphoma | Acute Lymphoblastic Leukemia,open
 NCT03844061,GSK plc (GSK),2,"Belimumab, Rituximab","TNFSF13B, MS4A1",Diffuse Cutaneous Systemic Sclerosis,open
 NCT03844815,AbbVie (ABBV),1,Venetoclax,BCL2,Acute Myeloid Leukemia,open
@@ -486,7 +486,7 @@ NCT04068753,GSK plc (GSK),2,"Niraparib, dostarlimab","PARP1, PARP2, PDCD1",Recur
 NCT04069273,Merck & Co (MRK),2,"Pembrolizumab, Ramucirumab, Paclitaxel","PDCD1, KDR, TUBB",Advanced Gastric Adenocarcinoma | Advanced Gastroesophageal Adenocarcinoma,open
 NCT04071457,Johnson & Johnson (JNJ),3,"Daratumumab, rHuPH20",CD38,Multiple Myeloma,open
 NCT04074096,Merck & Co (MRK),2,"Binimetinib, Encorafenib, Pembrolizumab","MAP2K1, MAP2K2, BRAF, PDCD1",BRAF V600-mutant Malignant Melanoma | Melanoma Brain Metastases,open
-NCT04074967,Pfizer (PFE),1/2,ARRY-614,"MAPK14, TEK",Renal Cell Carcinoma | Melanoma | Solid Tumors | Non-Small Cell Lung Cancer | Head and Neck Squamous Cell Carcinoma,open
+NCT04074967,Pfizer (PFE),1/2,ARRY-614,"MAPK14, TEK",Renal Cell Carcinoma | Melanoma | Solid Tumors | Non-Small Cell Lung Cancer | Head and Neck Squamous Cell Carcinoma,closed
 NCT04077099,Regeneron (REGN),1/2,REGN5093,MET,MET-altered Advanced Non-Small Cell Lung Cancer,open
 NCT04077463,Johnson & Johnson (JNJ),1,"Lazertinib, Amivantamab","EGFR, MET",Advanced Non-Small Cell Lung Cancer,open
 NCT04080804,Bristol-Myers Squibb (BMY),2,"Nivolumab, Relatlimab, Ipilimumab","PDCD1, LAG3, CTLA4",Head and Neck Squamous Cell Carcinoma,open
@@ -527,7 +527,7 @@ NCT04150887,argenx (ARGX) [collaborator]; Johnson & Johnson (JNJ),1,Cusatuzumab,
 NCT04159103,Moderna (MRNA),1/2,mRNA-3927,"PCCA, PCCB",Propionic Acidemia,open
 NCT04159818,Bristol-Myers Squibb (BMY),2,"Nivolumab, Cisplatin, doxorubicin","PDCD1, TOP2A",Metastatic Triple Negative Breast Cancer,open
 NCT04161248,AbbVie (ABBV) [collaborator]; Incyte (INCY),Early 1,"Venetoclax, Glofitamab, Tafasitamab","BCL2, CD3E, MS4A1, CD19",Relapsed or Refractory Aggressive B-Cell Lymphoma,open
-NCT04161898,AbbVie (ABBV),3,Upadacitinib,JAK1,Takayasu Arteritis,open
+NCT04161898,AbbVie (ABBV),3,Upadacitinib,JAK1,Takayasu Arteritis,closed
 NCT04162015,Bristol-Myers Squibb (BMY),1,Nivolumab,PDCD1,Malignant Pleural Mesothelioma,closed
 NCT04165070,Merck & Co (MRK),1/2,"Pembrolizumab, Vibostolimab, Boserolimab, MK-0482, Ifinatamab Deruxtecan, HER3-DXd, MK-4830 (anti ILT4 antibody)","PDCD1, TIGIT, CD27, LILRB4, CD276, ERBB3, LILRB2",Stage IV Non-Small Cell Lung Cancer,open
 NCT04165486,Ionis (IONS),1,ION464,SNCA,Multiple System Atrophy,open
@@ -560,7 +560,7 @@ NCT04219254,Merck & Co (MRK),1/2,BI1206,FCGR2B,Advanced Solid Tumors,open
 NCT04221542,Amgen (AMGN) [lead]; BeOne Medicines (ONC),1,AMG 509,"CD3E, STEAP1",Metastatic Castration-Resistant Prostate Cancer,open
 NCT04227847,Pfizer (PFE),1,SEA-CD70,CD70,Myelodysplastic Syndrome | Acute Myeloid Leukemia,open
 NCT04229459,Bristol-Myers Squibb (BMY),2,"Nivolumab, Cetuximab","PDCD1, EGFR",Esophageal Squamous Cell Carcinoma,open
-NCT04229979,SELLAS Life Sciences (SLS) [lead]; Thermo Fisher Scientific (TMO),3,Galinpepimut-S,WT1,Acute Myeloid Leukemia,open
+NCT04229979,SELLAS Life Sciences (SLS) [lead]; Thermo Fisher Scientific (TMO),3,Galinpepimut-S,WT1,Acute Myeloid Leukemia,closed
 NCT04230109,Gilead Sciences (GILD),2,Sacituzumab Govitecan,TACSTD2,Invasive Breast Cancer | Triple Negative Breast Cancer,open
 NCT04234061,Novartis (NVS),2,"Tisagenlecleucel, Ibrutinib","CD19, BTK",Recurrent Mantle Cell Lymphoma,closed
 NCT04238637,AstraZeneca (AZN),2,"Durvalumab, Tremelimumab","CD274, CTLA4",Advanced Intrahepatic Cholangiocarcinoma,open
@@ -717,9 +717,9 @@ NCT04538742,AstraZeneca (AZN),1/2,Trastuzumab deruxtecan,ERBB2,HER2-positive Met
 NCT04540107,GE HealthCare Technologies (GEHC),1,Hyperpolarized Carbon C 13 Pyruvate,LDHA,Recurrent WHO Grade II Glioma | Recurrent WHO Grade III Glioma | WHO Grade II Glioma | WHO Grade III Glioma,open
 NCT04541082,Jazz Pharmaceuticals (JAZZ),1,ONC206,"CLPP, DRD2",Recurrent Primary Central Nervous System Neoplasms | Rare Primary Central Nervous System Neoplasms | Glioblastoma | Adult Gliosarcoma | Anaplastic Oligodendroglioma | Anaplastic Astrocytoma | Pilocytic Astrocytoma | Oligodendroglioma | Gliomatosis Cerebri | Pleomorphic Xanthoastrocytoma | Anaplastic Pleomorphic Xanthoastrocytoma | H3 K27M-mutant Diffuse Midline Glioma | Ependymoma | Anaplastic Ependymoma | Medulloblastoma | Atypical Teratoid Rhabdoid Tumor | Primitive Neuroectodermal Tumor | Neuroectodermal Tumor | Anaplastic Meningioma | Atypical Meningioma | Choroid Plexus Neoplasm | Pineal Tumor | Diffuse Astrocytoma | Glial Tumor,open
 NCT04542824,Genmab (GMAB) [lead]; AbbVie (ABBV),1/2,Epcoritamab,"CD3E, MS4A1",Relapsed or Refractory Diffuse Large B-cell Lymphoma | Relapsed or Refractory High-grade B-cell Lymphoma | Relapsed or Refractory Primary Mediastinal Large B-cell Lymphoma | Relapsed or Refractory Follicular Lymphoma | Relapsed or Refractory Marginal Zone Lymphoma | Relapsed or Refractory Small Lymphocytic Lymphoma,open
-NCT04543071,Regeneron (REGN) [collaborator]; BioLineRx (BLRX),2,"Motixafortide, Cemiplimab","CXCR4, PDCD1",Pancreatic Adenocarcinoma,open
+NCT04543071,Regeneron (REGN) [collaborator]; BioLineRx (BLRX),2,"Motixafortide, Cemiplimab","CXCR4, PDCD1",Pancreatic Adenocarcinoma,closed
 NCT04544189,Novartis AG (NVS),2,Alpelisib,PIK3CA,Advanced Breast Cancer,open
-NCT04545710,Eli Lilly and Company (LLY),2,"Abemaciclib, Osimertinib","CDK4, CDK6, EGFR",Osimertinib-resistant EGFR-mutant Non-Small Cell Lung Cancer,open
+NCT04545710,Eli Lilly and Company (LLY),2,"Abemaciclib, Osimertinib","CDK4, CDK6, EGFR",Osimertinib-resistant EGFR-mutant Non-Small Cell Lung Cancer,closed
 NCT04546620,AstraZeneca (AZN),2,acalabrutinib,BTK,Previously Untreated Diffuse Large B-cell Lymphoma,open
 NCT04550260,AstraZeneca (AZN),3,Durvalumab,CD274,Esophageal Squamous Cell Carcinoma,open
 NCT04551131,Incyte (INCY),1/2,Ruxolitinib,"JAK1, JAK2",Hemophagocytic Lymphohistiocytosis,closed
@@ -732,7 +732,7 @@ NCT04557462,Novartis AG (NVS),3,LNP023,CFB,Primary IgA Nephropathy,open
 NCT04558931,Sanofi (SNY),2,"CellProtect, Isatuximab",CD38,Multiple Myeloma,open
 NCT04561362,Bicycle Therapeutics (BCYC),1/2,BT8009,NECTIN4,"Urinary Bladder Cancer | Triple-Negative Breast Cancer | Hormone Receptor-positive, HER2-negative Breast Cancer | Hormone Receptor-positive, HER2-low Breast Cancer | Breast Cancer | Non-Small Cell Lung Cancer | Ovarian Cancer | Advanced Solid Tumors",open
 NCT04562870,Karyopharm (KPTI),2,Selinexor,XPO1,Previously Treated Myelofibrosis,closed
-NCT04563520,Takeda (TAK),3,FEIBA,"F10, F2",Hemophilia A,open
+NCT04563520,Takeda (TAK),3,FEIBA,"F10, F2",Hemophilia A,closed
 NCT04565054,Eli Lilly and Company (LLY) [collaborator]; Abbott Laboratories (via Exact Sciences) (ABT),3,Abemaciclib,"CDK4, CDK6",High-risk HR-positive/HER2-negative Early Breast Cancer,open
 NCT04565483,AstraZeneca (AZN),4,Benralizumab,IL5RA,Eosinophilic Asthma | Severe Asthma,open
 NCT04567550,AbbVie (ABBV) [lead]; REGENXBIO (RGNX),2,ABBV-RGX-314,VEGFA,Diabetic Retinopathy | Center-Involved Diabetic Macular Edema,open
@@ -777,7 +777,7 @@ NCT04612751,AstraZeneca (AZN),1,Datopotamab deruxtecan,TACSTD2,Advanced or Metas
 NCT04613596,Bristol-Myers Squibb (BMY),2/3,Adagrasib,KRAS,KRAS G12C-mutated Advanced Non-Small Cell Lung Cancer | KRAS G12C-mutated Metastatic Non-Small Cell Lung Cancer,open
 NCT04614103,Iovance Biotherapeutics (IOVA),2,LN-145,,Metastatic Non-Small Cell Lung Cancer,open
 NCT04614194,Eli Lilly and Company (LLY),2,Abemaciclib,"CDK4, CDK6",Breast Cancer,open
-NCT04614558,Sanofi (SNY),2,Isatuximab,CD38,Monoclonal Gammopathy of Renal Significance,open
+NCT04614558,Sanofi (SNY),2,Isatuximab,CD38,Monoclonal Gammopathy of Renal Significance,closed
 NCT04616326,Eli Lilly and Company (LLY),3,Galcanezumab,"CALCA, CALCB",Pediatric Chronic Migraine,open
 NCT04617522,Gilead Sciences (GILD),1,Sacituzumab Govitecan-hziy,TACSTD2,Advanced or Metastatic Solid Tumors,open
 NCT04620239,ICON plc (ICLR),3,padeliporfin,,Upper Tract Urothelial Cancer,open
@@ -785,7 +785,7 @@ NCT04623541,Genmab (GMAB) [lead]; AbbVie (ABBV) [collaborator]; Eli Lilly and Co
 NCT04623944,Nkarta (NKTX),1,NKX101,"MICA, MICB, ULBP",Relapsed/Refractory Acute Myeloid Leukemia | Acute Myeloid Leukemia | Myelodysplastic Syndrome | Refractory Myelodysplastic Syndrome,closed
 NCT04624204,Merck & Co (MRK),3,"Pembrolizumab, Olaparib","PDCD1, PARP1, PARP2",Limited-stage Small Cell Lung Cancer,open
 NCT04624230,Pfizer (PFE),3,tofacitinib,"JAK1, JAK3",Moderate to severe Pediatric Ulcerative Colitis,open
-NCT04624906,AstraZeneca (AZN),2,Acalabrutinib,BTK,Waldenstrom's Macroglobulinemia,open
+NCT04624906,AstraZeneca (AZN),2,Acalabrutinib,BTK,Waldenstrom's Macroglobulinemia,closed
 NCT04626635,Regeneron (REGN),1/2,"REGN7075, Cemiplimab","CD28, EGFR, PDCD1",Advanced Solid Tumors,open
 NCT04626674,Sarepta (SRPT),1,Delandistrogene moxeparvovec,DMD,Non-ambulatory Duchenne Muscular Dystrophy,open
 NCT04629729,Fate (FATE),1,FT819,CD19,B-cell Lymphoma | Chronic Lymphocytic Leukemia | Precursor B-cell Acute Lymphoblastic Leukemia,open
@@ -802,7 +802,7 @@ NCT04644575,Sanofi (SNY),3,efanesoctocog alfa,F8,Hemophilia A,open
 NCT04644770,Johnson & Johnson (JNJ),1,"JNJ-69086420, JNJ-78278343 (pasritamig)","KLK2, CD3E",Advanced Prostate Cancer | Prostate Adenocarcinoma,open
 NCT04645602,Merck & Co (MRK),2,"Pembrolizumab, Lenvatinib","PDCD1, KDR",Recurrent Respiratory Papillomatosis,open
 NCT04647916,Gilead Sciences (GILD),2,Sacituzumab Govitecan,TACSTD2,Stage IV Breast Cancer | Invasive Breast Carcinoma | Metastatic HER2-negative Breast Cancer | Brain Metastases,open
-NCT04648202,Merck & Co (MRK),1,FS120,"TNFRSF4, TNFRSF9",Advanced Malignancies | Metastatic Cancer,open
+NCT04648202,Merck & Co (MRK),1,FS120,"TNFRSF4, TNFRSF9",Advanced Malignancies | Metastatic Cancer,closed
 NCT04648280,GSK (GSK),1/2,Fostemsavir,env,Multidrug-resistant HIV-1 Infection,open
 NCT04649242,Pfizer (PFE),3,Rimegepant,"CALCRL, RAMP1",Pediatric Migraine,open
 NCT04656535,Arcus Biosciences (RCUS),Early 1,"Domvanalimab, Zimberelimab","TIGIT, PDCD1",Recurrent Glioblastoma,open
@@ -835,7 +835,7 @@ NCT04704921,AbbVie (ABBV) [lead]; REGENXBIO (RGNX),2/3,ABBV-RGX-314,VEGFA,Neovas
 NCT04706715,Regeneron (REGN),1/2,"89Zr-DFO-REGN3767 (LAG-3 PET tracer), Cemiplimab","LAG3, PDCD1",Advanced Solid Tumors,open
 NCT04706962,Thermo Fisher Scientific (TMO),1,TH1902,SORT1,Advanced Solid Tumors | Triple-Negative Breast Cancer | Hormone Receptor-positive Breast Cancer | Epithelial Ovarian Cancer | Endometrial Cancer | Cutaneous Melanoma | Thyroid Cancer | Small Cell Lung Cancer | Prostate Cancer | SORT1-positive Cancers,open
 NCT04707248,Merck & Co (MRK),1,DS-6000a,CDH6,Advanced Renal Cell Carcinoma | Advanced Ovarian Tumor,open
-NCT04711824,AstraZeneca (AZN),1/2,"Olaparib, Durvalumab","PARP1, PARP2, CD274",Breast Cancer | Breast Cancer Brain Metastases,open
+NCT04711824,AstraZeneca (AZN),1/2,"Olaparib, Durvalumab","PARP1, PARP2, CD274",Breast Cancer | Breast Cancer Brain Metastases,closed
 NCT04712851,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Cervical Intraepithelial Neoplasia | Cervical Squamous Cell Carcinoma In Situ | Cervical Intraepithelial Neoplasia Grade 2,open
 NCT04713982,Teva Pharmaceutical Industries (TEVA),2/3,Deutetrabenazine,SLC18A2,Huntington Disease,open
 NCT04716686,Zai Lab (ZLAB),2,Niraparib,"PARP1, PARP2",Endometrial Serous Carcinoma,open
@@ -849,11 +849,11 @@ NCT04722172,AstraZeneca (AZN),2,"Acalabrutinib, Obinutuzumab","BTK, MS4A1",Chron
 NCT04722523,Regeneron (REGN),1,Cemiplimab,PDCD1,Head and Neck Cancer | Head and Neck Squamous Cell Carcinoma,open
 NCT04724018,Gilead Sciences (GILD),1/2,"Sacituzumab Govitecan, Enfortumab vedotin-ejfv","TACSTD2, NECTIN4",Metastatic Urothelial Carcinoma | Metastatic Urothelial Carcinoma of the Renal Pelvis | Metastatic Urothelial Carcinoma of the Ureter | Metastatic Bladder Cancer,open
 NCT04728230,AstraZeneca (AZN),1/2,"Olaparib, Durvalumab","PARP1, PARP2, CD274",Extensive-stage Small Cell Lung Cancer | Stage IV Small Cell Lung Cancer | Stage IVA Small Cell Lung Cancer | Stage IVB Small Cell Lung Cancer,open
-NCT04728893,Merck & Co (MRK),2,Nemtabrutinib,BTK,Hematologic Malignancies | Waldenström Macroglobulinemia | Non-Hodgkin Lymphoma | Chronic Lymphocytic Leukemia,open
+NCT04728893,Merck & Co (MRK),2,Nemtabrutinib,BTK,Hematologic Malignancies | Waldenström Macroglobulinemia | Non-Hodgkin Lymphoma | Chronic Lymphocytic Leukemia,closed
 NCT04730544,Bristol-Myers Squibb (BMY),2,"Nivolumab, Ipilimumab","PDCD1, CTLA4",Metastatic Colorectal Cancer | Microsatellite Instability-High Colorectal Cancer,open
 NCT04732065,Jazz Pharmaceuticals (JAZZ),1,ONC206,"CLPP, DRD2",Diffuse Midline Glioma | Glioblastoma | Recurrent Ependymoma | Recurrent Malignant Central Nervous System Tumor | Spinal Cord Glioma | WHO Grade III Glioma | Central Nervous System Tumor,open
 NCT04735978,Replimune (REPL) [lead]; Bristol-Myers Squibb (BMY),1,RP3,"CD40, CTLA4, TNFRSF9",Advanced Solid Tumors,closed
-NCT04736173,Arcus Biosciences (RCUS) [lead]; Gilead Sciences (GILD),2,"Zimberelimab, Domvanalimab","PDCD1, TIGIT",Non-Small Cell Lung Cancer | Nonsquamous Non-Small Cell Lung Cancer | Squamous Non-Small Cell Lung Cancer | Lung Cancer,open
+NCT04736173,Arcus Biosciences (RCUS) [lead]; Gilead Sciences (GILD),2,"Zimberelimab, Domvanalimab","PDCD1, TIGIT",Non-Small Cell Lung Cancer | Nonsquamous Non-Small Cell Lung Cancer | Squamous Non-Small Cell Lung Cancer | Lung Cancer,closed
 NCT04740476,Stoke Therapeutics (STOK),2,zorevunersen,SCN1A,Dravet Syndrome,open
 NCT04741997,Pfizer (PFE),Early 1,"Encorafenib, Binimetinib","BRAF, MAP2K1, MAP2K2",Stage III Melanoma | Stage IV Melanoma,open
 NCT04743141,Pfizer (PFE),3,Rimegepant,"CALCRL, RAMP1",Pediatric Migraine,open
@@ -909,14 +909,14 @@ NCT04817618,Novartis AG (NVS),3,iptacopan,CFB,C3 Glomerulopathy,open
 NCT04822181,Novo Nordisk (NVO),3,Semaglutide,GLP1R,Non-alcoholic Steatohepatitis,open
 NCT04822337,Amgen (AMGN) [collaborator]; GSK plc (GSK),1/2,Belantamab Mafodotin,TNFRSF17,Multiple Myeloma,open
 NCT04827953,Agenus (AGEN),1/2,"NLM-001, Zalifrelimab","SMO, CTLA4",Advanced Pancreatic Ductal Adenocarcinoma,closed
-NCT04829604,Johnson & Johnson (JNJ),2,ARX788,ERBB2,HER2-positive Metastatic Breast Cancer,open
+NCT04829604,Johnson & Johnson (JNJ),2,ARX788,ERBB2,HER2-positive Metastatic Breast Cancer,closed
 NCT04830137,Nurix Therapeutics (NRIX),1,NX-2127,"BTK, IKZF1, IKZF3",Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma | Waldenstrom Macroglobulinemia | Mantle Cell Lymphoma | Marginal Zone Lymphoma | Follicular Lymphoma | Diffuse Large B-cell Lymphoma | Primary Central Nervous System Lymphoma,closed
 NCT04831320,Bristol-Myers Squibb (BMY),2,"nab-paclitaxel, Nivolumab","TUBB, PDCD1",Metastatic Head and Neck Squamous Cell Carcinoma,closed
 NCT04833894,argenx (ARGX),2/3,Efgartigimod,FCGRT,Pediatric Generalized Myasthenia Gravis,open
 NCT04837885,Novartis (NVS),2,LUTATHERA®,SSTR2,Gastroenteropancreatic Neuroendocrine Tumor | Gastroenteropancreatic Neuroendocrine Tumor with Liver Metastases,open
 NCT04841148,Pfizer (PFE),2,"Avelumab, Hydroxychloroquine, Palbociclib","CD274, TLR7, TLR9, CDK4, CDK6",Dormant Breast Cancer,open
 NCT04844606,Eli Lilly and Company (LLY),3,Mirikizumab,IL23A,Ulcerative Colitis | Inflammatory Bowel Disease | Crohn's disease,open
-NCT04846478,Pfizer (PFE),1,"Talazoparib, Tazemetostat","PARP1, PARP2, EZH2",Metastatic Castration-resistant Prostate Cancer,open
+NCT04846478,Pfizer (PFE),1,"Talazoparib, Tazemetostat","PARP1, PARP2, EZH2",Metastatic Castration-resistant Prostate Cancer,closed
 NCT04848116,Bristol-Myers Squibb (BMY),2,"HuMax-IL8, Nivolumab","CXCL8, PDCD1",Head and Neck Squamous Cell Carcinoma,open
 NCT04848506,Cytokinetics (CYTK),2/3,Aficamten,MYH7,Symptomatic Hypertrophic Cardiomyopathy,open
 NCT04849728,Inventiva (IVA),3,IVA337,"PPARA, PPARD, PPARG",Nonalcoholic Steatohepatitis with Fibrosis Stages F2-F3,open
@@ -952,7 +952,7 @@ NCT04891757,Foghorn Therapeutics (FHTX),1,FHD-286,"SMARCA2, SMARCA4",Advanced He
 NCT04891809,Sanofi (SNY),2,Isatuximab-Irfc,CD38,Newly Diagnosed Multiple Myeloma,closed
 NCT04892173,Johnson & Johnson (JNJ),3,JNJ-90301900,,Locally Advanced Head and Neck Squamous Cell Carcinoma,open
 NCT04894370,Novartis (NVS),2,Spartalizumab,PDCD1,Metastatic Squamous Cell Anal Carcinoma,open
-NCT04895241,Biogen (BIIB),3,Litifilimab,CLEC4C,Systemic Lupus Erythematosus,open
+NCT04895241,Biogen (BIIB),3,Litifilimab,CLEC4C,Systemic Lupus Erythematosus,closed
 NCT04895358,Merck & Co (MRK),3,pembrolizumab,PDCD1,HR-positive/HER2-negative Locally Recurrent Inoperable or Metastatic Breast Cancer,closed
 NCT04895436,AbbVie (ABBV),2,"Venetoclax, Obinutuzumab","BCL2, MS4A1",Chronic Lymphocytic Leukemia,open
 NCT04895709,Bristol-Myers Squibb (BMY),1/2,BMS-986340,CCR8,Cervical Cancer | Advanced Solid Tumors | Gastric Adenocarcinoma | Gastroesophageal Junction Adenocarcinoma | Microsatellite Stable Colorectal Cancer | Non-Small Cell Lung Cancer | Head and Neck Squamous Cell Carcinoma | Renal Cell Carcinoma | Urothelial Carcinoma | Pancreatic Adenocarcinoma | Melanoma | Ovarian Cancer | Triple-Negative Breast Cancer,open
@@ -999,7 +999,7 @@ NCT04951219,Madrigal Pharmaceuticals (MDGL),3,Resmetirom,THRB,Non-Alcoholic Fatt
 NCT04954859,GSK plc (GSK),2,Bepirovirsen,HBV RNA,Hepatitis B,open
 NCT04956640,Eli Lilly and Company (LLY) [lead]; Merck & Co (MRK),1/2,LY3537982,KRAS,KRAS G12C-mutant Non-Small Cell Lung Cancer | KRAS G12C-mutant Colorectal Cancer | KRAS G12C-mutant Endometrial Cancer | KRAS G12C-mutant Ovarian Cancer | KRAS G12C-mutant Pancreatic Cancer | KRAS G12C-mutant Biliary Tract Cancer,open
 NCT04957719,Viatris (VTRS),3,Selatogrel,P2RY12,Acute Myocardial Infarction,open
-NCT04961567,Biogen (BIIB),3,Litifilimab,CLEC4C,Systemic Lupus Erythematosus,open
+NCT04961567,Biogen (BIIB),3,Litifilimab,CLEC4C,Systemic Lupus Erythematosus,closed
 NCT04966481,Pfizer (PFE),3,Palbociclib,"CDK4, CDK6",HPV-unrelated Head and Neck Squamous Cell Carcinoma,open
 NCT04966663,Bristol-Myers Squibb (BMY),2,Nivolumab,PDCD1,Non-Small Cell Lung Cancer,open
 NCT04967521,Eli Lilly and Company (LLY),3,Abemaciclib,"CDK4, CDK6",Advanced Dedifferentiated Liposarcoma,closed
@@ -1042,11 +1042,11 @@ NCT05005403,AbbVie (ABBV),1,Azirkitug,CCR8,Non-Small Cell Lung Cancer | Head and
 NCT05006716,BeOne Medicines (ONC),1/2,Tacabrutideg,BTK,B-cell Malignancies | Marginal Zone Lymphoma | Follicular Lymphoma | Non-Hodgkin Lymphoma | Waldenström Macroglobulinemia | Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma | Mantle Cell Lymphoma | Diffuse Large B-cell Lymphoma | Richter Transformation,open
 NCT05007782,Gilead Sciences (GILD),1,Denikitug,CCR8,Advanced Solid Tumors,open
 NCT05009992,Jazz Pharmaceuticals (JAZZ),2,"ONC201, Paxalisib, DNX-2401 (tasadenoturev oncolytic adenovirus)","CLPP, DRD2, MTOR, PIK3CA, ITGAV, ITGB3, ITGB5",Diffuse Intrinsic Pontine Glioma | H3 K27M-Mutant Diffuse Midline Glioma | Recurrent Diffuse Intrinsic Pontine Glioma | Recurrent H3 K27M-Mutant Diffuse Midline Glioma | Recurrent WHO Grade III Glioma | WHO Grade III Glioma,open
-NCT05011188,Kyntra Bio (formerly FibroGen) (KYNB),1/2,"FOR46, Enzalutamide","CD46, AR",Metastatic Castration-resistant Prostate Cancer,open
+NCT05011188,Kyntra Bio (formerly FibroGen) (KYNB),1/2,"FOR46, Enzalutamide","CD46, AR",Metastatic Castration-resistant Prostate Cancer,closed
 NCT05017545,Bristol-Myers Squibb (BMY) [collaborator]; Thermo Fisher Scientific (TMO),1/2,"carfilzomib, belatacept","PSMB5, CD80, CD86",HLA Sensitization in Kidney Transplant Candidates,open
 NCT05018286,Ironwood (IRWD),3,Apraglutide,GLP2R,Short Bowel Syndrome,open
 NCT05020678,Nkarta (NKTX),1,NKX019,CD19,Non-Hodgkin Lymphoma | B-cell Acute Lymphoblastic Leukemia | Large B-cell Lymphoma | Mantle Cell Lymphoma | Indolent Lymphoma | Waldenstrom Macroglobulinemia | Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma | Aggressive Lymphoma | Large-cell Lymphoma,closed
-NCT05022901,Delcath Systems (DCTH),3,Melphalan with Hepatic Delivery System (percutaneous hepatic perfusion),,Hepatic Dominant Metastatic Ocular Melanoma | Metastatic Uveal Melanoma,open
+NCT05022901,Delcath Systems (DCTH),3,Melphalan with Hepatic Delivery System (percutaneous hepatic perfusion),,Hepatic Dominant Metastatic Ocular Melanoma | Metastatic Uveal Melanoma,closed
 NCT05023018,NeOnc Technologies Holdings (NTHI),2,NEO100,FNTB,"Residual, Progressive or Recurrent Grade II or III Meningioma",open
 NCT05024097,Arcus Biosciences (RCUS),2,"Zimberelimab, Etrumadenant","PDCD1, ADORA2A, ADORA2B",Rectal Cancer,open
 NCT05024552,Jazz Pharmaceuticals (JAZZ),1,"Vyxeos, Gilteritinib","POLA1, TOP2A, FLT3",Relapsed or Refractory FLT3-mutated Acute Myeloid Leukemia,open
@@ -1150,7 +1150,7 @@ NCT05131919,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Locally Advanced Unresectable
 NCT05132075,Novartis AG (NVS),3,JDQ443,KRAS,Locally Advanced or Metastatic KRAS G12C-mutant Non-Small Cell Lung Cancer,closed
 NCT05132504,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Resectable Pancreatic Ductal Adenocarcinoma,open
 NCT05133531,Regeneron (REGN),3,"Pozelimab, Cemdisiran",C5,Paroxysmal Nocturnal Hemoglobinuria,open
-NCT05134441,Immunic Inc. (IMUX),3,IMU-838,DHODH,Relapsing Multiple Sclerosis,open
+NCT05134441,Immunic Inc. (IMUX),3,IMU-838,DHODH,Relapsing Multiple Sclerosis,closed
 NCT05135975,Exelixis (EXEL),2,Cabozantinib,"KDR, MET",High-risk Pediatric Neuroblastoma | High-risk Pediatric Sarcoma,open
 NCT05137054,Regeneron (REGN),1,Linvoseltamab,"CD3E, TNFRSF17",Refractory Multiple Myeloma,open
 NCT05137262,AstraZeneca (AZN),2,Durvalumab,CD274,Lymph Node Positive Urothelial Carcinoma of the Bladder,open
@@ -1188,7 +1188,7 @@ NCT05173987,Merck & Co (MRK),3,pembrolizumab,PDCD1,Mismatch Repair Deficient Adv
 NCT05174169,Natera (NTRA),2/3,"Oxaliplatin, Leucovorin, 5-Fluorouracil, Capecitabine, Irinotecan","TYMS, TOP1",Stage III Colon Cancer,open
 NCT05176470,Iovance Biotherapeutics (IOVA),1,"Lifileucel, Pembrolizumab",PDCD1,Locally Advanced Melanoma | Stage IIIB Cutaneous Melanoma | Stage IIIC Cutaneous Melanoma | Stage IIID Cutaneous Melanoma | Stage IV Melanoma,open
 NCT05176483,Exelixis (EXEL),1,Zanzalintinib,"AXL, KDR, MERTK, MET, TYRO3",Renal Cell Carcinoma | Metastatic Castration-Resistant Prostate Cancer | Urothelial Carcinoma | Solid Tumors | Hepatocellular Carcinoma | Non-Small Cell Lung Cancer | Colorectal Cancer | Head and Neck Squamous Cell Carcinoma | Clear Cell Renal Cell Carcinoma | Non-Clear Cell Renal Cell Carcinoma,open
-NCT05176626,WW International (WW),4,Phentermine Hydrochloride,SLC6A2,Obesity,open
+NCT05176626,WW International (WW),4,Phentermine Hydrochloride,SLC6A2,Obesity,closed
 NCT05177133,Incyte (INCY),2,Retifanlimab,PDCD1,Mismatch Repair-deficient Gastric Adenocarcinoma | Mismatch Repair-deficient Esophageal Adenocarcinoma,open
 NCT05177835,Abivax (ABVX),2,ABX464,"NCBP1, NCBP2",Moderately to severely active Ulcerative Colitis,open
 NCT05178693,Novartis (NVS),1,"Lutathera (lutetium Lu 177 dotatate), ASTX727","SSTR2, CDA, DNMT1",Neuroendocrine Tumors,open
@@ -1221,7 +1221,7 @@ NCT05201066,Novartis AG (NVS),2,sabatolimab,HAVCR2,Myelodysplastic Syndrome | Ch
 NCT05201248,Genmab (GMAB) [lead]; AbbVie (ABBV),1/2,Epcoritamab,"CD3E, MS4A1",B-Cell Non-Hodgkin Lymphoma,open
 NCT05201404,Can-Fite BioPharma (CANF),3,Namodenoson,ADORA3,Advanced Hepatocellular Carcinoma | Child-Pugh Class B7 Cirrhosis,open
 NCT05201547,GSK plc (GSK),3,Dostarlimab,PDCD1,Mismatch Repair Deficient Endometrial Cancer,open
-NCT05201638,Immunic Inc. (IMUX),3,IMU-838,DHODH,Relapsing-Remitting Multiple Sclerosis,open
+NCT05201638,Immunic Inc. (IMUX),3,IMU-838,DHODH,Relapsing-Remitting Multiple Sclerosis,closed
 NCT05201781,Johnson & Johnson (JNJ),4,Cilta-cel,TNFRSF17,Multiple Myeloma,open
 NCT05202509,NewAmsterdam Pharma (NAMS),3,Obicetrapib,CETP,Atherosclerotic Cardiovascular Disease,open
 NCT05203172,Pfizer (PFE),4,"Encorafenib, Binimetinib","BRAF, MAP2K1, MAP2K2",Solid Tumors,open
@@ -1286,7 +1286,7 @@ NCT05261139,Pfizer (PFE),3,"nirmatrelvir, ritonavir","nsp5 (SARS-CoV-2 3CLpro/Mp
 NCT05262400,Pfizer (PFE),1/2,"PF-07220060, PF-07104091","CDK4, CDK2",Breast Cancer | Solid Tumors,open
 NCT05263050,Exelixis (EXEL),2,Cabozantinib,"KDR, MET",Metastatic Renal Cell Carcinoma | Metastatic Clear Cell Renal Cell Carcinoma | Neuroendocrine Tumors | Carcinoid Tumor,open
 NCT05263206,Sanofi (SNY),3,Dupilumab,IL4R,Chronic Pruritus of Unknown Origin,closed
-NCT05263934,GSK plc (GSK),3,Depemokimab,IL5,Relapsing or Refractory Eosinophilic Granulomatosis with Polyangiitis,open
+NCT05263934,GSK plc (GSK),3,Depemokimab,IL5,Relapsing or Refractory Eosinophilic Granulomatosis with Polyangiitis,closed
 NCT05265273,Johnson & Johnson (JNJ),2/3,Nipocalimab,FCGRT,Pediatric Generalized Myasthenia Gravis,open
 NCT05266105,Olema Pharmaceuticals (OLMA) [lead]; Pfizer (PFE),1,Palazestrant,ESR1,HR-positive/HER2-negative Breast Cancer,open
 NCT05268107,Regeneron (REGN),4,Dupilumab,IL4R,Atopic Dermatitis,open
@@ -1349,7 +1349,7 @@ NCT05323955,Pfizer (PFE),2,Tucatinib,ERBB2,Brain Metastases | HER2-positive Brea
 NCT05327114,Johnson & Johnson (JNJ),2/3,Nipocalimab,FCGRT,Chronic Inflammatory Demyelinating Polyneuropathy,open
 NCT05327894,Amgen (AMGN),3,Blinatumomab,"CD19, CD3E",KMT2A-rearranged Acute Lymphoblastic Leukemia | Mixed Phenotype Acute Leukemia,open
 NCT05329649,Vertex Pharmaceuticals (VRTX) [lead]; CRISPR Therapeutics (CRSP),3,CTX001,BCL11A,Severe Sickle Cell Disease,open
-NCT05329766,Arcus Biosciences (RCUS) [lead]; Gilead Sciences (GILD),2,"Domvanalimab, Quemliclustat, Zimberelimab","TIGIT, NT5E, PDCD1",Advanced Upper Gastrointestinal Tract Malignancies,open
+NCT05329766,Arcus Biosciences (RCUS) [lead]; Gilead Sciences (GILD),2,"Domvanalimab, Quemliclustat, Zimberelimab","TIGIT, NT5E, PDCD1",Advanced Upper Gastrointestinal Tract Malignancies,closed
 NCT05331183,Vertex Pharmaceuticals (VRTX),3,"elexacaftor, tezacaftor, ivacaftor",CFTR,Cystic Fibrosis,open
 NCT05334368,GSK plc (GSK),3,Depemokimab,IL5,Hypereosinophilic Syndrome,open
 NCT05335876,Novartis AG (NVS),3,onasemnogene abeparvovec,SMN1,Spinal Muscular Atrophy,open
@@ -1362,7 +1362,7 @@ NCT05345171,Ultragenyx (RARE),3,DTX301 (AAV8 OTC gene therapy),OTC,Ornithine Tra
 NCT05346354,AstraZeneca (AZN),2/3,Ravulizumab,C5,Pediatric Neuromyelitis Optica Spectrum Disorder,open
 NCT05346809,Sanofi (SNY),2,Isatuximab,CD38,Lymphoma | Multiple Myeloma | Non-Hodgkin Lymphoma | Relapsed Adult Hodgkin Lymphoma,open
 NCT05347095,Johnson & Johnson (JNJ),3,Guselkumab,IL23A,Fistulizing Crohn's Disease | Perianal Crohn's Disease,closed
-NCT05347225,Merck & Co (MRK),1,Nemtabrutinib,BTK,Relapsed or Refractory Hematologic Malignancies,open
+NCT05347225,Merck & Co (MRK),1,Nemtabrutinib,BTK,Relapsed or Refractory Hematologic Malignancies,closed
 NCT05347771,Regeneron (REGN),2,Dupilumab,IL4R,Asthma,open
 NCT05349890,Celldex Therapeutics (CLDX),1,"Personalized TCR-T cells (TCR-transduced T cells), CDX-1140, Pembrolizumab","HLA, CD40, PDCD1",Malignant Epithelial Neoplasms,open
 NCT05351593,Incyte (INCY),1/2,"Tafasitamab, Lenalidomide","CD19, CRBN",Relapsed Central Nervous System Lymphoma | Relapsed Primary Central Nervous System Lymphoma | Relapsed Secondary Central Nervous System Lymphoma,open
@@ -1420,7 +1420,7 @@ NCT05405595,Adagene (ADAG) [lead]; Merck & Co (MRK),1/2,"ADG126, Pembrolizumab",
 NCT05406401,Merck & Co (MRK),2,Zilovertamab Vedotin,ROR1,Diffuse Large B-Cell Lymphoma,open
 NCT05406700,GSK plc (GSK),Early 1,Niraparib,"PARP1, PARP2",Low-grade Glioma | Recurrent IDH-mutant Glioma | Malignant Glioma,open
 NCT05406713,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Muscle-invasive Bladder Cancer | Urothelial Carcinoma,open
-NCT05407441,Bristol-Myers Squibb (BMY),1/2,"Tazemetostat, Nivolumab, Ipilimumab","EZH2, PDCD1, CTLA4",Atypical Teratoid Rhabdoid Tumor | INI1 (SMARCB1)-deficient Primary CNS Malignant Tumors | SMARCA4-deficient Primary CNS Malignant Tumors | Malignant Rhabdoid Tumor | Rhabdoid Tumor of the Kidney | Epithelioid Sarcoma | Chordoma,open
+NCT05407441,Bristol-Myers Squibb (BMY),1/2,"Tazemetostat, Nivolumab, Ipilimumab","EZH2, PDCD1, CTLA4",Atypical Teratoid Rhabdoid Tumor | INI1 (SMARCB1)-deficient Primary CNS Malignant Tumors | SMARCA4-deficient Primary CNS Malignant Tumors | Malignant Rhabdoid Tumor | Rhabdoid Tumor of the Kidney | Epithelioid Sarcoma | Chordoma,closed
 NCT05407636,AbbVie (ABBV) [lead]; REGENXBIO (RGNX),3,ABBV-RGX-314,VEGFA,Neovascular Age-related Macular Degeneration,open
 NCT05409066,Genmab (GMAB) [lead]; AbbVie (ABBV),3,Epcoritamab,"CD3E, MS4A1",Follicular Lymphoma,open
 NCT05413018,Bristol-Myers Squibb (BMY),2,CC-486,DNMT1,Acute Myeloid Leukemia in Complete Remission,open
@@ -1540,18 +1540,18 @@ NCT05527184,AbbVie (ABBV),1,IMGN151,FOLR1,Recurrent Endometrial Cancer | Recurre
 NCT05527340,Bristol Myers Squibb (BMY) [collaborator]; Johnson & Johnson (JNJ),2,Iberdomide,CRBN,Transplant-ineligible Newly Diagnosed Multiple Myeloma,open
 NCT05529069,Eli Lilly (LLY),2,"Pirtobrutinib, Venetoclax","BTK, BCL2",Relapsed/Refractory Mantle Cell Lymphoma,open
 NCT05530421,Karyopharm (KPTI),2,"Selinexor, Venetoclax","XPO1, BCL2",t(11;14)-positive Relapsed/Refractory Multiple Myeloma,open
-NCT05531565,Biogen (BIIB),2/3,Litifilimab,CLEC4C,Subacute Cutaneous Lupus Erythematosus | Chronic Cutaneous Lupus Erythematosus,open
+NCT05531565,Biogen (BIIB),2/3,Litifilimab,CLEC4C,Subacute Cutaneous Lupus Erythematosus | Chronic Cutaneous Lupus Erythematosus,closed
 NCT05531656,Cognition Therapeutics (CGTX),2,CT1812,TMEM97,Early Alzheimer's disease,open
 NCT05533697,Moderna (MRNA),1/2,mRNA-4359,"CD274, IDO1",Advanced Solid Tumors,open
 NCT05534646,Kairos Pharma (KAPA),2,Carotuximab,ENG,Metastatic Castration-Resistant Prostate Cancer,open
 NCT05536349,Eli Lilly (LLY),2,"Pirtobrutinib, Venetoclax, Obinutuzumab","BTK, BCL2, MS4A1",Chronic Lymphocytic Leukemia | Richter Transformation,open
 NCT05538130,Pfizer (PFE),1,PF-07799544,"MAP2K1, MAP2K2",Melanoma | Glioma | Thyroid Cancer | Non-Small Cell Lung Cancer | Advanced Solid Tumors | Brain Neoplasms | High Grade Glioma | Low Grade Glioma | Differentiated Thyroid Cancer,open
 NCT05539430,Legend Biotech (LEGN),1,LB1908,CLDN18,"Unresectable, Locally Advanced, or Metastatic Gastric Adenocarcinoma | Unresectable, Locally Advanced, or Metastatic Gastroesophageal Junction Adenocarcinoma | Unresectable, Locally Advanced, or Metastatic Esophageal Adenocarcinoma | Unresectable, Locally Advanced, or Metastatic Pancreatic Adenocarcinoma",open
-NCT05540860,Edgewise Therapeutics (EWTX),2,Sevasemten,MYH4,Duchenne Muscular Dystrophy,open
+NCT05540860,Edgewise Therapeutics (EWTX),2,Sevasemten,MYH4,Duchenne Muscular Dystrophy,closed
 NCT05542407,Jazz Pharmaceuticals (via Chimerix 2025) (JAZZ) [collaborator]; Jazz Pharmaceuticals (JAZZ),1,"ONC201, Atezolizumab","DRD2, CD274",Endometrial Cancer | Metastatic Endometrial Cancer | Endometrioid Endometrial Cancer | Endometrial Carcinosarcoma | Serous Endometrial Adenocarcinoma | Clear Cell Endometrial Carcinoma | Endometrial Endometrioid Adenocarcinoma | Endometrial Mixed Cell Adenocarcinoma,open
 NCT05543681,IGC Pharma (IGC),2,IGC-AD1,CNR1,Alzheimer's Dementia | Agitation associated with Alzheimer's Dementia,open
 NCT05544019,Schrodinger (SDGR),1,SGR-1505,MALT1,"Mature B-Cell Neoplasms | Non-Hodgkin Lymphoma | Diffuse Large B-Cell Lymphoma | Waldenstrom Macroglobulinemia | Mucosa-Associated Lymphoid Tissue Lymphoma | Follicular Lymphoma | Pediatric-Type Follicular Lymphoma | EBV-Positive Diffuse Large B-Cell Lymphoma, NOS | Burkitt Lymphoma | Plasmablastic Lymphoma | High-grade B-Cell Lymphoma | Primary Cutaneous Follicle Center Lymphoma | Primary Effusion Lymphoma | Mantle Cell Lymphoma | Germinal Center B-Cell Type Diffuse Large B-Cell Lymphoma | Primary Mediastinal Large B-Cell Lymphoma | T-Cell/Histiocyte-Rich Large B-Cell Lymphoma | ALK-Positive Large B-Cell Lymphoma | Primary Cutaneous Diffuse Large B-Cell Lymphoma | Splenic Marginal Zone Lymphoma | Chronic Lymphocytic Leukemia | Nodal Marginal Zone Lymphoma | HHV8-Positive Diffuse Large B-Cell Lymphoma, NOS | Lymphoplasmacytic Lymphoma | Duodenal-Type Follicular Lymphoma",open
-NCT05544552,Tyra Biosciences (TYRA),1/2,TYRA-300,FGFR3,Locally Advanced Urothelial Carcinoma | Metastatic Urothelial Carcinoma | Other Solid Tumors | Urothelial Carcinoma | Bladder Cancer | Non-muscle-invasive Bladder Cancer | Advanced Solid Tumors | Advanced Urothelial Carcinoma | Urinary Tract Cancer | Urinary Tract Tumor | Urinary Tract Carcinoma,open
+NCT05544552,Tyra Biosciences (TYRA),1/2,TYRA-300,FGFR3,Locally Advanced Urothelial Carcinoma | Metastatic Urothelial Carcinoma | Other Solid Tumors | Urothelial Carcinoma | Bladder Cancer | Non-muscle-invasive Bladder Cancer | Advanced Solid Tumors | Advanced Urothelial Carcinoma | Urinary Tract Cancer | Urinary Tract Tumor | Urinary Tract Carcinoma,closed
 NCT05544929,Novartis AG (NVS),1,KFA115,"IKZF2, IKZF4",Non-Small Cell Lung Cancer | Cutaneous Melanoma | Renal Cell Carcinoma | Epithelial Ovarian Cancer | Nasopharyngeal Carcinoma | Thymic Carcinoma | Anal Cancer | Mesothelioma | Esophagogastric Cancer | Microsatellite Instability-High Colorectal Cancer | Head and Neck Squamous Cell Carcinoma | Triple-Negative Breast Cancer,closed
 NCT05546268,Monte Rosa (GLUE),1/2,MRT-2359,GSPT1,"Non-Small Cell Lung Cancer | Small Cell Lung Cancer | High-grade Neuroendocrine Cancer | Diffuse Large B-Cell Lymphoma | L-MYC or N-MYC Amplified Solid Tumors | HR-positive, HER2-negative Breast Cancer | Prostate Cancer",open
 NCT05546866,AstraZeneca (AZN),2,Osimertinib,EGFR,Uncommon EGFR Mutation-positive Non-Small Cell Lung Cancer,open
@@ -1630,17 +1630,17 @@ NCT05614258,Adagene (ADAG),1,ADG206,TNFRSF9,Advanced Solid Tumors | Metastatic S
 NCT05614739,Eli Lilly and Company (LLY),1,Vepugratinib,FGFR3,FGFR3-altered Urinary Bladder Cancer | FGFR3-altered Metastatic Cancer | FGFR3-altered Ureteral Cancer,open
 NCT05615818,Zymeworks (ZYME),3,"Futibatinib, Ivosidenib, Zanidatamab, Trastuzumab, Neratinib, Encorafenib, Binimetinib, Niraparib","FGFR1, FGFR2, FGFR3, FGFR4, IDH1, ERBB2, EGFR, ERBB4, BRAF, MAP2K1, MAP2K2, PARP1, PARP2",Advanced Biliary Tract Cancer,open
 NCT05616793,Opus Genetics (IRD),1/2,AAV8.hLCA5,LCA5,LCA5-associated Inherited Retinal Degeneration,open
-NCT05617677,Bristol-Myers Squibb (BMY),3,Deucravacitinib,TYK2,Active Systemic Lupus Erythematosus,open
+NCT05617677,Bristol-Myers Squibb (BMY),3,Deucravacitinib,TYK2,Active Systemic Lupus Erythematosus,closed
 NCT05617963,AstraZeneca (AZN),2,Durvalumab,CD274,Limited-stage Small Cell Lung Cancer,open
 NCT05618028,AbbVie (ABBV),1,ABBV-525,MALT1,Diffuse Large B-Cell Lymphoma | Chronic Lymphocytic Leukemia | B-Cell Malignancies | Non-Hodgkin Lymphoma,open
 NCT05618925,ImmunityBio (IBRX),1,"CD19t-haNK, N803","CD19, IL2RB",Relapsed/Refractory Non-Hodgkin Lymphoma,open
-NCT05620407,Bristol-Myers Squibb (BMY),3,Deucravacitinib,TYK2,Active Systemic Lupus Erythematosus,open
+NCT05620407,Bristol-Myers Squibb (BMY),3,Deucravacitinib,TYK2,Active Systemic Lupus Erythematosus,closed
 NCT05621096,Bristol-Myers Squibb (BMY),1,Liso-cel,CD19,Diffuse Large B-cell Lymphoma | High-grade B-cell Lymphoma | Follicular Lymphoma | Primary Mediastinal Large B-cell Lymphoma | Indolent B-cell Non-Hodgkin Lymphoma | Relapsed B-cell Non-Hodgkin Lymphoma | Refractory B-cell Non-Hodgkin Lymphoma,closed
 NCT05622708,Novartis AG (NVS),4,Secukinumab,IL17A,Non-radiographic Axial Spondyloarthritis,open
 NCT05623020,Pfizer (PFE),3,Elranatamab,"CD3E, TNFRSF17",Newly Diagnosed Transplant-ineligible Multiple Myeloma,open
 NCT05623319,Merck & Co (MRK),2,"Pembrolizumab, Olaparib","PDCD1, PARP1, PARP2",Extensive-stage Small Cell Lung Cancer,open
 NCT05624450,AstraZeneca (AZN),3,Tozorakimab,IL33,Viral Lung Infection | Acute Respiratory Failure,open
-NCT05624554,Merck & Co (MRK),3,Nemtabrutinib,BTK,Previously Untreated Chronic Lymphocytic Leukemia without TP53 Aberrations | Previously Untreated Small Lymphocytic Lymphoma without TP53 Aberrations,open
+NCT05624554,Merck & Co (MRK),3,Nemtabrutinib,BTK,Previously Untreated Chronic Lymphocytic Leukemia without TP53 Aberrations | Previously Untreated Small Lymphocytic Lymphoma without TP53 Aberrations,closed
 NCT05624749,Novartis AG (NVS),3,ianalumab,TNFRSF13C,Systemic Lupus Erythematosus,open
 NCT05624918,NovoCure (NVCR),2,"Gemcitabine, Nab paclitaxel","RRM1, TUBB",Resectable Pancreatic Adenocarcinoma,open
 NCT05625633,Merck & Co (MRK),2/3,"Human Papillomavirus 9-valent Vaccine, Recombinant",L1,Refractory Cutaneous Warts,open
@@ -1688,7 +1688,7 @@ NCT05651932,Bristol-Myers Squibb (BMY),1,KTX-1001,NSD2,Relapsed and Refractory M
 NCT05652335,Johnson & Johnson (JNJ),1,JNJ-79635322,"CD3E, GPRC5D, TNFRSF17",Relapsed or Refractory Multiple Myeloma | Previously Treated Amyloid Light-chain Amyloidosis,open
 NCT05653349,Novartis AG (NVS),3,Ianalumab,TNFRSF13C,Primary Immune Thrombocytopenia,open
 NCT05653752,BioNTech (BNTX),1,YL202,ERBB3,Locally Advanced or Metastatic Non-Small Cell Lung Cancer | Locally Advanced or Metastatic Breast Cancer,open
-NCT05653882,Merck & Co (MRK),1,etakafusp alfa,"CD8B, IL2RB",Solid Tumors | Non-Small Cell Lung Cancer | Melanoma | Head and Neck Squamous Cell Carcinoma | Renal Cell Carcinoma,open
+NCT05653882,Merck & Co (MRK),1,etakafusp alfa,"CD8B, IL2RB",Solid Tumors | Non-Small Cell Lung Cancer | Melanoma | Head and Neck Squamous Cell Carcinoma | Renal Cell Carcinoma,closed
 NCT05655312,Perspective Therapeutics (CATX),1/2,[212Pb]VMT01,MC1R,Recurrent Cutaneous Melanoma | Metastatic Melanoma | Stage IV Melanoma | Stage III Melanoma,open
 NCT05656248,Jazz Pharmaceuticals (JAZZ),2,CPX-351,"POLA1, TOP2A",Secondary Myeloid Neoplasms,closed
 NCT05658003,Novartis AG (NVS),2,[177Lu]Lu-PSMA-617,FOLH1,Metastatic Castration-Resistant Prostate Cancer,open
@@ -1697,7 +1697,7 @@ NCT05660083,Novartis AG (NVS),2,"alpelisib, L-NMMA, nab-paclitaxel","PIK3CA, NOS
 NCT05660642,AtaiBeckley (atai Life Sciences) (ATAI),2,BPL-003,HTR1A,Treatment-resistant Depression,open
 NCT05660746,Johnson & Johnson (JNJ),2/3,Infliximab,TNF,Crohn's disease,open
 NCT05661461,Whitehawk Therapeutics (formerly Aadi) (WHWK),1,nab-sirolimus,MTOR,Locally Advanced or Metastatic Solid Tumors | Advanced Solid Tumors,open
-NCT05661955,BeOne Medicines (ONC),1/2,BGB-A445,TNFRSF4,Advanced Urothelial Carcinoma | Advanced Renal Cell Carcinoma | Advanced Melanoma | Advanced Non-mucosal Melanoma,open
+NCT05661955,BeOne Medicines (ONC),1/2,BGB-A445,TNFRSF4,Advanced Urothelial Carcinoma | Advanced Renal Cell Carcinoma | Advanced Melanoma | Advanced Non-mucosal Melanoma,closed
 NCT05662319,Sanofi (SNY),3,Fitusiran,SERPINC1,Severe Hemophilia,open
 NCT05664243,IN8bio (INAB),1/2,DeltEx DRI gamma delta T cells,KLRK1,Recurrent Glioblastoma | Newly Diagnosed Glioblastoma,closed
 NCT05664737,Bristol-Myers Squibb (BMY),2,Luspatercept,GDF11,Anemia due to Alpha-Thalassemia,closed
@@ -1705,7 +1705,7 @@ NCT05666700,Johnson & Johnson (JNJ),1,"JNJ-68284528, 64Cu SPION",TNFRSF17,Relaps
 NCT05667142,Xenon Pharmaceuticals (XENE),3,XEN1101,"KCNQ2, KCNQ3",Primary Generalized Tonic-Clonic Seizures,open
 NCT05667298,AstraZeneca (AZN),1,Durvalumab,CD274,Esophageal Cancer,open
 NCT05667493,Ionis (IONS) [lead]; AstraZeneca (AZN),3,Eplontersen,TTR,Transthyretin-Mediated Amyloid Cardiomyopathy,open
-NCT05668962,Eli Lilly and Company (LLY),2,"Selpercatinib, Sodium Iodine I-131","RET, SLC5A5",RET Fusion-Positive Radioactive Iodine-Refractory Thyroid Cancer | Metastatic Thyroid Cancer | Follicular Thyroid Cancer | Unresectable Thyroid Cancer | Papillary Thyroid Cancer,open
+NCT05668962,Eli Lilly and Company (LLY),2,"Selpercatinib, Sodium Iodine I-131","RET, SLC5A5",RET Fusion-Positive Radioactive Iodine-Refractory Thyroid Cancer | Metastatic Thyroid Cancer | Follicular Thyroid Cancer | Unresectable Thyroid Cancer | Papillary Thyroid Cancer,closed
 NCT05669430,Merck & Co (MRK),1/2,GV20-0251,IGSF8,Solid Tumors | Refractory Solid Tumors | Endometrial Carcinoma | Head and Neck Squamous Cell Carcinoma | Proficient Mismatch Repair/Microsatellite Stable Colorectal Adenocarcinoma | Cutaneous Melanoma | Non-Small Cell Lung Cancer,open
 NCT05669482,Verastem (VSTM),1/2,"avutometinib, defactinib","MAP2K1, MAP2K2, PTK2",Metastatic Pancreatic Cancer | Pancreatic Cancer,open
 NCT05669755,Novo Nordisk (NVO),3,"Cagrilintide, Semaglutide","CALCR, GLP1R",Cardiovascular Disease,open
@@ -1779,7 +1779,7 @@ NCT05725018,Abeona (ABEO),3,EB-101,COL7A1,Dystrophic Epidermolysis Bullosa | Rec
 NCT05726370,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Resectable Recurrent Head and Neck Squamous Cell Carcinoma | Resectable Head and Neck Squamous Cell Carcinoma | Recurrent Head and Neck Squamous Cell Carcinoma | Second Primary Head and Neck Squamous Cell Carcinoma,open
 NCT05727904,Iovance Biotherapeutics (IOVA),3,Lifileucel,,Metastatic Melanoma | Unresectable Melanoma | Advanced Melanoma,open
 NCT05730036,Regeneron (REGN),3,Linvoseltamab,"CD3E, TNFRSF17",Relapsed/Refractory Multiple Myeloma,open
-NCT05731128,Sanofi (SNY) [lead]; Regeneron (REGN),2,Dupilumab,IL4R,Moderately to severely active Ulcerative Colitis with an Eosinophilic Phenotype,open
+NCT05731128,Sanofi (SNY) [lead]; Regeneron (REGN),2,Dupilumab,IL4R,Moderately to severely active Ulcerative Colitis with an Eosinophilic Phenotype,closed
 NCT05732402,Vertex Pharmaceuticals (VRTX),1/2,Povetacicept,"TNFSF13, TNFSF13B",Lupus Nephritis | Immunoglobulin A Nephropathy | Membranous Nephropathy | Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,open
 NCT05732831,Tango Therapeutics (TNGX),1/2,TNG462,PRMT5,Locally Advanced MTAP-deleted Solid Tumors,open
 NCT05732961,Bristol-Myers Squibb (BMY),2,Luspatercept,GDF11,Lower-risk Myelodysplastic Syndrome | Non-proliferative Myelodysplastic/Myeloproliferative Neoplasm | Anemia in Lower-risk Myelodysplastic Syndrome | Anemia in Non-proliferative Myelodysplastic/Myeloproliferative Neoplasm,open
@@ -1825,7 +1825,7 @@ NCT05764057,AstraZeneca (AZN),3,Dapagliflozin propanediol,SLC5A2,Acute Myocardia
 NCT05765500,Pfizer (PFE),2,Relugolix,GNRHR,Prostate Cancer,open
 NCT05765851,AstraZeneca (AZN),1,DS-1103a,SIRPA,Advanced Solid Tumors,open
 NCT05766371,Merck & Co (MRK),2,"Pembrolizumab, 177Lu-PSMA-617","PDCD1, FOLH1",Castration-resistant Prostate Cancer | Metastatic Castration-resistant Prostate Cancer,open
-NCT05766501,Merck & Co (MRK),3,"doravirine, islatravir",HIV-1 pol (reverse transcriptase),HIV-1 Infection,open
+NCT05766501,Merck & Co (MRK),3,"doravirine, islatravir",HIV-1 pol (reverse transcriptase),HIV-1 Infection,closed
 NCT05767047,Amgen (AMGN),3,Apremilast,PDE4,Oral Ulcers Associated with Behçet's Disease | Juvenile Psoriatic Arthritis,open
 NCT05768139,Eli Lilly and Company (LLY),1/2,STX-478,PIK3CA,Breast Cancer | Advanced Solid Tumors,open
 NCT05768711,AbbVie (ABBV),2,"Azacitidine, Venetoclax","DNMT1, BCL2",Higher-risk Chronic Myelomonocytic Leukemia,open
@@ -1852,7 +1852,7 @@ NCT05784441,Johnson & Johnson (JNJ),1,JNJ-90009530,MS4A1,Relapsed or Refractory 
 NCT05784688,Merck & Co (MRK),1/2,TU2218,"KDR, TGFBR1",Advanced Solid Tumors | Biliary Tract Cancer | Head and Neck Squamous Cell Carcinoma | Colorectal Cancer,open
 NCT05785767,Regeneron (REGN),2/3,fianlimab,LAG3,Advanced Non-Small Cell Lung Cancer,closed
 NCT05786573,Zenas BioPharma (ZBIO),3,Obexelimab,"CD19, FCGR2B",Warm Autoimmune Hemolytic Anemia,closed
-NCT05787561,Verastem (VSTM),2,"Avutometinib, Defactinib","MAP2K1, PTK2",Mesonephric Gynecologic Cancer,open
+NCT05787561,Verastem (VSTM),2,"Avutometinib, Defactinib","MAP2K1, PTK2",Mesonephric Gynecologic Cancer,closed
 NCT05787587,IDEAYA (IDYA) [lead]; Merck & Co (MRK),1,IDE-161,PARG,Advanced Solid Tumors | Breast Cancer | Ovarian Cancer | Prostate Cancer | Endometrial Cancer | Colorectal Cancer | Head and Neck Cancer | Extensive-stage Small Cell Lung Cancer | Non-Small Cell Lung Cancer,open
 NCT05788081,Bristol-Myers Squibb (BMY),2,"golcadomide, Nivolumab","CRBN, PDCD1",Stage II Follicular Lymphoma | Stage III Follicular Lymphoma | Stage IV Follicular Lymphoma,open
 NCT05788536,Regeneron (REGN),1/2,DB-OTO (AAV otoferlin gene therapy),OTOF,Otoferlin (OTOF) Mutation-associated Congenital Hearing Loss,open
@@ -1979,7 +1979,7 @@ NCT05897424,Sanofi (SNY),2,SAR447537,ELANE,Alpha-1 Antitrypsin Deficiency | Alph
 NCT05898620,Neurogene (NGNE),3,NGN-401 (AAV9 MECP2 gene therapy),MECP2,Rett Syndrome,open
 NCT05899608,Summit Therapeutics (SMMT),3,Ivonescimab,"PDCD1, VEGFA",Metastatic Non-Small Cell Lung Cancer,open
 NCT05899673,Takeda (TAK),3,Fazirsiran,SERPINA1,Alpha-1 Antitrypsin Deficiency-associated Liver Disease,open
-NCT05900141,Novartis AG (NVS),3,Pelacarsen,LPA,Hyperlipoproteinemia(a),open
+NCT05900141,Novartis AG (NVS),3,Pelacarsen,LPA,Hyperlipoproteinemia(a),closed
 NCT05902520,Phio Pharmaceuticals (PHIO),1,"DP CD8 TIL, DP CD8 TIL KD",PDCD1,Head and Neck Squamous Cell Carcinoma | Melanoma | Gynecologic Cancer | Colorectal Cancer | Lung Cancer | Urogenital Cancer,open
 NCT05903092,AstraZeneca (AZN),2,"Monalizumab, Durvalumab","KLRC1, CD274",Small Cell Lung Cancer | Extensive-stage Small Cell Lung Cancer | Limited-stage Small Cell Lung Cancer,open
 NCT05904106,AbbVie (ABBV),2,"Venetoclax, Azacitidine","BCL2, DNMT1",NPM1-mutated Acute Myeloid Leukemia,open
@@ -1995,7 +1995,7 @@ NCT05912517,Johnson & Johnson (JNJ),3,Nipocalimab,FCGRT,Severe Hemolytic Disease
 NCT05913388,Galecto (GLTO),2,GB1211,LGALS3,Metastatic Melanoma | Head and Neck Squamous Cell Carcinoma,open
 NCT05914116,BioNTech (BNTX),1/2,DB-1311,CD276,Advanced Solid Tumors,open
 NCT05915442,Arcus Biosciences (RCUS),2,"Quemliclustat, Etrumadenant, Zimberelimab","NT5E, ADORA2A, ADORA2B, PDCD1",Hormone-sensitive Oligometastatic Prostate Cancer,open
-NCT05918133,BioNTech (BNTX),1/2,PM8002,"CD274, VEGFA",Triple-Negative Breast Cancer,open
+NCT05918133,BioNTech (BNTX),1/2,PM8002,"CD274, VEGFA",Triple-Negative Breast Cancer,closed
 NCT05918445,BioNTech (BNTX),1/2,PM8002,"CD274, VEGFA",Advanced Solid Tumors,open
 NCT05918640,Jazz Pharmaceuticals (JAZZ),1/2,Lurbinectedin,,Ewing Sarcoma | Desmoplastic Small Round Cell Tumor | Pediatric Cancer | Undifferentiated Sarcoma,open
 NCT05919108,Puma Biotechnology (PBYI),2,Neratinib,ERBB2,Stage I HER2-mutated Lobular Breast Cancer | Stage II HER2-mutated Lobular Breast Cancer | Stage III HER2-mutated Lobular Breast Cancer | HER2-mutated Invasive Lobular Breast Carcinoma,open
@@ -2032,7 +2032,7 @@ NCT05943496,Incyte (INCY),1,"Tafasitamab, Acalabrutinib, Obinutuzumab","CD19, BT
 NCT05943535,United Therapeutics (UTHR),3,Treprostinil,PTGIR,Progressive Pulmonary Fibrosis | Interstitial Lung Disease,open
 NCT05944562,Novartis (NVS),1,Tulmimetostat,"EZH1, EZH2",Mycosis Fungoides | Sézary Syndrome,open
 NCT05946941,Bristol-Myers Squibb (BMY),3,Deucravacitinib,TYK2,Active Sjögren's Syndrome,open
-NCT05947851,Merck & Co (MRK),3,Nemtabrutinib,BTK,Relapsed/Refractory Chronic Lymphocytic Leukemia | Relapsed/Refractory Small Lymphocytic Lymphoma,open
+NCT05947851,Merck & Co (MRK),3,Nemtabrutinib,BTK,Relapsed/Refractory Chronic Lymphocytic Leukemia | Relapsed/Refractory Small Lymphocytic Lymphoma,closed
 NCT05948943,Novartis AG (NVS),2/3,Alpelisib,PIK3CA,PIK3CA Mutation-associated Lymphatic Malformations,open
 NCT05949593,Belite Bio (BLTE),3,Tinlarebant,RBP4,Geographic Atrophy,open
 NCT05949684,Bristol-Myers Squibb (BMY),3,Luspatercept,GDF11,Myelodysplastic Syndrome-associated Anemia,open
@@ -2077,7 +2077,7 @@ NCT05981118,Organon (OGN),2/3,Tapinarof,AHR,Psoriasis,open
 NCT05981703,BeOne Medicines (ONC),1,BGB-26808,MAP4K1,Advanced Solid Tumors,open
 NCT05982678,AstraZeneca (AZN),2,Trastuzumab deruxtecan,ERBB2,HER2-positive Oligometastatic Breast Cancer,open
 NCT05983068,Sanofi (SNY) [lead]; Regeneron (REGN),4,dupilumab,IL4R,Pediatric Atopic Dermatitis,open
-NCT05983198,Novartis AG (NVS),1,225Ac-PSMA-R2,FOLH1,PSMA-positive Prostate Cancer,open
+NCT05983198,Novartis AG (NVS),1,225Ac-PSMA-R2,FOLH1,PSMA-positive Prostate Cancer,closed
 NCT05983276,Karyopharm (KPTI),2,"Decitabine, Selinexor","DNMT1, XPO1",Ovarian Cancer,open
 NCT05984147,Dr. Reddy's Laboratories (RDY),1,AUR108,DHODH,Relapsed Advanced Lymphoma,open
 NCT05985655,Recursion Pharmaceuticals (RXRX),1/2,GTAEXS617,CDK7,"Head and Neck Squamous Cell Carcinoma | Advanced Solid Tumors | Pancreatic Adenocarcinoma | Non-Small Cell Lung Cancer | Platinum-resistant High-grade Epithelial Ovarian Cancer | Platinum-resistant Primary Peritoneal Cancer | Platinum-resistant Fallopian Tube Cancer | Hormone Receptor-positive, HER2-negative Breast Cancer | Triple Negative Breast Cancer",open
@@ -2184,7 +2184,7 @@ NCT06063850,uniQure (QURE),1/2,AMT-260 (AAV9-hSyn1-miGRIK2),GRIK2,Unilateral Ref
 NCT06065371,Gilead Sciences (GILD),1,"Sacituzumab govetican, Capecitabine","TACSTD2, TYMS",Advanced Gastrointestinal Cancer,open
 NCT06065462,GSK (GSK) [collaborator]; Lixte Biotechnology Holdings (LIXT),1/2,"Dostarlimab, LB-100","PDCD1, PPP2CA",Ovarian Clear Cell Carcinoma,open
 NCT06066346,Johnson & Johnson (JNJ),2,Talquetamab,"CD3E, GPRC5D",Multiple Myeloma,open
-NCT06066580,Edgewise Therapeutics (EWTX) [lead]; Medpace Holdings (MEDP),2,Sevasemten,"MYH1, MYH2",Becker Muscular Dystrophy,open
+NCT06066580,Edgewise Therapeutics (EWTX) [lead]; Medpace Holdings (MEDP),2,Sevasemten,"MYH1, MYH2",Becker Muscular Dystrophy,closed
 NCT06066645,Glaukos (GKOS),4,Travoprost,PTGFR,Open-Angle Glaucoma,open
 NCT06066957,Merck & Co (MRK),2,Letermovir,UL56,Cytomegalovirus Infection,open
 NCT06067269,Johnson & Johnson (JNJ),2,Apalutamide,AR,Prostate Adenocarcinoma | Stage II Prostate Cancer | Stage IIIA Prostate Cancer | Stage IIIB Prostate Cancer,open
@@ -2197,11 +2197,11 @@ NCT06073821,BeOne Medicines (ONC),3,"Sonrotoclax, Zanubrutinib","BCL2, BTK",Chro
 NCT06074510,Lantheus Holdings (LNTH),4,Piflufolastat F 18,FOLH1,Favorable Intermediate Risk Prostate Cancer,open
 NCT06074588,Merck & Co (MRK),3,Sacituzumab tirumotecan,TACSTD2,Previously Treated Advanced or Metastatic Nonsquamous Non-Small Cell Lung Cancer with EGFR Mutations or Other Genomic Alterations,open
 NCT06075537,Denali Therapeutics (DNLI),2/3,tividenofusp alfa,IDS,Mucopolysaccharidosis Type II,open
-NCT06075667,Eli Lilly and Company (LLY),3,Tirzepatide,"GIPR, GLP1R",Obesity | Overweight with Weight-related Comorbidities,open
+NCT06075667,Eli Lilly and Company (LLY),3,Tirzepatide,"GIPR, GLP1R",Obesity | Overweight with Weight-related Comorbidities,closed
 NCT06076642,Takeda (TAK) [lead]; Takeda Pharmaceutical (TAK),3,TAK-881,,Primary Immunodeficiency Diseases,open
 NCT06077422,Pacira BioSciences (PCRX),2/3,"bupivacaine liposome, Bupivacaine Hydrochloride",SCN,Postoperative Pain after Cardiac Surgery,open
 NCT06077760,Merck & Co (MRK) [lead]; Moderna (MRNA),3,Intismeran autogene,,Non-Small Cell Lung Cancer,open
-NCT06077877,GSK plc (GSK),1/2,GSK4524101,POLQ,Solid Tumors,open
+NCT06077877,GSK plc (GSK),1/2,GSK4524101,POLQ,Solid Tumors,closed
 NCT06078384,Merck & Co (MRK),2,"Pembrolizumab, Paclitaxel","PDCD1, TUBB",Early-stage Triple-negative Breast Cancer,open
 NCT06079164,Gilead Sciences (GILD),1,KITE-197,CD19,Relapsed or Refractory Large B-cell Lymphoma,open
 NCT06079333,Novartis (NVS),2,"dabrafenib, trametinib","BRAF, MAP2K1, MAP2K2",BRAF-mutated Anaplastic Thyroid Cancer,open
@@ -2236,7 +2236,7 @@ NCT06099769,Corcept Therapeutics (CORT),2,"Enzalutamide, Mifepristone (glucocort
 NCT06100237,Johnson & Johnson (JNJ),2,"Teclistamab, Daratumumab","CD3E, TNFRSF17, CD38",High-risk Smoldering Multiple Myeloma,open
 NCT06100289,Takeda (TAK),3,Vedolizumab,"ITGA4, ITGB7",Pediatric Ulcerative Colitis | Pediatric Crohn's Disease,open
 NCT06100744,AbbVie (ABBV),3,Risankizumab,IL23A,Juvenile Psoriatic Arthritis,open
-NCT06100887,Edgewise Therapeutics (EWTX),2,Sevasemten,MYH2,Duchenne Muscular Dystrophy,open
+NCT06100887,Edgewise Therapeutics (EWTX),2,Sevasemten,MYH2,Duchenne Muscular Dystrophy,closed
 NCT06102057,AstraZeneca (AZN),2,durvalumab,CD274,Stage III Non-Small Cell Lung Cancer | Locally Advanced Non-Small Cell Lung Cancer | Unresectable Non-Small Cell Lung Cancer,open
 NCT06103760,Johnson & Johnson (JNJ),4,Esketamine,GRIN1,Major Depressive Disorder,open
 NCT06103864,AstraZeneca (AZN),3,"Dato-DXd, Durvalumab","TACSTD2, CD274",PD-L1 Positive Locally Recurrent Inoperable or Metastatic Triple-negative Breast Cancer,open
@@ -2254,7 +2254,7 @@ NCT06109467,Puma Biotechnology (PBYI),2,Neratinib,"EGFR, ERBB2, ERBB4",HER2-posi
 NCT06109779,AstraZeneca (AZN),3,Rilvegostomig,"PDCD1, TIGIT",Resected Biliary Tract Cancer,open
 NCT06110403,AstraZeneca (AZN),1/2,TRIXEO AEROSPHERE,"ADRB2, CHRM3, NR3C1",Chronic Obstructive Pulmonary Disease,open
 NCT06110793,Merck & Co (MRK),1/2,"Lenvatinib, Pembrolizuma, Fulvestrant","KDR, PDCD1, ESR1",Metastatic Breast Cancer,open
-NCT06111235,CG Oncology (CGON),3,Cretostimogene Grenadenorepvec,"CSF2, E2F1, RB1",Intermediate-risk Non-Muscle Invasive Bladder Cancer | Urologic Cancer | Bladder Cancer | Urothelial Carcinoma,open
+NCT06111235,CG Oncology (CGON),3,Cretostimogene Grenadenorepvec,"CSF2, E2F1, RB1",Intermediate-risk Non-Muscle Invasive Bladder Cancer | Urologic Cancer | Bladder Cancer | Urothelial Carcinoma,closed
 NCT06111586,Sanofi (SNY),2,Frexalimab,CD40LG,Type 1 Diabetes Mellitus,open
 NCT06111781,Pfizer (PFE),2,Relugolix,GNRHR,Prostate Cancer,open
 NCT06112314,Immunocore (IMCR),3,Brenetafusp,"CD3E, PRAME",Previously Untreated Advanced Melanoma,open
@@ -2293,7 +2293,7 @@ NCT06132893,Biohaven Ltd (BHVN),2/3,BHV-7000,"KCNQ2, KCNQ3",Refractory Focal Ons
 NCT06132945,Exelixis (EXEL),1,"Cabozantinib, Nivolumab","KDR, MET, PDCD1",Metastatic Renal Cell Carcinoma | Renal Cell Carcinoma Brain Metastases,open
 NCT06132958,Merck & Co (MRK),3,Sacituzumab tirumotecan,TACSTD2,Endometrial Cancer,open
 NCT06133972,Novartis AG (NVS),3,Ianalumab,TNFRSF13C,Systemic Lupus Erythematosus,open
-NCT06136559,Merck & Co (MRK),3,Nemtabrutinib,BTK,Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma,open
+NCT06136559,Merck & Co (MRK),3,Nemtabrutinib,BTK,Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma,closed
 NCT06136585,Merck & Co (MRK),3,"sugammadex, neostigmine",ACHE,Neuromuscular Blockade,open
 NCT06136624,Merck & Co (MRK),3,Opevesostat,CYP11A1,Metastatic Castration-Resistant Prostate Cancer,open
 NCT06136650,Merck & Co (MRK),3,Opevesostat,CYP11A1,Metastatic Castration-resistant Prostate Cancer,open
@@ -2371,7 +2371,7 @@ NCT06179160,Incyte (INCY),1,INCB161734,KRAS,KRAS G12D-mutated Advanced or Metast
 NCT06180278,Amgen (AMGN),4,Inebilizumab,CD19,Neuromyelitis Optica Spectrum Disorder,open
 NCT06180382,Takeda (TAK),4,"Vedolizumab, Adalimumab","ITGA4, ITGB7, TNF",Crohn's disease,open
 NCT06180733,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Mismatch Repair-deficient Endometrial Cancer,open
-NCT06181136,Denali Therapeutics (DNLI),1/2,DNL126,SGSH,Mucopolysaccharidosis Type IIIA,open
+NCT06181136,Denali Therapeutics (DNLI),1/2,DNL126,SGSH,Mucopolysaccharidosis Type IIIA,closed
 NCT06182969,Ascentage Pharma (AAPG) [lead]; Ascentage Pharma (AAPG),1/2,APG-2575,BCL2,Mild-to-moderate Systemic Lupus Erythematosus,open
 NCT06183489,Pfizer (PFE),2,Elranatamab,"CD3E, TNFRSF17",High-risk Smoldering Multiple Myeloma,open
 NCT06183931,AstraZeneca (AZN),3,ALXN2220,TTR,Transthyretin Amyloid Cardiomyopathy,open
@@ -2450,13 +2450,13 @@ NCT06236438,AbbVie (ABBV),2/3,"Livmoniplimab, Budigalimab","LRRC32, PDCD1",Untre
 NCT06236724,Novartis AG (NVS),2,Asciminib,ABL1,Chronic Phase Chronic Myeloid Leukemia,open
 NCT06237205,Takeda (TAK),2,Niraparib,"PARP1, PARP2",Homologous Recombination Deficient Advanced Solid Tumors,open
 NCT06237920,Bristol-Myers Squibb (BMY),2,"Nivolumab, Relatlimab","PDCD1, LAG3",Stage II-IIIa Urothelial Cancer,open
-NCT06238479,Eli Lilly and Company (LLY),1,LY4101174,NECTIN4,Metastatic Solid Tumors | Recurrent Solid Tumors | Advanced Solid Tumors | Bladder Cancer | Triple Negative Breast Cancer | Non-Small Cell Lung Cancer | Esophageal Cancer | Pancreatic Cancer | Ovarian Cancer | Cervical Cancer | Head and Neck Squamous Cell Carcinoma | Prostate Cancer | Renal Pelvis Cancer,open
+NCT06238479,Eli Lilly and Company (LLY),1,LY4101174,NECTIN4,Metastatic Solid Tumors | Recurrent Solid Tumors | Advanced Solid Tumors | Bladder Cancer | Triple Negative Breast Cancer | Non-Small Cell Lung Cancer | Esophageal Cancer | Pancreatic Cancer | Ovarian Cancer | Cervical Cancer | Head and Neck Squamous Cell Carcinoma | Prostate Cancer | Renal Pelvis Cancer,closed
 NCT06238635,GSK plc (GSK),2,"Dostarlimab, Cobolimab","PDCD1, HAVCR2",Advanced Cervical Cancer | Metastatic Cervical Cancer | Recurrent Cervical Cancer,open
 NCT06238921,Gilead Sciences (GILD),1/2,"Sacituzumab govitecan, Zimberelimab","TACSTD2, PDCD1",Metastatic Triple Negative Breast Cancer with Brain Metastases,open
 NCT06239194,OPKO Health (OPK),1/2,MDX2001,"CD28, CD3E, MET, TACSTD2",Biliary Tract Cancer | Advanced Solid Tumors | Breast Cancer | Cervical Cancer | Colon Cancer | Endometrial Cancer | Esophageal Cancer | Gastric Cancer | Gastroesophageal Cancer | Head and Neck Cancer | Hepatocellular Carcinoma | Non-Small Cell Lung Cancer | Pancreatic Cancer | Prostate Cancer | Rectal Cancer | Renal Cancer | Thyroid Cancer | Urothelial Carcinoma | Cholangiocarcinoma | Mesothelioma | Gallbladder Cancer | Ovarian Cancer,open
 NCT06239220,ImmunityBio (IBRX),2,"PD-L1 t-haNK, N-803, Cetuximab","CD274, IL2RB, IL2RG, EGFR","Recurrent, Metastatic Head and Neck Squamous Cell Carcinoma | Metastatic Head and Neck Squamous Cell Carcinoma | Recurrent Head and Neck Squamous Cell Carcinoma",open
 NCT06239467,OnKure Therapeutics (OKUR),1,OKI-219,PIK3CA,Advanced Solid Tumors | Advanced Breast Cancer,closed
-NCT06239532,BeOne Medicines (ONC),2,"Tislelizumab, Surufatinib","PDCD1, CSF1R, FGFR1, FLT1, FLT4, KDR",Unresectable Intrahepatic Cholangiocarcinoma,open
+NCT06239532,BeOne Medicines (ONC),2,"Tislelizumab, Surufatinib","PDCD1, CSF1R, FGFR1, FLT1, FLT4, KDR",Unresectable Intrahepatic Cholangiocarcinoma,closed
 NCT06240351,Eli Lilly and Company (LLY),4,Baricitinib,"JAK1, JAK2",Frontal Fibrosing Alopecia,open
 NCT06240754,Bristol-Myers Squibb (BMY),2,Enasidenib,IDH2,IDH2-mutated Clonal Cytopenia of Undetermined Significance,open
 NCT06241456,Fate (FATE),1,"FT825, Cetuximab","ERBB2, EGFR",Advanced Solid Tumors,open
@@ -2496,7 +2496,7 @@ NCT06261502,Jazz Pharmaceuticals (JAZZ),2,CBD,CNR1,Fragile X Syndrome,open
 NCT06263231,Intensity Therapeutics (INTS),3,INT230-6,TUBB,Soft Tissue Sarcoma,open
 NCT06263543,Gilead Sciences (GILD),2,Sacituzumab govitecan,TACSTD2,"ER-positive, HER2-low/ultra-low Metastatic Breast Cancer | ER-positive, HER2-low/ultra-low Advanced Breast Cancer | ER-positive, HER2-low Metastatic Breast Cancer | ER-positive, HER2-ultra-low Metastatic Breast Cancer",open
 NCT06264180,Replimune (REPL),3,"Vusolimogene Oderparepvec, Nivolumab","CSF2R, PDCD1",Advanced Melanoma,open
-NCT06265220,Artiva Biotherapeutics (ARTV),1,"AB-101 (Artiva allogeneic cord blood NK cell therapy, AlloNK)",FCGR3A,Class III Lupus Nephritis | Class IV Lupus Nephritis | Refractory Systemic Lupus Erythematosus,open
+NCT06265220,Artiva Biotherapeutics (ARTV),1,"AB-101 (Artiva allogeneic cord blood NK cell therapy, AlloNK)",FCGR3A,Class III Lupus Nephritis | Class IV Lupus Nephritis | Refractory Systemic Lupus Erythematosus,closed
 NCT06265688,CytomX (CTMX),1,CX-2051,EPCAM,Advanced Solid Tumors,open
 NCT06265727,Corbus Pharmaceuticals (CRBP),1/2,CRB-701,NECTIN4,Solid Tumors,open
 NCT06266338,Merck & Co (MRK),2,"Pembrolizumab, Lenvatinib","PDCD1, FGFR1, FGFR2, FGFR3, FGFR4, FLT1, FLT4, KDR",Metastatic and Recurrent Cervical Cancer,open
@@ -2564,7 +2564,7 @@ NCT06312137,Merck & Co (MRK),3,Sacituzumab tirumotecan,TACSTD2,Resectable Non-Sm
 NCT06312189,Neurocrine Biosciences (NBIX),3,Valbenazine,SLC18A2,Chorea Associated with Huntington Disease,open
 NCT06312683,Bausch Health (BHC),4,Rifaximin,rpoB,Recurrent Pouchitis,open
 NCT06313437,Syndax Pharmaceuticals (SNDX),1,Revumenib,MEN1,Acute Myeloid Leukemia | Acute Myeloid Leukemia with Gene Mutations,open
-NCT06313593,Incyte (INCY),1,INCB160058,JAK2,Myeloproliferative Neoplasms,open
+NCT06313593,Incyte (INCY),1,INCB160058,JAK2,Myeloproliferative Neoplasms,closed
 NCT06313957,Legend Biotech (LEGN),1,LUCAR-20SP,MS4A1,Relapsed B-cell Non-Hodgkin Lymphoma | Refractory B-cell Non-Hodgkin Lymphoma,open
 NCT06316297,Sanofi (SNY),1/2,Acne mRNA vaccine,,Moderate to Severe Acne Vulgaris,open
 NCT06317220,Takeda (TAK),2,Vedolizumab,"ITGA4, ITGB7",Collagenous Gastritis,open
@@ -2634,7 +2634,7 @@ NCT06353386,Merck & Co (MRK),1/2,Opevesostat,CYP11A1,Metastatic Castration-resis
 NCT06353906,Merck & Co (MRK),2,"Carboplatin, Paclitaxel, Pembrolizumab","TUBB, PDCD1",Locoregionally Advanced Penile Cancer | Penile Squamous Cell Carcinoma | Locally Advanced Penile Carcinoma,open
 NCT06353997,Inhibrx Biosciences (INBX),2,INBRX-106,TNFRSF4,Stage II/III Triple Negative Breast Cancer,open
 NCT06356129,Bristol Myers Squibb (BMY),3,Golcadomide,CRBN,Previously Untreated High-risk Large B-cell Lymphoma,open
-NCT06356311,Merck & Co (MRK),3,Sacituzumab tirumotecan,TACSTD2,Advanced/Metastatic Gastroesophageal Adenocarcinoma,open
+NCT06356311,Merck & Co (MRK),3,Sacituzumab tirumotecan,TACSTD2,Advanced/Metastatic Gastroesophageal Adenocarcinoma,closed
 NCT06356571,Sanofi (SNY),2,Isatuximab,CD38,Relapsed and/or Refractory Multiple Myeloma,open
 NCT06357377,NeOnc Technologies Holdings (NTHI),1,NEO100,FNTB,Pediatric Central Nervous System Tumor | Pediatric Brain Tumor | H3 K27M-mutant Diffuse Midline Glioma | Pediatric Brain Stem Tumor | Pineocytoma | Childhood Choroid Plexus Carcinoma | Spinal Cord Tumor | High-grade Glioma,open
 NCT06357533,AstraZeneca (AZN),3,"Datopotamab Deruxtecan, Rilvegostomig","TACSTD2, PDCD1, TIGIT",Advanced Non-squamous Non-Small Cell Lung Cancer,open
@@ -2661,7 +2661,7 @@ NCT06374758,Gilead Sciences (GILD),4,"bictegravir, emtricitabine, tenofovir alaf
 NCT06376162,Kura Oncology (KURA),1,Ziftomenib,MEN1,Relapsed/Refractory KMT2A-rearranged Pediatric Acute Leukemia | Relapsed/Refractory NUP98-rearranged Pediatric Acute Leukemia | Relapsed/Refractory NPM1-mutated Pediatric Acute Leukemia,open
 NCT06376526,Regeneron (REGN),2,Linvoseltamab,"CD3E, TNFRSF17",Newly Diagnosed Multiple Myeloma,open
 NCT06377566,Pfizer (PFE),2,"Brentuximab vedotin, Doxorubicin, Vinblastine, Dacarbazine","TNFRSF8, TOP2A, TUBB",Bulky Hodgkin Lymphoma,open
-NCT06379217,Novartis AG (NVS),1,"[177Lu]Lu-PSMA-617, [177Lu]Lu-DOTA-TATE, [177Lu]Lu-NeoB","FOLH1, SSTR2, GRPR",Metastatic Neuroendocrine Prostate Cancer,open
+NCT06379217,Novartis AG (NVS),1,"[177Lu]Lu-PSMA-617, [177Lu]Lu-DOTA-TATE, [177Lu]Lu-NeoB","FOLH1, SSTR2, GRPR",Metastatic Neuroendocrine Prostate Cancer,closed
 NCT06379789,Regeneron (REGN) [lead]; Intellia Therapeutics (NTLA),1/2,"REGV131, LNP1265","F9, ALB",Hemophilia B,open
 NCT06380751,AstraZeneca (AZN),3,Saruparib,PARP1,"HR-positive, HER2-negative, BRCA1/BRCA2/PALB2-mutated Advanced Breast Cancer",open
 NCT06381141,Cullinan Therapeutics (CGEM),1,CLN-619,"MICA, MICB",Relapsed and Refractory Multiple Myeloma,closed
@@ -2721,7 +2721,7 @@ NCT06413706,Eli Lilly and Company (LLY),2,Abemaciclib,"CDK4, CDK6",Pediatric Hig
 NCT06414148,AbbVie (ABBV),2,"Epcoritamab, lenalidomide, rituximab","CD3E, MS4A1, CRBN",Relapsed/Refractory Large B-cell Lymphoma,open
 NCT06414590,Immunocore (IMCR),2,Tebentafusp-Tebn,"CD3E, PMEL",Locally Advanced Unresectable Uveal Melanoma,open
 NCT06415344,Ultragenyx (RARE),3,GTX-102,SNHG14,Angelman Syndrome,closed
-NCT06417775,AbbVie (ABBV),3,Ubrogepant,CALCRL,Menstrual Migraine,open
+NCT06417775,AbbVie (ABBV),3,Ubrogepant,CALCRL,Menstrual Migraine,closed
 NCT06417814,AstraZeneca (AZN),3,"Dato-DXd, Osimertinib","TACSTD2, EGFR",EGFR-mutated Metastatic Non-Small Cell Lung Cancer,open
 NCT06419179,AstraZeneca (AZN),2,"Durvalumab, Olaparib","CD274, PARP1, PARP2",Homologous Recombination Deficiency-positive Extensive-stage Small Cell Lung Cancer,open
 NCT06419205,Akebia (AKBA),2,ADX-097,C3,IgA Nephropathy | Lupus Nephritis | C3 Glomerulopathy,open
@@ -2839,7 +2839,7 @@ NCT06488313,Arcturus Therapeutics (ARCT),2,ARCT-810,OTC,Ornithine Transcarbamyla
 NCT06488378,Incyte (INCY),1,Axatilimab,CSF1R,Metastatic HER2-negative Breast Cancer | PALB2-mutated Metastatic HER2-negative Breast Cancer | BRCA1-mutated Metastatic HER2-negative Breast Cancer | BRCA2-mutated Metastatic HER2-negative Breast Cancer,open
 NCT06489548,Tiziana Life Sciences (TLSA),2,Foralumab,CD3E,Dementia | Alzheimer's Disease | Mild Cognitive Impairment due to Alzheimer's Disease,open
 NCT06490107,AstraZeneca (AZN),2,"Durvalumab, S-1","CD274, TYMS",Resectable Biliary Tract Cancer,open
-NCT06491563,Vir Biotechnology (VIR),2,"BRII-179, BRII-835","HBV S gene (HBsAg: Pre-S1/Pre-S2/S), HBV X gene (HBx, shared region of all HBV transcripts)",Chronic Hepatitis B,open
+NCT06491563,Vir Biotechnology (VIR),2,"BRII-179, BRII-835","HBV S gene (HBsAg: Pre-S1/Pre-S2/S), HBV X gene (HBx, shared region of all HBV transcripts)",Chronic Hepatitis B,closed
 NCT06492291,Merck & Co (MRK),3,Enlicitide Decanoate,PCSK9,Hypercholesterolemia,open
 NCT06493019,Merck & Co (MRK),2,Pembrolizumab,PDCD1,Early-stage Anal Cancer,open
 NCT06494150,Whitehawk Therapeutics (formerly Aadi) (WHWK),2,"nab-Sirolimus, Fulvestrant","MTOR, ESR1",Recurrent Low-grade Serous Ovarian Cancer,open
@@ -2863,7 +2863,7 @@ NCT06503731,argenx (ARGX),2,Efgartigimod PH20 SC,FCGRT,Kidney Transplant Antibod
 NCT06504160,Thermo Fisher Scientific (TMO),1,ShA9,agrC,Atopic Dermatitis,open
 NCT06504368,Novo Nordisk (NVO),1,DCR-PDL1,CD274,Solid Tumors,closed
 NCT06504394,Merck & Co (MRK),2,"Pembrolizumab and berahyaluronidase alfa (MK-3475A, subcutaneous coformulation)",PDCD1,Relapsed Classical Hodgkin Lymphoma | Refractory Classical Hodgkin Lymphoma | Relapsed Primary Mediastinal Large B-cell Lymphoma | Refractory Primary Mediastinal Large B-cell Lymphoma,open
-NCT06504446,IQVIA (IQV),2,NOC-110,SCN,Refractory Chronic Cough | Unexplained Chronic Cough,open
+NCT06504446,IQVIA (IQV),2,NOC-110,SCN,Refractory Chronic Cough | Unexplained Chronic Cough,closed
 NCT06504459,AbbVie (ABBV),2,"Venetoclax, Cladribine, Cytarabine, Azacitidine","BCL2, RRM1, POLA1, DNMT1",Acute Monocytic Leukemia | Acute Myeloid Leukemia,open
 NCT06505369,Johnson & Johnson (JNJ),2,"Talquetamab, Teclistamab","CD3E, GPRC5D, TNFRSF17",Multiple Myeloma,open
 NCT06508216,AstraZeneca (AZN),1/2,"Dato-DXd, Durvalumab","TACSTD2, CD274",Early Relapsed Metastatic Triple-negative Breast Cancer,open
@@ -2878,8 +2878,8 @@ NCT06511882,AbbVie (ABBV),2,"Azacitidine, Decitabine, Venetoclax","DNMT1, BCL2",
 NCT06512883,AstraZeneca (AZN),3,Benralizumab,IL5RA,Eosinophilic Granulomatosis with Polyangiitis | Hypereosinophilic Syndrome,open
 NCT06514534,Novartis AG (NVS),2,Asciminib,ABL1,T315I-mutated Chronic Phase Chronic Myeloid Leukemia | T315I-mutated Accelerated Phase Chronic Myeloid Leukemia,open
 NCT06515613,Context Therapeutics (CNTX),1,CTIM-76,"CD3E, CLDN6",Platinum-resistant Recurrent Ovarian Cancer | Advanced Solid Tumors | Testicular Cancer | Endometrial Cancer,open
-NCT06516952,Incyte (INCY),3,Povorcitinib,JAK1,Prurigo Nodularis,open
-NCT06516965,Incyte (INCY),3,Povorcitinib,JAK1,Prurigo Nodularis,open
+NCT06516952,Incyte (INCY),3,Povorcitinib,JAK1,Prurigo Nodularis,closed
+NCT06516965,Incyte (INCY),3,Povorcitinib,JAK1,Prurigo Nodularis,closed
 NCT06517017,Sanofi (SNY),2,"Isatuximab, Dexamethasone, Lenalidomide","CD38, NR3C1, CRBN",Multiple Myeloma | Plasma Cell Leukemia,open
 NCT06517641,Sanofi (SNY),2,Cyclophosphamide,,Severe Aplastic Anemia,open
 NCT06517758,Novartis AG (NVS),3,Iptacopan,CFB,Generalized Myasthenia Gravis,open
@@ -2895,7 +2895,7 @@ NCT06522386,Eli Lilly and Company (LLY) [collaborator]; AbbVie (ABBV),2,"Pirtobr
 NCT06523556,Incyte (INCY),1/2,Axatilimab,CSF1R,Atypical Chronic Myeloid Leukemia | High-risk Chronic Myelomonocytic Leukemia | Myelodysplastic/Myeloproliferative Neoplasm | Recurrent Myelodysplastic/Myeloproliferative Neoplasm | Recurrent Myeloproliferative Neoplasm | Refractory Chronic Myelomonocytic Leukemia | Refractory Myelodysplastic/Myeloproliferative Neoplasm | Refractory Myeloproliferative Neoplasm,open
 NCT06523621,Bristol-Myers Squibb (BMY),2,Nivolumab,PDCD1,Multiple Myeloma,open
 NCT06524635,AbbVie (ABBV),2,Lutikizumab,"IL1A, IL1B",Moderate to Severe Hidradenitis Suppurativa | Moderate to Severe Atopic Dermatitis,open
-NCT06524830,AtaiBeckley (ATAI),2,VLS-01,HTR2A,Treatment-resistant Depression,open
+NCT06524830,AtaiBeckley (ATAI),2,VLS-01,HTR2A,Treatment-resistant Depression,closed
 NCT06525220,Genmab (acquirer of Merus) (GMAB),3,Petosemtamab,"EGFR, LGR5",Head and Neck Squamous Cell Carcinoma,open
 NCT06525389,Gilead Sciences (GILD) [collaborator]; Viatris (VTRS),3,"Liposomal Amphotericin B, Flucytosine",TYMS,Talaromycosis,open
 NCT06526104,AstraZeneca (AZN),2,"Tremelimumab, Durvalumab","CTLA4, CD274",Advanced Hepatocellular Carcinoma | Child-Pugh B Liver Cirrhosis,open
@@ -2934,7 +2934,7 @@ NCT06543576,Merck & Co (MRK),1/2,"Pembrolizumab, Cisplatin, Paclitaxel","PDCD1, 
 NCT06544499,argenx (ARGX),3,Efgartigimod,FCGRT,Primary Immune Thrombocytopenia,open
 NCT06544616,Johnson & Johnson (JNJ),2,JNJ-64042056,MAPT,Preclinical Alzheimer's disease,open
 NCT06544655,Bristol-Myers Squibb (BMY),1,BMS-986484,"CD40, FAP",Advanced Solid Tumors,open
-NCT06544733,Gilead Sciences (GILD),2/3,"Lepetegravir, Lenacapavir pacfosacil","pol, gag",Virologically Suppressed HIV-1 Infection,open
+NCT06544733,Gilead Sciences (GILD),2/3,"Lepetegravir, Lenacapavir pacfosacil","pol, gag",Virologically Suppressed HIV-1 Infection,closed
 NCT06544798,MeiraGTx Holdings (MGTX),2,AAV2-hAQP1 (aquaporin 1 gene therapy),AQP1,Grade 2-3 Late Radiation-Induced Xerostomia,open
 NCT06545331,Exelixis (EXEL),1,XB010,TPBG,Locally Advanced or Metastatic Solid Tumors | Esophageal Squamous Cell Carcinoma | Head and Neck Squamous Cell Carcinoma | Non-Small Cell Lung Cancer | Hormone Receptor-positive Breast Cancer | Triple Negative Breast Cancer,open
 NCT06547216,Novartis (NVS),2,AOC 1020,DUX4,Facioscapulohumeral Muscular Dystrophy | Facioscapulohumeral Muscular Dystrophy Type 1 | Facioscapulohumeral Muscular Dystrophy Type 2,open
@@ -2962,7 +2962,7 @@ NCT06557330,Adaptive Biotechnologies (ADPT),2,"Bendamustine, Rituximab",MS4A1,In
 NCT06557772,Sanofi (SNY),2,Amlitelimab,TNFSF4,Nonresponsive Celiac Disease,open
 NCT06558604,BeOne Medicines (ONC),2,"Glofitamab, Venetoclax, Zanubrutinib","CD3E, MS4A1, BCL2, BTK",High-risk Mantle Cell Lymphoma,open
 NCT06559150,Merck & Co (MRK),2,Ensifentrine,"PDE3A, PDE4B",Non-Cystic Fibrosis Bronchiectasis,open
-NCT06559163,Zenas BioPharma (ZBIO),2,Obexelimab,"CD19, FCGR2B",Systemic Lupus Erythematosus,open
+NCT06559163,Zenas BioPharma (ZBIO),2,Obexelimab,"CD19, FCGR2B",Systemic Lupus Erythematosus,closed
 NCT06559176,Prime Medicine (PRME),1/2,PM359,NCF1,p47phox Autosomal Recessive Chronic Granulomatous Disease,open
 NCT06559306,Johnson & Johnson (JNJ),3,Seltorexant,HCRTR2,Major Depressive Disorder with Insomnia Symptoms,open
 NCT06561048,Corvus Pharmaceuticals (CRVS),3,Soquelitinib,ITK,"Relapsed/Refractory Peripheral T-cell Lymphoma, Not Otherwise Specified | Relapsed/Refractory Angioimmunoblastic T-cell Lymphoma | Relapsed/Refractory Follicular T-cell Lymphoma | Relapsed/Refractory Nodal Peripheral T-cell Lymphoma with TFH Phenotype | Relapsed/Refractory Systemic Anaplastic Large Cell Lymphoma | Relapsed/Refractory Peripheral T-cell Lymphoma | Relapsed/Refractory T-cell Lymphoma",open
@@ -2980,7 +2980,7 @@ NCT06564142,Vertex (VRTX),3,Povetacicept,"TNFSF13, TNFSF13B",Immunoglobulin A Ne
 NCT06564207,Rigel Pharmaceuticals (RIGL),2,Fostamatinib,SYK,Acute Respiratory Distress Syndrome,open
 NCT06564324,Nuvation Bio (NUVB),3,Taletrectinib,ROS1,ROS1-positive Locally Advanced or Metastatic Non-Small Cell Lung Cancer,open
 NCT06564623,AstraZeneca (AZN),1,"mBTC vax, Durvalumab, Tremelimumab","CD274, CTLA4",Biliary Tract Cancer,open
-NCT06564818,Cybin (dba Helus Pharma) (HELP),3,CYB003,HTR2A,Major Depressive Disorder,open
+NCT06564818,Cybin (dba Helus Pharma) (HELP),3,CYB003,HTR2A,Major Depressive Disorder,closed
 NCT06564844,AstraZeneca (AZN),3,"Datopotamab Deruxtecan, Rilvegostomig","TACSTD2, PDCD1, TIGIT",Stage I Adenocarcinoma Non-Small Cell Lung Cancer,closed
 NCT06565650,Bausch + Lomb (BLCO),4,Miebo,,Dry Eye Disease,open
 NCT06566092,Iovance Biotherapeutics (IOVA),1,"LN-144, LN-145",,Soft Tissue Sarcoma | Primary Central Nervous System Carcinoma | Melanoma | Rhabdomyosarcoma | Ewing Sarcoma,closed
@@ -3004,7 +3004,7 @@ NCT06580444,Supernus Pharmaceuticals (SUPN),2,Brexanolone,GABRA,Alcohol Use Diso
 NCT06581198,Novartis AG (NVS),2,rapcabtagene autoleucel,CD19,"Active, Refractory Systemic Lupus Erythematosus | Active, Refractory Lupus Nephritis",open
 NCT06581328,Takeda (TAK),4,Vedolizumab,"ITGA4, ITGB7",Ulcerative Colitis | Crohn's Disease,open
 NCT06581406,Replimune (REPL),2/3,RP2,CTLA4,Metastatic Uveal Melanoma,open
-NCT06581562,Artiva Biotherapeutics (ARTV),1,"AB-101 (Artiva allogeneic cord blood NK cell therapy, AlloNK), Rituximab","FCGR3A, MS4A1",Rheumatoid Arthritis | Pemphigus Vulgaris | Granulomatosis with Polyangiitis | Systemic Lupus Erythematosus,open
+NCT06581562,Artiva Biotherapeutics (ARTV),1,"AB-101 (Artiva allogeneic cord blood NK cell therapy, AlloNK), Rituximab","FCGR3A, MS4A1",Rheumatoid Arthritis | Pemphigus Vulgaris | Granulomatosis with Polyangiitis | Systemic Lupus Erythematosus,closed
 NCT06584032,HUTCHMED (HCM),3,"fruquintinib, sintilimab","FLT1, FLT4, KDR, PDCD1",Advanced Endometrial Cancer,open
 NCT06584071,BioNTech (BNTX),1/2,"PM8002, PM1009","CD274, VEGFA, PVRIG, TIGIT",Hepatocellular Carcinoma,open
 NCT06585410,Regeneron (REGN),3,Cemiplimab,PDCD1,Early Stage Cutaneous Squamous Cell Carcinoma,open
@@ -3045,7 +3045,7 @@ NCT06607458,Delcath Systems (DCTH),2,Melphalan,,Refractory Metastatic Colorectal
 NCT06607549,ADC Therapeutics (ADCT),1,"Loncastuximab tesirine, rituximab","CD19, MS4A1",Central Nervous System Lymphoma,open
 NCT06607627,AstraZeneca (AZN),3,Gefurulimab,C5,Acetylcholine Receptor Antibody-positive Generalized Myasthenia Gravis,open
 NCT06607757,AstraZeneca (AZN),2,Capivasertib,"AKT1, AKT2, AKT3",CCCA Assessed by Ki67 Drop Below <2.7% From Baseline,open
-NCT06608927,Arcus Biosciences (RCUS),3,Quemliclustat,NT5E,Metastatic Pancreatic Ductal Adenocarcinoma,open
+NCT06608927,Arcus Biosciences (RCUS),3,Quemliclustat,NT5E,Metastatic Pancreatic Ductal Adenocarcinoma,closed
 NCT06609226,Novo Nordisk (NVO),3,Etavopivat,PKLR,Sickle Cell Disease | Thalassemia,open
 NCT06609239,Sanofi (SNY),2,Lunsekimig,"IL13, TSLP",Asthma,open
 NCT06610526,AstraZeneca (AZN),4,Dapagliflozin,SLC5A2,Chronic Kidney Disease,open
@@ -3058,7 +3058,7 @@ NCT06613698,GSK plc (GSK),2,GSK4532990,HSD17B13,Alcohol-related Liver Disease,op
 NCT06614192,AbbVie (ABBV),2,Telisotuzumab Adizutecan,MET,Refractory Metastatic Colorectal Cancer,open
 NCT06615050,Incyte (INCY),3,Ruxolitinib,"JAK1, JAK2",Graft-versus-host Disease,open
 NCT06615479,Bristol Myers Squibb (BMY) [lead]; Bristol Myers Squibb (BMY),3,BMS-986393,GPRC5D,Relapsed or Refractory Lenalidomide-exposed Multiple Myeloma,open
-NCT06616155,Incyte (INCY),1/2,"Ruxolitinib, Enzalutamide","JAK1, JAK2, AR",Metastatic Castration-Resistant Prostate Cancer | Metastatic Prostate Adenocarcinoma | Stage IVB Prostate Cancer,open
+NCT06616155,Incyte (INCY),1/2,"Ruxolitinib, Enzalutamide","JAK1, JAK2, AR",Metastatic Castration-Resistant Prostate Cancer | Metastatic Prostate Adenocarcinoma | Stage IVB Prostate Cancer,closed
 NCT06616194,Pfizer (PFE),3,Rimegepant,"CALCRL, RAMP1",Migraine,open
 NCT06616532,BioNTech (BNTX),3,PM8002,"CD274, VEGFA",Small Cell Lung Cancer,open
 NCT06616584,Regeneron (REGN),2/3,Cemiplimab,PDCD1,Recurrent Non-Small Cell Lung Cancer | Stage IV Non-Small Cell Lung Cancer,open
@@ -3149,7 +3149,7 @@ NCT06660654,Merck & Co (MRK),2,Raludotatug deruxtecan,CDH6,Advanced Solid Tumors
 NCT06660667,Sanofi (SNY),1/2,SAR402663,VEGFA,Neovascular Age-related Macular Degeneration,open
 NCT06660693,AbbVie (ABBV),3,Upadacitinib,JAK1,Steroid-refractory Acute Severe Ulcerative Colitis,open
 NCT06660810,Amgen (AMGN),2,Talimogene Laherparepvec (GM-CSF expressing oncolytic HSV-1),CSF2RA,Soft Tissue Sarcoma,open
-NCT06662383,Eli Lilly and Company (LLY),3,Retatrutide,"GCGR, GIPR, GLP1R",Obesity,open
+NCT06662383,Eli Lilly and Company (LLY),3,Retatrutide,"GCGR, GIPR, GLP1R",Obesity,closed
 NCT06662786,Johnson & Johnson (JNJ),3,Amivantamab,"EGFR, MET",KRAS/NRAS and BRAF Wild-type Unresectable or Metastatic Left-sided Colorectal Cancer,open
 NCT06662994,Regeneron (REGN),4,Aflibercept,VEGFA,Diabetic Macular Edema,open
 NCT06663137,Relmada Therapeutics (RLMD),2,NDV01,"RRM1, TUBB",Non-Muscle Invasive Bladder Cancer,open
@@ -3272,13 +3272,13 @@ NCT06724016,Merck & Co (MRK),1,HM16390,IL2RB,Advanced Solid Tumors | Metastatic 
 NCT06724809,AstraZeneca (AZN) [lead]; AstraZeneca (AZN),3,eculizumab,C5,Neuromyelitis Optica Spectrum Disorder,open
 NCT06726148,Novartis AG (NVS),1/2,ECI830,CDK2,Advanced Hormone Receptor-positive/HER2-negative Breast Cancer | Advanced CCNE1-amplified Solid Tumors | Extensive-stage Small Cell Lung Cancer,open
 NCT06726161,Bristol Myers Squibb (BMY),1/2,RYZ801,GPC3,Glypican-3-positive Unresectable Hepatocellular Carcinoma,open
-NCT06727552,Celldex Therapeutics (CLDX),2,Barzolvolimab,KIT,Atopic Dermatitis,open
+NCT06727552,Celldex Therapeutics (CLDX),2,Barzolvolimab,KIT,Atopic Dermatitis,closed
 NCT06727565,Gilead Sciences (GILD) [lead]; Arcus Biosciences (RCUS),2,"Domvanalimab, Zimberelimab","TIGIT, PDCD1",Head and Neck Squamous Cell Carcinoma,open
 NCT06727604,Immunovant (IMVT),2,IMVT-1402,FCGRT,Graves' Disease,open
 NCT06728410,AstraZeneca (AZN) [collaborator]; Incyte (INCY),2,"Pemigatinib, Durvalumab","FGFR1, FGFR2, FGFR3, CD274",FGFR2 Fusion or Rearrangement-positive Advanced Intrahepatic Cholangiocarcinoma,open
 NCT06730347,MacroGenics (MGNX),2,Lorigerlimab,"CTLA4, PDCD1",Platinum-resistant Ovarian Cancer | Advanced Solid Tumors | Platinum-resistant Fallopian Tube Carcinoma | Platinum-resistant Primary Peritoneal Carcinoma | Ovarian Clear Cell Adenocarcinoma | Vulvar Clear Cell Adenocarcinoma | Vaginal Clear Cell Adenocarcinoma | Cervical Clear Cell Adenocarcinoma | Uterine Clear Cell Adenocarcinoma | Fallopian Tube Clear Cell Adenocarcinoma | Peritoneal Clear Cell Adenocarcinoma | Endometrial Cancer,open
 NCT06730542,BeOne Medicines (ONC),1,Zanubrutinib,BTK,Secondary Central Nervous System Lymphoma,open
-NCT06730750,Bristol-Myers Squibb (BMY),1/2,BMS-986490,CEACAM5,Advanced Solid Tumors,open
+NCT06730750,Bristol-Myers Squibb (BMY),1/2,BMS-986490,CEACAM5,Advanced Solid Tumors,closed
 NCT06731075,Oramed (ORMP),3,ORMD-0801,INSR,Type 2 Diabetes Mellitus,open
 NCT06731478,Merck & Co (MRK),3,Trastuzumab Deruxtecan,ERBB2,Metastatic HER2-positive Gastric Cancer | Metastatic HER2-positive Gastroesophageal Junction Cancer,open
 NCT06731907,Merck & Co (MRK),2,"Pembrolizumab, HER3-DXd","PDCD1, ERBB3",Advanced Non-Small Cell Lung Cancer,open
@@ -3295,7 +3295,7 @@ NCT06738017,BioMarin Pharmaceutical (BMRN),1,BMN 349,SERPINA1,Alpha-1 Antitrypsi
 NCT06739122,Eli Lilly and Company (LLY),3,Dulaglutide,GLP1R,Type 2 Diabetes Mellitus,open
 NCT06740045,AstraZeneca (AZN),3,Tezepelumab,TSLP,Severe Asthma | Chronic Rhinosinusitis with Nasal Polyps,open
 NCT06741969,Johnson & Johnson (JNJ),3,Nipocalimab,FCGRT,Moderate to Severe Sjogren's Disease,open
-NCT06742190,argenx (ARGX),3,Empasiprubart,C2,Multifocal Motor Neuropathy,open
+NCT06742190,argenx (ARGX),3,Empasiprubart,C2,Multifocal Motor Neuropathy,closed
 NCT06742723,AstraZeneca (AZN),3,Baxdrostat,CYP11B2,Chronic Kidney Disease | Hypertension,open
 NCT06742996,BeOne Medicines (ONC),3,Sonrotoclax,BCL2,Relapsed/Refractory Mantle Cell Lymphoma | B-Cell Lymphoma,open
 NCT06743126,Immatics (IMTX),3,IMA203,PRAME,Previously Treated Unresectable or Metastatic Cutaneous Melanoma,open
@@ -3322,7 +3322,7 @@ NCT06751238,Novartis AG (NVS),1,Secukinumab,IL17A,Juvenile Psoriatic Arthritis,o
 NCT06752668,Eli Lilly and Company (LLY),2,ORX750,HCRTR2,Narcolepsy Type 1 | Narcolepsy Type 2 | Idiopathic Hypersomnia,open
 NCT06752681,Day One Biopharmaceuticals (DAWN),1,DAY301,PTK7,Advanced Solid Tumors | Metastatic Solid Tumors,open
 NCT06752694,Incyte (INCY),2,Ruxolitinib,"JAK1, JAK2",Acquired Aplastic Anemia,open
-NCT06754462,Immunovant (IMVT),2,IMVT-1402,FCGRT,"Active, Difficult-to-treat Rheumatoid Arthritis",open
+NCT06754462,Immunovant (IMVT),2,IMVT-1402,FCGRT,"Active, Difficult-to-treat Rheumatoid Arthritis",closed
 NCT06755450,Dr. Reddy's Laboratories (RDY),1,AUR112,MALT1,Relapsed Advanced Lymphoma,open
 NCT06756061,Novartis (NVS),2,ruxolitinib,"JAK1, JAK2",Moderate-to-severe Chronic Graft-versus-Host Disease,open
 NCT06756308,Bristol-Myers Squibb (BMY),2,Enasidenib,IDH2,T-cell Lymphoma,open
@@ -3366,7 +3366,7 @@ NCT06773936,Novartis AG (NVS),2,Asciminib,ABL1,Philadelphia chromosome-positive 
 NCT06774131,UroGen Pharma (URGN),3,UGN-104,,Low-grade Upper Tract Urothelial Carcinoma,open
 NCT06774144,CorMedix (CRMD),3,Rezafungin,FKS1,Post-liver Transplant Infection | Fungal Infection,open
 NCT06774963,NextCure (NXTC),1,LNCB74,VTCN1,Ovarian Cancer | Breast Cancer | Endometrial Cancer | Biliary Tract Cancer | Non-Small Cell Lung Cancer | Advanced Solid Tumors,open
-NCT06775379,Xenon Pharmaceuticals (XENE),3,Azetukalner,"KCNQ2, KCNQ3",Major Depressive Disorder,open
+NCT06775379,Xenon Pharmaceuticals (XENE),3,Azetukalner,"KCNQ2, KCNQ3",Major Depressive Disorder,closed
 NCT06776250,Amgen (AMGN),2,Tarlatamab,"CD3E, DLL3",Astrocytic Tumor | Oligodendroglial Tumor,open
 NCT06777316,Cogent Biosciences (COGT),1/2,CGT4859,"FGFR2, FGFR3",Intrahepatic Cholangiocarcinoma | Cholangiocarcinoma | Advanced Solid Tumors,open
 NCT06780085,Merck & Co (MRK),2,"Raludotatug Deruxtecan, Ifinatamab Deruxtecan","CDH6, CD276",Previously Treated Stage IV Nonsquamous Non-Small Cell Lung Cancer,open
@@ -3417,7 +3417,7 @@ NCT06797635,Merck & Co (MRK),2,Patritumab deruxtecan,ERBB3,High-risk Early-stage
 NCT06798012,Takeda (TAK),2,TAK-411,,Chronic Inflammatory Demyelinating Polyradiculoneuropathy,open
 NCT06798558,Novartis (NVS),2,177Lu-PSMA-617 (lutetium Lu 177 vipivotide tetraxetan),FOLH1,High-risk Localized Prostate Adenocarcinoma,open
 NCT06798896,Supernus Pharmaceuticals (SUPN),2,SPN-817,ACHE,Focal Onset Seizures,open
-NCT06799000,Novartis AG (NVS),3,Remibrutinib,BTK,Moderate to Severe Hidradenitis Suppurativa,open
+NCT06799000,Novartis AG (NVS),3,Remibrutinib,BTK,Moderate to Severe Hidradenitis Suppurativa,closed
 NCT06799026,Pfizer (PFE),1,"Elranatamab, DC/MM fusion vaccine","CD3E, TNFRSF17",Relapsed or Refractory Multiple Myeloma | Relapsed Multiple Myeloma | Refractory Multiple Myeloma,open
 NCT06799247,Cartesian Therapeutics (RNAC),3,Decartes-08,TNFRSF17,Myasthenia Gravis,open
 NCT06800963,ImmunityBio (IBRX),1/2,rMBCG,,Non-Muscle Invasive Bladder Cancer,open
@@ -3455,7 +3455,7 @@ NCT06817382,Insmed (INSM),1,INS1201 (intrathecal AAV9 micro-dystrophin gene ther
 NCT06817720,Ascentage Pharma (AAPG),2,olverembatinib,ABL1,Chronic Phase Chronic Myeloid Leukemia,open
 NCT06817889,Gilead Sciences (GILD),2,Remdesivir,RdRp,Respiratory Syncytial Virus Upper Respiratory Tract Infection,open
 NCT06818643,Merck & Co (MRK),1/2,MK-3120,NECTIN4,Advanced Solid Tumors,open
-NCT06818812,Incyte (INCY),1,INCB186748,KRAS,KRAS G12D-mutated Advanced or Metastatic Solid Tumors,open
+NCT06818812,Incyte (INCY),1,INCB186748,KRAS,KRAS G12D-mutated Advanced or Metastatic Solid Tumors,closed
 NCT06820463,AbbVie (ABBV),2,Telisotuzumab Adizutecan,MET,Metastatic Colorectal Cancer,open
 NCT06821542,Incyte (INCY),3,INCA034176,CSF1R,Chronic Graft-versus-Host Disease,open
 NCT06822426,CorMedix (CRMD),3,taurolidine,,Central Line-Associated Bloodstream Infection,open
@@ -3474,7 +3474,7 @@ NCT06828991,Adaptive Biotechnologies (ADPT),2,Mosunetuzumab,"CD3E, MS4A1",Diffus
 NCT06829823,ImmunityBio (IBRX),2,N-803,IL2RB,Intermediate-risk Non-Muscle Invasive Papillary Bladder Cancer,open
 NCT06830044,Vanda Pharmaceuticals (VNDA),3,Milsaperidone,"DRD2, HTR2A",Major Depressive Disorder,open
 NCT06830668,Gilead Sciences (GILD),4,"BIC, FTC, TAF",pol,HIV Infection,open
-NCT06830798,AstraZeneca (AZN),3,Ravulizumab,C5,Delayed Graft Function after Kidney Transplantation,open
+NCT06830798,AstraZeneca (AZN),3,Ravulizumab,C5,Delayed Graft Function after Kidney Transplantation,closed
 NCT06830863,Azitra (AZTR),1/2,ATR04-484,IL36G,EGFR Inhibitor-associated Rash,open
 NCT06831370,Takeda (TAK),4,Brentuximab Vedotin,TNFRSF8,Hodgkin Lymphoma,open
 NCT06832410,Vertex Pharmaceuticals (VRTX),3,Zimislecel,INS,Type 1 Diabetes Mellitus,open
@@ -3489,7 +3489,7 @@ NCT06836557,Vanda Pharmaceuticals (VNDA),3,Tradipitant,TACR1,Idiopathic Gastropa
 NCT06836609,Regeneron (REGN),1/2,ALN-CIDEB,CIDEB,Metabolic Dysfunction-Associated Steatotic Liver Disease | Metabolic Dysfunction-Associated Steatohepatitis,open
 NCT06839053,BeOne Medicines (ONC),2,"Sonrotoclax, Rituximab, Zanubrutinib","BCL2, MS4A1, BTK",Chronic Lymphocytic Leukemia | Mantle Cell Lymphoma | Recurrent Chronic Lymphocytic Leukemia | Recurrent Mantle Cell Lymphoma | Recurrent Small Lymphocytic Lymphoma | Refractory Chronic Lymphocytic Leukemia | Refractory Mantle Cell Lymphoma | Refractory Small Lymphocytic Lymphoma | Small Lymphocytic Lymphoma,open
 NCT06840119,Immunocore (IMCR),1/2,IMC-R117C,"CD3E, PIWIL1",Advanced Cancer,open
-NCT06840392,Novartis AG (NVS),3,Remibrutinib,BTK,Moderate to Severe Hidradenitis Suppurativa,open
+NCT06840392,Novartis AG (NVS),3,Remibrutinib,BTK,Moderate to Severe Hidradenitis Suppurativa,closed
 NCT06840483,Bicycle Therapeutics (BCYC),2,Zelenectide pevedotin,NECTIN4,Advanced Breast Cancer,closed
 NCT06840834,Summit Therapeutics (SMMT),2,Ivonescimab,"PDCD1, VEGFA",Recurrent Pleural Mesothelioma,open
 NCT06841055,BioNTech (BNTX) [lead]; BioNTech (BNTX),2,Pumitamig,"CD274, VEGFA",Non-Small Cell Lung Cancer,open
@@ -3497,7 +3497,7 @@ NCT06841354,Merck & Co (MRK),3,"Sacituzumab tirumotecan, Pembrolizumab","TACSTD2
 NCT06841705,Takeda (TAK),2,Vedolizumab,"ITGA4, ITGB7",Immune Checkpoint Inhibitor-Related Colitis,open
 NCT06841770,Lineage Cell Therapeutics (LCTX),1,OPC1,,Cervical Spinal Cord Injury | Thoracic Spinal Cord Injury | Acute Spinal Cord Injury | Spinal Cord Injury | Chronic Spinal Cord Injury,open
 NCT06842355,Tyra Biosciences (TYRA),2,TYRA-300,FGFR3,Achondroplasia,open
-NCT06842498,Kyntra Bio (formerly FibroGen) (KYNB),2,FG-3246,CD46,Metastatic Castration-Resistant Prostate Cancer,open
+NCT06842498,Kyntra Bio (formerly FibroGen) (KYNB),2,FG-3246,CD46,Metastatic Castration-Resistant Prostate Cancer,closed
 NCT06842823,Astria Therapeutics (ATXS),3,navenibart,KLKB1,Hereditary Angioedema,open
 NCT06843239,Zura Bio (ZURA),2,Tibulizumab,"IL17A, TNFSF13B",Systemic Sclerosis,open
 NCT06843408,Incyte (INCY),1/2,INCA034176,CSF1R,Recurrent or Refractory Chronic Graft-versus-Host Disease,open
@@ -3516,9 +3516,9 @@ NCT06846671,BeOne Medicines (ONC),3,Tacabrutideg,BTK,Chronic Lymphocytic Leukemi
 NCT06847399,Eli Lilly and Company (LLY),2,Tirzepatide,"GIPR, GLP1R",Obesity | Overweight | Binge-Eating Disorder,open
 NCT06847867,GSK plc (GSK),2,Momelotinib,"ACVR1, JAK1, JAK2",Low-risk Myelodysplastic Syndrome,open
 NCT06848088,Regeneron (REGN),2,"Fianlimab, cemiplimab","LAG3, PDCD1",Melanoma,open
-NCT06848348,Dogwood Therapeutics (DWTX),2,Halneuron,SCN9A,Chemotherapy-induced Neuropathic Pain,open
+NCT06848348,Dogwood Therapeutics (DWTX),2,Halneuron,SCN9A,Chemotherapy-induced Neuropathic Pain,closed
 NCT06849713,BeOne Medicines (ONC),2,"Zanubrutinib, Sonrotoclax, Obinutuzumab, Tacabrutideg","BTK, BCL2, MS4A1",Treatment-naive Chronic Lymphocytic Leukemia | Treatment-naive Small Lymphocytic Lymphoma,open
-NCT06851559,Phathom Pharmaceuticals (PHAT),2,Vonoprazan,ATP4A,Eosinophilic Esophagitis,open
+NCT06851559,Phathom Pharmaceuticals (PHAT),2,Vonoprazan,ATP4A,Eosinophilic Esophagitis,closed
 NCT06852222,Johnson & Johnson (JNJ),3,Bleximenib,MEN1,Newly Diagnosed Acute Myeloid Leukemia,open
 NCT06852820,Novartis (NVS),2,Lu-PSMA-617,FOLH1,Hepatocellular Carcinoma | Metastatic Hepatocellular Carcinoma,open
 NCT06854003,BeOne Medicines (ONC),2,"Zanubrutinib, Sonrotoclax","BTK, BCL2",Treatment-naïve Mantle Cell Lymphoma | Mantle Cell Lymphoma,open
@@ -3575,7 +3575,7 @@ NCT06875973,Novartis AG (NVS),3,Pelacarsen,LPA,Atherosclerotic Cardiovascular Di
 NCT06876649,Eli Lilly and Company (LLY),4,Pirtobrutinib,BTK,Chronic Lymphocytic Leukemia | Non-Hodgkin Lymphoma,open
 NCT06876662,Eli Lilly and Company (LLY),4,Pirtobrutinib,BTK,Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma | Non-Hodgkin Lymphoma,open
 NCT06878261,AstraZeneca (AZN) [lead]; Amgen (AMGN),3,Tezepelumab,TSLP,Moderate to Very Severe Chronic Obstructive Pulmonary Disease,open
-NCT06878404,Johnson & Johnson (JNJ),3,Icotrokinra,IL23R,Active Psoriatic Arthritis,open
+NCT06878404,Johnson & Johnson (JNJ),3,Icotrokinra,IL23R,Active Psoriatic Arthritis,closed
 NCT06878560,United Therapeutics (UTHR),1/2,10 GE Xenokidney,,End-Stage Renal Disease,open
 NCT06878976,Axsome Therapeutics (AXSM),3,Solriamfetol,"SLC6A2, SLC6A3",Binge Eating Disorder,open
 NCT06879041,AstraZeneca (AZN),1,AZD2284,STEAP2,Metastatic Castration-Resistant Prostate Cancer,open
@@ -3616,7 +3616,7 @@ NCT06899126,Merck & Co (MRK),3,Trastuzumab Deruxtecan,ERBB2,HER2-overexpressing 
 NCT06902376,Regeneron (REGN) [collaborator]; Exelixis (EXEL),1,"XL092, Cemiplimab","AXL, KDR, MERTK, MET, PDCD1",BRAF Wild-type Anaplastic Thyroid Cancer | BRAF Wild-type Thyroid Cancer,open
 NCT06902519,Gilead Sciences (GILD),1,GS-0151,PDCD1,Rheumatoid Arthritis,open
 NCT06902558,Alphabet (GOOGL),2,ABBV-CLS-628,PAPPA,Autosomal Dominant Polycystic Kidney Disease,open
-NCT06903338,Vir Biotechnology (VIR),3,"Tobevibart, Elebsiran","HBsAg, HBx",Chronic Hepatitis D,open
+NCT06903338,Vir Biotechnology (VIR),3,"Tobevibart, Elebsiran","HBsAg, HBx",Chronic Hepatitis D,closed
 NCT06904170,AstraZeneca (AZN),2/3,"Durvalumab, Tremelimumab, Gemcitabine, Oxaliplatin","CD274, CTLA4, RRM1",Hepatocellular Carcinoma,open
 NCT06904261,BioMarin (acquirer) / Amicus (BMRN),3,Migalastat HCl,GLA,Fabry Disease,open
 NCT06904872,Jaguar Health (JAGX),2,Crofelemer,"ANO1, CFTR",Short Bowel Syndrome with Intestinal Failure,open
@@ -3683,7 +3683,7 @@ NCT06932263,AstraZeneca (AZN),2,Tozorakimab,IL33,Uncontrolled Asthma,open
 NCT06932562,Regeneron (REGN),3,Linvoseltamab,"CD3E, TNFRSF17",Multiple Myeloma,open
 NCT06933329,Bicycle Therapeutics (BCYC),2,Zelenectide pevedotin,NECTIN4,NECTIN4-amplified Advanced or Metastatic Non-Small Cell Lung Cancer,closed
 NCT06933472,Fortrea Holdings (FTRE),3,AP301 (iron-based phosphate binder),,Hyperphosphatemia | Dialysis-dependent Chronic Kidney Disease | End-Stage Renal Disease,open
-NCT06934226,Johnson & Johnson (JNJ),3,JNJ-77242113,IL23R,Moderate to Severe Plaque Psoriasis,open
+NCT06934226,Johnson & Johnson (JNJ),3,JNJ-77242113,IL23R,Moderate to Severe Plaque Psoriasis,closed
 NCT06934382,Beam (BEAM),1,BEAM-201,CD7,Relapsed/Refractory T-Cell Acute Lymphoblastic Leukemia | Relapsed/Refractory T-Cell Lymphoblastic Lymphoma,open
 NCT06934967,Novartis AG (NVS),3,LNP023,CFB,Paroxysmal Nocturnal Hemoglobinuria,open
 NCT06935357,Biogen (BIIB),3,Felzartamab,CD38,Immunoglobulin A Nephropathy,open
@@ -3693,7 +3693,7 @@ NCT06937099,Eli Lilly and Company (LLY),3,"Mirikizumab, Tirzepatide","IL23A, GIP
 NCT06937203,Arrowhead Pharmaceuticals (ARWR),1/2,ARO-ALK7,ACVR1C,Obesity | Type 2 Diabetes Mellitus,open
 NCT06937229,Bristol-Myers Squibb (BMY),3,"KarXT, KarX-EC","CHRM1, CHRM4",Agitation associated with Alzheimer's Disease,open
 NCT06937866,Exelixis (EXEL),1/2,"Zanzalintinib, Etoposide","AXL, KDR, MERTK, MET, TOP2A",Germ Cell Tumor,open
-NCT06939283,Werewolf (HOWL),1/2,WTX-330,"IL12RB1, IL12RB2",Advanced Solid Tumors | Metastatic Solid Tumors | Non-Hodgkin Lymphoma,open
+NCT06939283,Werewolf (HOWL),1/2,WTX-330,"IL12RB1, IL12RB2",Advanced Solid Tumors | Metastatic Solid Tumors | Non-Hodgkin Lymphoma,closed
 NCT06940180,Coherus Oncology (CHRS),2,Toripalimab,PDCD1,Sinonasal Cancer | Paranasal Sinus Neoplasms | Sinonasal Squamous Cell Carcinoma | Sinonasal Undifferentiated Carcinoma | Locally Advanced Head and Neck Cancer,open
 NCT06940440,TuHURA Biosciences (HURA),1,IFx-Hu2.0,TLR2,Advanced or Metastatic Merkel Cell Carcinoma,open
 NCT06940518,Summit Therapeutics (SMMT),2,Ivonescimab,"PDCD1, VEGFA",Advanced Clear Cell Renal Cell Carcinoma,open
@@ -3820,13 +3820,13 @@ NCT06989112,AstraZeneca (AZN),3,"Trastuzumab deruxtecan, Rilvegostomig, Pembroli
 NCT06989437,Pfizer (PFE),2/3,ponsegromab,GDF15,Cancer Cachexia | Metastatic Pancreatic Ductal Adenocarcinoma,open
 NCT06990399,Kodiak Sciences (KOD),3,KSI-101,"IL6, VEGFA",Macular Edema Secondary to Inflammation,open
 NCT06990529,Pharming Group (PHAR),2,Leniolisib,PIK3CD,PI3K-linked Primary Immunodeficiencies with Immune Dysregulation,open
-NCT06990880,GSK plc (GSK),1/2,GSK5458514,"CD3E, FOLH1",Prostate Cancer,open
+NCT06990880,GSK plc (GSK),1/2,GSK5458514,"CD3E, FOLH1",Prostate Cancer,closed
 NCT06991101,Incyte (INCY),2,Ruxolitinib,"JAK1, JAK2",Newly Diagnosed Glioblastoma | Brain Cancer | Adult Glioblastoma | MGMT-Unmethylated Glioblastoma | MGMT-Methylated Glioblastoma,open
-NCT06991114,Artiva Biotherapeutics (ARTV),2,AlloNK,FCGR3A,Refractory Rheumatoid Arthritis | Idiopathic Inflammatory Myopathies | Systemic Sclerosis | Rheumatoid Arthritis | Myositis | Scleroderma | Sjogren's Syndrome | Sjogren's Disease,open
+NCT06991114,Artiva Biotherapeutics (ARTV),2,AlloNK,FCGR3A,Refractory Rheumatoid Arthritis | Idiopathic Inflammatory Myopathies | Systemic Sclerosis | Rheumatoid Arthritis | Myositis | Scleroderma | Sjogren's Syndrome | Sjogren's Disease,closed
 NCT06991257,Pfizer (PFE),2,PF-07328948,BCKDK,Heart Failure,open
 NCT06991556,Novartis AG (NVS),2,JSB462,AR,Metastatic Hormone-sensitive Prostate Cancer,open
 NCT06992609,AstraZeneca (AZN),3,Durvalumab,CD274,Limited-stage Small Cell Lung Cancer,open
-NCT06993610,Zura Bio (ZURA),2,Tibulizumab,"IL17A, TNFSF13B",Hidradenitis Suppurativa,open
+NCT06993610,Zura Bio (ZURA),2,Tibulizumab,"IL17A, TNFSF13B",Hidradenitis Suppurativa,closed
 NCT06993675,Johnson & Johnson (JNJ),2,"Talquetamab, Teclistamab","CD3E, GPRC5D, TNFRSF17",Newly Diagnosed Multiple Myeloma,open
 NCT06993792,Eli Lilly and Company (LLY),3,Orforglipron,GLP1R,Obesity | Overweight | Type 2 Diabetes Mellitus,open
 NCT06994143,Cullinan Therapeutics (CGEM),1,CLN-978,"CD19, CD3E",Rheumatoid Arthritis,open
@@ -3881,7 +3881,7 @@ NCT07011043,Climb Bio (CLYM),1,Budoprutug,CD19,Systemic Lupus Erythematosus,open
 NCT07011576,McKesson (51%) / HCA Healthcare JV (MCK) [lead]; Takeda Pharmaceutical (TAK),2,fruquintinib,"FLT1, FLT4, KDR",Metastatic Colon Cancer | Metastatic Rectal Cancer | Metastatic Colorectal Cancer,open
 NCT07011589,argenx (ARGX),1/2,Efgartigimod,FCGRT,Epidermolysis Bullosa | Epidermolysis Bullosa Acquisita | Recessive Dystrophic Epidermolysis Bullosa | Dystrophic Epidermolysis Bullosa,open
 NCT07011667,Novo Nordisk (NVO),3,CagriSema,"CALCR, GLP1R",Obesity,open
-NCT07011706,Aclaris Therapeutics (ACRS),2,ATI-045,TSLP,Moderate-to-severe Atopic Dermatitis,open
+NCT07011706,Aclaris Therapeutics (ACRS),2,ATI-045,TSLP,Moderate-to-severe Atopic Dermatitis,closed
 NCT07011719,Arcus Biosciences (RCUS),3,Casdatifan,EPAS1,Metastatic Clear Cell Renal Cell Carcinoma | Advanced Clear Cell Renal Cell Carcinoma,open
 NCT07011732,Bristol-Myers Squibb (BMY),3,"Xanomeline, Trospium Chloride","CHRM1, CHRM4, CHRM2, CHRM3",Agitation Associated with Alzheimer's Disease,open
 NCT07011745,Bristol-Myers Squibb (BMY),3,"Xanomeline, Trospium Chloride","CHRM1, CHRM4, CHRM2, CHRM3",Agitation Associated with Alzheimer's Disease,open
@@ -3998,7 +3998,7 @@ NCT07062354,Johnson & Johnson (JNJ),2,Amivantamab,"EGFR, MET",Unresectable Local
 NCT07062965,Pfizer (PFE),3,PF-07248144,"KAT6A, KAT6B","HR-positive, HER2-negative Advanced or Metastatic Breast Cancer",open
 NCT07063212,Gilead Sciences (GILD),2,"Sacituzumab Govitecan, Cetuximab","TACSTD2, EGFR",Head and Neck Squamous Cell Carcinoma | Paranasal Sinus Cancer | Nasal Cavity Cancer | Oral Cavity Cancer | Oropharyngeal Cancer | Hypopharyngeal Cancer | Laryngeal Cancer | Oral Squamous Cell Carcinoma | Oropharyngeal Squamous Cell Carcinoma | Hypopharyngeal Squamous Cell Carcinoma | Laryngeal Squamous Cell Carcinoma | HPV-positive Oropharyngeal Squamous Cell Carcinoma,open
 NCT07063745,Bristol-Myers Squibb (BMY),2/3,BMS-986504,PRMT5,Metastatic Non-Small Cell Lung Cancer with Homozygous MTAP Deletion,open
-NCT07064122,AstraZeneca (AZN),1,AZD2962,IRAK4,Hematologic Malignancies,open
+NCT07064122,AstraZeneca (AZN),1,AZD2962,IRAK4,Hematologic Malignancies,closed
 NCT07064759,4D Molecular Therapeutics (FDMT),3,4D-150,"PGF, VEGFA, VEGFB, VEGFC",Neovascular Age-Related Macular Degeneration,open
 NCT07065773,Vanda Pharmaceuticals (VNDA),2,Trichostatin A,HDAC,Mild to Severe Toenail Onychomycosis,open
 NCT07066657,ArriVent BioPharma (AVBP),1,MRG007,CDH17,Advanced Solid Tumors | Colorectal Cancer | Gastric Cancer | Pancreatic Cancer,open
@@ -4249,7 +4249,7 @@ NCT07184931,Sanofi (SNY) [lead]; Teva Pharmaceutical Industries (TEVA),3,Duvakit
 NCT07184944,Sanofi (SNY) [lead]; Teva Pharmaceutical Industries (TEVA),3,Duvakitug,TNFSF15,Moderately to severely active Crohn's disease,open
 NCT07184996,Sanofi (SNY) [lead]; Teva Pharmaceutical Industries (TEVA),3,Duvakitug,TNFSF15,Moderately to severely active Ulcerative Colitis,open
 NCT07185009,Sanofi (SNY) [lead]; Teva Pharmaceutical Industries (TEVA),3,Duvakitug,TNFSF15,Moderately to severely active Ulcerative Colitis,open
-NCT07185945,Exelixis (EXEL),2,Zanzalintinib,"AXL, KDR, MERTK, MET",Advanced Urothelial Carcinoma,open
+NCT07185945,Exelixis (EXEL),2,Zanzalintinib,"AXL, KDR, MERTK, MET",Advanced Urothelial Carcinoma,closed
 NCT07185997,ArriVent BioPharma (AVBP),3,Firmonertinib,EGFR,Non-Small Cell Lung Cancer | Metastatic Non-Small Cell Lung Cancer | Locally Advanced Non-Small Cell Lung Cancer | EGFR PACC Mutation-positive Non-Small Cell Lung Cancer | EGFR Uncommon Mutation-positive Non-Small Cell Lung Cancer,open
 NCT07186101,Eli Lilly and Company (LLY),2,"LY4268989, Mirikizumab","ITGA4, ITGB7, IL23A",Moderately to severely active Ulcerative Colitis,open
 NCT07186842,BioNTech (BNTX),1/2,BNT329,CA19-9,Advanced Solid Tumors,open
@@ -4274,7 +4274,7 @@ NCT07192900,Iovance Biotherapeutics (IOVA),1,Tumor infiltrating lymphocytes (loc
 NCT07193394,Pfizer (PFE),2,"Tucatinib, Trastuzumab",ERBB2,HER2-negative Metastatic Breast Cancer | Unresectable Breast Cancer,open
 NCT07193550,Exelixis (EXEL),2,Zanzalintinib,"AXL, KDR, MERTK, MET",Advanced/Metastatic Bone Sarcoma,open
 NCT07194850,argenx (ARGX),2/3,Efgartigimod,FCGRT,Chronic Immune Thrombocytopenia,open
-NCT07194980,Merck & Co (MRK),2,"Nemtabrutinib, Lisocabtagene Maraleucel","BTK, CD19",Recurrent Chronic Lymphocytic Leukemia | Recurrent Small Lymphocytic Lymphoma | Refractory Chronic Lymphocytic Leukemia | Refractory Small Lymphocytic Lymphoma,open
+NCT07194980,Merck & Co (MRK),2,"Nemtabrutinib, Lisocabtagene Maraleucel","BTK, CD19",Recurrent Chronic Lymphocytic Leukemia | Recurrent Small Lymphocytic Lymphoma | Refractory Chronic Lymphocytic Leukemia | Refractory Small Lymphocytic Lymphoma,closed
 NCT07195682,Bristol-Myers Squibb (BMY),1,BMS-986506,CRBN,Advanced Clear Cell Renal Cell Carcinoma,open
 NCT07195916,Incyte (INCY),1,INCA036873,"CD3E, CD70",Advanced Solid Tumors | Hematologic Malignancies,open
 NCT07196501,Neurocrine Biosciences (NBIX),3,NBI-1065845,GRIA,Major Depressive Disorder,open
@@ -4345,7 +4345,7 @@ NCT07216079,Sanofi (SNY),3,rilzabrutinib,BTK,Chronic Immune Thrombocytopenia,ope
 NCT07216105,Fate (FATE),1,FT836,"MICA, MICB",Non-Small Cell Lung Cancer | Advanced Solid Tumors | Colorectal Cancer | Breast Cancer | Ovarian Cancer | Endometrial Carcinoma | Head and Neck Squamous Cell Carcinoma,open
 NCT07216482,Merck & Co (MRK),3,Enlicitide,PCSK9,Hypercholesterolemia,open
 NCT07216703,Merck & Co (MRK),3,Sacituzumab Tirumotecan,TACSTD2,Cervical Cancer,open
-NCT07217015,Kymera Therapeutics (KYMR),2,KT-621,STAT6,Moderate to Severe Atopic Dermatitis,open
+NCT07217015,Kymera Therapeutics (KYMR),2,KT-621,STAT6,Moderate to Severe Atopic Dermatitis,closed
 NCT07217067,Novartis AG (NVS),2,PKN605,HDAC6,Atrial Fibrillation,open
 NCT07217301,Takeda (TAK),3,TAK-928,"IL2RA, PDCD1",Immunotherapy-resistant Squamous Non-Small Cell Lung Cancer,open
 NCT07217496,ImmunityBio (IBRX),1,Nogapendekin Alfa Inbakicept,"IL2RB, IL2RG",Metastatic Urothelial Carcinoma | Urothelial Carcinoma | Locally Advanced Urothelial Carcinoma | Bladder Cancer,open
@@ -4439,7 +4439,7 @@ NCT07226063,Exelixis (EXEL),2,"Zanzalintinib, Durvalumab","AXL, KDR, MERTK, MET,
 NCT07226089,Pfizer (PFE),3,Somatrogon,GHR,Idiopathic Short Stature | Small for Gestational Age,open
 NCT07226349,BeOne Medicines (ONC),1,BG-75098,CDK2,Advanced Solid Tumors,open
 NCT07226661,Supernus Pharmaceuticals (SUPN),2,SPN-821,SESN2,Major Depressive Disorder,open
-NCT07226752,Genmab (GMAB) [lead]; AbbVie (ABBV),3,Epcoritamab,"CD3E, MS4A1",Relapsed/Refractory Diffuse Large B-cell Lymphoma,open
+NCT07226752,Genmab (GMAB) [lead]; AbbVie (ABBV),3,Epcoritamab,"CD3E, MS4A1",Relapsed/Refractory Diffuse Large B-cell Lymphoma,closed
 NCT07226765,Amgen (AMGN),3,Maridebart cafraglutide,"GIPR, GLP1R",Obstructive Sleep Apnea,open
 NCT07226791,AbbVie (ABBV),2,AGN-151607-DP,SNAP25,Ventral Hernia,open
 NCT07226843,Eli Lilly and Company (LLY),1,LY4584180,BCL6,Non-Hodgkin Lymphoma | Diffuse Large B-Cell Lymphoma | Follicular Lymphoma,open
@@ -4467,7 +4467,7 @@ NCT07228832,Summit Therapeutics (SMMT),3,Ivonescimab,"PDCD1, VEGFA",Metastatic C
 NCT07230288,AbbVie (ABBV),2,ABBV-142,LPAR1,Idiopathic Pulmonary Fibrosis,open
 NCT07230353,Xencor (XNCR),1,Plamotamab,"CD3E, MS4A1",Rheumatoid Arthritis,open
 NCT07230834,Regeneron (REGN),1,Pozelimab,C5,Geographic Atrophy,open
-NCT07230860,Johnson & Johnson (JNJ),2,JNJ-95597528,"IL13, TSLP",Moderate to Severe Atopic Dermatitis,open
+NCT07230860,Johnson & Johnson (JNJ),2,JNJ-95597528,"IL13, TSLP",Moderate to Severe Atopic Dermatitis,closed
 NCT07231419,Vertex Pharmaceuticals (VRTX),3,Suzetrigine,SCN10A,Diabetic Peripheral Neuropathic Pain,open
 NCT07231952,AbbVie (ABBV) [collaborator]; Eli Lilly and Company (LLY),2,"Pirtobrutinib, Venetoclax, Rituximab","BTK, BCL2, MS4A1",Waldenström's Macroglobulinemia | Lymphoplasmacytic Lymphoma,open
 NCT07232602,Merck & Co (MRK),1/2,MK-3120,NECTIN4,Urothelial Cancer,open
@@ -4629,7 +4629,7 @@ NCT07301320,AN2 Therapeutics (ANTX),2,Epetraborole,leuS,Mycobacterium Abscessus 
 NCT07301424,Amgen (AMGN),2,"blinatumomab, ponatinib","CD19, CD3E, ABL1",Philadelphia chromosome-positive Acute Lymphoblastic Leukemia | BCR-ABL Positive B-cell Acute Lymphoblastic Leukemia,open
 NCT07302347,Merck & Co (MRK),1/2,Pembrolizumab,PDCD1,Pediatric Solid Tumors | Merkel Cell Carcinoma | Pediatric Lymphoma,open
 NCT07303686,Johnson & Johnson (JNJ),4,Ustekinumab,IL12B,Crohn's disease | Ulcerative Colitis,open
-NCT07303907,Definium Therapeutics (DFTX),2,DT402,SLC6A4,Autism Spectrum Disorder,open
+NCT07303907,Definium Therapeutics (DFTX),2,DT402,SLC6A4,Autism Spectrum Disorder,closed
 NCT07304154,Gilead Sciences (GILD),1,KITE-363,"CD19, MS4A1",Chronic Inflammatory Demyelinating Polyneuropathy | Myasthenia Gravis | Multiple Sclerosis,open
 NCT07306832,AbbVie (ABBV),1,Pivekimab Sunirine,IL3RA,Relapsed or Refractory Acute Myeloid Leukemia,open
 NCT07306949,AstraZeneca (AZN),4,Acoramidis,TTR,Transthyretin Amyloid Cardiomyopathy,open
@@ -4791,7 +4791,7 @@ NCT07410455,Can-Fite BioPharma (CANF),2,Piclidenoson,ADORA3,Lowe Syndrome,open
 NCT07410507,Eli Lilly and Company (LLY),2,Brenipatide,"GIPR, GLP1R",Schizophrenia,open
 NCT07411560,Novo Nordisk (NVO),1,"NNC0480-0389 (long acting GIP analogue), Cagrilintide","GIPR, CALCR",Overweight | Obesity,open
 NCT07412470,Sanofi (SNY),2/3,Frexalimab,CD40LG,Kidney Transplant Rejection,open
-NCT07412496,Bausch + Lomb (BLCO),2,BL1332,TRPV1,Postoperative Ocular Pain,open
+NCT07412496,Bausch + Lomb (BLCO),2,BL1332,TRPV1,Postoperative Ocular Pain,closed
 NCT07412704,Bristol-Myers Squibb (BMY),1/2,BMS-986528,CD19,Refractory Rheumatoid Arthritis,open
 NCT07412756,Eli Lilly and Company (LLY),3,Brenipatide,"GIPR, GLP1R",Major Depressive Disorder,open
 NCT07414836,BeOne Medicines (ONC),1,BG-C0979,ADAM9,Advanced Solid Tumors,open
@@ -4821,7 +4821,7 @@ NCT07428044,AstraZeneca (AZN),2,Trastuzumab Deruxtecan,ERBB2,Non-Small Cell Lung
 NCT07428538,Bausch Health (BHC) [lead]; Bausch Health (BHC),3,Larsucosterol,"DNMT1, DNMT3A, DNMT3B",Alcohol-associated Hepatitis,open
 NCT07428616,Exelixis (EXEL),2,Zanzalintinib,"AXL, KDR, MERTK, MET",Recurrent or Progressive Meningioma,open
 NCT07429240,Precision BioSciences (DTIL),1/2,PBGENE-DMD,DMD,Duchenne Muscular Dystrophy,open
-NCT07430059,Vivani Medical (VANI),1,Semaglutide,GLP1R,Obesity | Overweight,open
+NCT07430059,Vivani Medical (VANI),1,Semaglutide,GLP1R,Obesity | Overweight,closed
 NCT07430306,AstraZeneca (AZN) [lead]; ICON plc (ICLR),3,Anifrolumab,IFNAR1,Systemic Lupus Erythematosus,open
 NCT07430917,IQVIA (IQV),2,J147,ATP5F1A,Acute Ischemic Stroke,open
 NCT07430956,Regeneron (REGN),3,"REGN7508, REGN9933",F11,Atrial Fibrillation,open
@@ -4876,7 +4876,7 @@ NCT07455383,Alkermes plc (ALKS),3,ALKS 2680,HCRTR2,Narcolepsy Type 1,open
 NCT07455734,BioNTech (BNTX) [lead]; BioNTech (BNTX),1/2,BNT3214,"PVRIG, TIGIT",Advanced Solid Tumors,open
 NCT07455851,Regeneron (REGN),1/2,"REGN17372, Linvoseltamab","CD28, GPRC5D, CD3E, TNFRSF17",Relapsed/Refractory Multiple Myeloma,open
 NCT07456033,GSK plc (GSK),3,Depemokimab,IL5,Type 2 Asthma,open
-NCT07456826,Harrow (HROW),4,Chloroprocaine,SCN (voltage-gated sodium channel alpha subunits),Diabetic Macular Edema | Age-Related Macular Degeneration | Retinal Vein Occlusion | Diabetic Retinopathy,open
+NCT07456826,Harrow (HROW),4,Chloroprocaine,SCN (voltage-gated sodium channel alpha subunits),Diabetic Macular Edema | Age-Related Macular Degeneration | Retinal Vein Occlusion | Diabetic Retinopathy,closed
 NCT07456891,Novartis AG (NVS),3,Remibrutinib,BTK,Indication of the Parent Protocol,open
 NCT07457918,Verrica Pharmaceuticals (VRCA) [lead]; Veeva Systems (VEEV),3,VP-102 (cantharidin),PPP2CA,Common Warts (Verruca Vulgaris),open
 NCT07459543,Bristol-Myers Squibb (BMY),4,"Nivolumab, Relatlimab","PDCD1, LAG3",Unresectable Melanoma | Metastatic Melanoma,open
@@ -5070,7 +5070,7 @@ NCT07553663,Corcept Therapeutics (CORT),1,Miricorilant,NR3C1,Nonalcoholic Steato
 NCT07554339,Merck & Co (MRK),3,Calderasib,KRAS,Non-Small Cell Lung Cancer,open
 NCT07554521,BeOne Medicines (ONC),2,Tislelizumab,PDCD1,Locally Advanced Unresectable or Metastatic Gastric Adenocarcinoma | Locally Advanced Unresectable or Metastatic Esophageal Squamous Cell Carcinoma | Locally Advanced Unresectable or Metastatic Gastroesophageal Junction Adenocarcinoma,open
 NCT07555483,Grifols SA (GRFS),3,Alpha-1 15%,ELANE,Alpha-1 Antitrypsin Deficiency,open
-NCT07557056,Merck & Co (MRK),2,"Nemtabrutinib, Venetoclax","BTK, BCL2",Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma,open
+NCT07557056,Merck & Co (MRK),2,"Nemtabrutinib, Venetoclax","BTK, BCL2",Chronic Lymphocytic Leukemia | Small Lymphocytic Lymphoma,closed
 NCT07557420,AstraZeneca (AZN),3,Ravulizumab,C5,Neuromyelitis Optica Spectrum Disorder,open
 NCT07557953,Novo Nordisk (NVO),1,Cagrilintide,CALCR,Overweight | Obesity,open
 NCT07559396,Incyte (INCY),1,INCB123667,CDK2,Renal Impairment,open
@@ -5119,7 +5119,7 @@ NCT07577843,Johnson & Johnson (JNJ),3,JNJ-78934804,"IL23A, TNF",Moderately to se
 NCT07577856,Johnson & Johnson (JNJ),3,JNJ-78934804,"IL23A, TNF",Moderately to severely active Ulcerative Colitis,open
 NCT07578363,Alcon (ALC),3,Apraclonidine,ADRA2A,Ocular Hyperemia,open
 NCT07578467,Aprea Therapeutics (APRE),1/2,ATRN-119,ATR,Early-stage Resectable HPV-positive Oropharyngeal Squamous Cell Carcinoma,open
-NCT07578558,ImmunityBio (IBRX),2,Nogapendekin alfa inbakicept,"IL2RB, IL2RG",Sepsis with Persistent Lymphopenia | Septic Shock | Persistent Lymphopenia,open
+NCT07578558,ImmunityBio (IBRX),2,Nogapendekin alfa inbakicept,"IL2RB, IL2RG",Sepsis with Persistent Lymphopenia | Septic Shock | Persistent Lymphopenia,closed
 NCT07578571,Immunome (IMNM),1,IM-1617,,Colorectal Cancer | Non-Small Cell Lung Cancer | Breast Cancer | Esophageal Cancer | Gastric Cancer | Advanced Cancer,open
 NCT07578584,Novo Nordisk (NVO),1,NNC0497-0040,,Type 1 Diabetes Mellitus | Overweight | Obesity,open
 NCT07578649,Pfizer (PFE),3,PF-08634404,"PDCD1, VEGFA",Advanced or Recurrent Mismatch Repair-proficient Endometrial Cancer,open
@@ -5261,7 +5261,7 @@ NCT07637513,Amgen (AMGN),3,Tarlatamab,"CD3E, DLL3",Limited-stage Small Cell Lung
 NCT07637578,McKesson (51%) / HCA Healthcare JV (MCK) [lead]; Pfizer (PFE),2,Elranatamab,"CD3E, TNFRSF17",Relapsed/Refractory Multiple Myeloma | Refractory Multiple Myeloma | Relapsed Multiple Myeloma,open
 NCT07637734,Verrica Pharmaceuticals (VRCA) [lead]; Veeva Systems (VEEV),3,VP-102 (cantharidin),PPP2CA,Common Warts (Verruca Vulgaris),open
 NCT07637851,Regeneron (REGN),1/2,Ubamatamab,"CD3E, MUC16",Ovarian Cancer,open
-NCT07638566,argenx (ARGX),2/3,Empasiprubart,C2,Chronic Inflammatory Demyelinating Polyradiculoneuropathy,open
+NCT07638566,argenx (ARGX),2/3,Empasiprubart,C2,Chronic Inflammatory Demyelinating Polyradiculoneuropathy,closed
 NCT07638683,Johnson & Johnson (JNJ),2,"Teclistamab, Daratumumab","CD3E, TNFRSF17, CD38",Newly Diagnosed Multiple Myeloma | Light Chain Amyloidosis,open
 NCT07639021,Novo Nordisk (NVO),2,NNC0662-0419,"GCGR, GIPR, GLP1R",Obesity,open
 NCT07639047,Adlai Nortye (ANL),1,AN8025,"CD274, CD28, CTLA4, HLA-DRA",Advanced Solid Tumors,open
@@ -5333,9 +5333,9 @@ NCT07671001,GSK plc (GSK),3,Depemokimab,IL5,Asthma,open
 NCT07671339,BeOne Medicines (ONC) [collaborator]; Elicio (ELTX),1,"ELI-002 7P, Tislelizumab","KRAS, PDCD1",Pancreatic Cancer,open
 NCT07671911,Trevi (TRVI),3,Nalbuphine,"OPRK1, OPRM1",Idiopathic Pulmonary Fibrosis-related Chronic Cough,open
 NCT07671924,Trevi (TRVI),2,Nalbuphine,"OPRK1, OPRM1",Refractory Chronic Cough,open
-NCT07672782,Pfizer (PFE),2,Tisotumab Vedotin,F3,Squamous Cell Carcinoma of the Vulva | Recurrent or Metastatic Squamous Cell Carcinoma of the Vulva,open
+NCT07672782,Pfizer (PFE),2,Tisotumab Vedotin,F3,Squamous Cell Carcinoma of the Vulva | Recurrent or Metastatic Squamous Cell Carcinoma of the Vulva,closed
 NCT07673107,AbbVie (ABBV),2,AGN-151607-DP,SNAP25,Upper Limb Essential Tremor,open
-NCT07673367,Merck & Co (MRK),2,Nemtabrutinib,BTK,Relapsed Mantle Cell Lymphoma | Refractory Mantle Cell Lymphoma,open
+NCT07673367,Merck & Co (MRK),2,Nemtabrutinib,BTK,Relapsed Mantle Cell Lymphoma | Refractory Mantle Cell Lymphoma,closed
 NCT07673627,argenx (ARGX),2,Empasiprubart,C2,Acetylcholine Receptor Antibody Seropositive Generalized Myasthenia Gravis | Myasthenia Gravis | Generalized Myasthenia Gravis,open
 NCT07673744,TG Therapeutics (TGTX),2,Ublituximab,MS4A1,Myasthenia Gravis,open
 NCT07674290,Rhythm Pharmaceuticals (RYTM),4,Setmelanotide,MC4R,Bardet-Biedl Syndrome | Alström Syndrome,open
@@ -5645,7 +5645,7 @@ NCT07801027,Merck & Co (MRK),4,Pembrolizumab,PDCD1,Malignant Neoplasm | Gastric 
 NCT07801495,Novartis AG (NVS),2,DDY391,VAV1,Moderate to Severe Psoriatic Arthritis,open
 NCT07802626,AstraZeneca (AZN) [collaborator]; Guardant Health (GH),3,Capivasertib,"AKT1, AKT2, AKT3","Hormone Receptor-positive, HER2-negative Metastatic Breast Cancer",open
 NCT07802704,GSK plc (GSK),3,Risvutatug rezetecan,CD276,Metastatic Castration-resistant Prostate Cancer,open
-NCT07803562,Immunocore (IMCR),2,Dexamethasone,NR3C1,Metastatic Uveal Melanoma,open
+NCT07803562,Immunocore (IMCR),2,Dexamethasone,NR3C1,Metastatic Uveal Melanoma,closed
 NCT07803679,Amgen (AMGN),4,Evolocumab,PCSK9,Coronary Artery Disease | Subclinical Atheroma | Atherosclerotic Plaque,open
 NCT07803744,Eli Lilly and Company (LLY),1,Tirzepatide,"GIPR, GLP1R",Type 1 Diabetes Mellitus | Overweight | Obesity,open
 NCT07804004,CRISPR Therapeutics (CRSP),1/2,CTX112,CD19,Progressive Multiple Sclerosis | Neuromyelitis Optica | Myelin Oligodendrocyte Glycoprotein Antibody-associated Disease | Autoimmune Encephalitis | Stiff-Person Syndrome,open

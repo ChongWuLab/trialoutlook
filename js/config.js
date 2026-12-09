@@ -22,8 +22,9 @@ window.SITE = {
   // Optional contact e-mail shown on the Contribute page. Leave "" to hide.
   contactEmail: "",
 
-  // Data cut of the results shown on the site (the paper's data cut).
-  snapshotDate: "2026-10-20",
+  // Data cut of the results shown on the site (readout ledger and benchmark status, 8 Dec 2026; the paper's data
+  // cut for the initial cohort is 20 Oct 2026).
+  snapshotDate: "2026-12-08",
 
   // -------- Paper --------
   paper: {
