@@ -34,6 +34,7 @@ const pct1 = (a, b) => `${((100 * a) / b).toFixed(1)}%`;
   const NAV = [
     ["index.html", "home", "Overview"],
     ["results.html", "results", "Results"],
+    ["forecasts.html", "forecasts", "Trial forecasts"],
     ["benchmark.html", "benchmark", "Benchmark"],
     ["preliminary.html", "preliminary", "Preliminary results"],
     ["contribute.html", "contribute", "Contribute"],
@@ -64,7 +65,7 @@ const pct1 = (a, b) => `${((100 * a) / b).toFixed(1)}%`;
       <footer class="foot"><div class="wrap">
         <div class="row">
           <div>${S.name} · data cut ${fmtDate(S.snapshotDate)} · forecasts recorded before outcome disclosure</div>
-          <div>Research resource only. Not medical, clinical or investment advice.</div>
+          <div>Research resource only. Not medical, clinical or investment advice. <a href="forecasts.html#disclaimer">Disclaimer</a> · <a href="changelog.html">Change log</a></div>
         </div>
         <div class="lic">The contents of this site are available under a
           <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)</a>.

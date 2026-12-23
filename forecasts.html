@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trial forecasts · TrialOutlook</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z' fill='%23C96442'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=32">
+  <script src="js/config.js?v=29"></script>
+</head>
+<body data-page="forecasts">
+  <div id="site-header"></div>
+
+  <section class="wrap pagehead">
+    <div class="eyebrow">Adjudicated trials · data cut 8 Dec 2026</div>
+    <h1>Trial forecasts</h1>
+  </section>
+
+  <section class="wrap">
+    <div class="card disc" id="disclaimer">
+      <h3>Disclaimer</h3>
+      <ul>
+        <li>For research only. Not medical, clinical, regulatory or investment advice.</li>
+        <li>Rationales are unedited output of AI models and have not been checked by hand. They can contain errors, including
+          statements a model made from memory.</li>
+        <li>A forecast is an estimate of whether a trial meets its primary endpoint. It is not a judgement of a company, a
+          product or its safety.</li>
+        <li>This site is not affiliated with or endorsed by the trial sponsors.</li>
+        <li>Outcome labels follow our adjudication rules and may be corrected. Corrections are listed in the
+          <a href="changelog.html">change log</a>.</li>
+      </ul>
+    </div>
+
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search NCT ID, intervention, sponsor, evidence" aria-label="Search trials" autocomplete="off">
+      <select id="f-phase" aria-label="Phase"><option value="">All phases</option></select>
+      <select id="f-outcome" aria-label="Outcome"><option value="">All outcomes</option><option value="success">Success</option><option value="failure">Failure</option></select>
+      <span class="count" id="count"></span>
+      <a class="btn ghost small" href="downloads/trialoutlook_forecasts_114.csv" download>Download CSV</a>
+    </div>
+    <p class="note">Numbers are predicted probabilities of success; red marks an incorrect call at 0.5. Open a trial to read the rationales.</p>
+    <div id="list"></div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/common.js?v=26"></script>
+  <script src="js/forecasts.js?v=1"></script>
+</body>
+</html>

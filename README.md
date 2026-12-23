@@ -22,15 +22,15 @@ A prospective benchmark for clinical trial outcome forecasts.
   has been reported; everything else stays unresolved. Every label links its primary source.
 
 The site publishes the adjudicated readouts (the 45 benchmark readouts and the 69 of the initial cohort) with their
-evidence, and the benchmark trial list (NCT ID, company, phase, drug, drug targets and disease). Evidence dossiers, model inputs and the forecast values of the benchmark trials are not
-published.
+evidence, the forecasts and model rationales of these 114 trials, and the benchmark trial list (NCT ID, company, phase,
+drug, drug targets and disease). Evidence dossiers, model inputs and the forecasts of open trials are not published.
 
 ## Repository layout
 
 This repository contains only the static website (GitHub Pages, `main` branch root).
 
 ```
-index.html / results.html / benchmark.html / preliminary.html / contribute.html
+index.html / results.html / forecasts.html / benchmark.html / preliminary.html / contribute.html / changelog.html
 predictions.html  redirect to benchmark.html (old link)
 css/          styling
 js/config.js  deployment config: site name, domain, repo, paper (edit here only)
