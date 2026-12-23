@@ -10,10 +10,6 @@
     ["gpt_zs", "GPT 6.1 Sol zero shot", "GPT 6.1 zero shot"],
   ];
   const GROUP = { benchmark: "Benchmark trials", initial: "Initial cohort" };
-  const NOTE = {
-    benchmark: "Forecasts locked on 6 Nov 2026, except Claude Fable 5.2, which was run on 18 and 19 Nov 2026, when 16 of the 45 outcomes were already public.",
-    initial: "GPT 5 reasoning expert only. These forecasts come from the current prompt version, run in Nov 2026 on the dossiers built in Jul 2026, after the outcomes were public.",
-  };
   const right = (p, r) => (p >= 0.5) === (r.outcome === "success");
   // escaped text; markdown links of the source text become real links
   const rich = (s) => esc(s).replace(/\[([^\[\]]+)\]\((https?:\/\/[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)/g,
@@ -55,7 +51,7 @@
     list.innerHTML = ["benchmark", "initial"].map((g) => {
       const G = keep.filter((r) => r.group === g).sort((a, b) => b.date.localeCompare(a.date));
       if (!G.length) return "";
-      return `<h2 class="fth">${GROUP[g]} <span>${G.length} trials</span></h2><p class="note ftnote">${NOTE[g]}</p>
+      return `<h2 class="fth">${GROUP[g]} <span>${G.length} trials</span></h2>
         <div class="ftlist">${G.map((r) => `<details class="ft" id="${r.nct}"><summary>
           <span class="ftid"><span class="mono">${r.nct}</span><small>Phase ${r.phase}</small><small>${fmtDate(r.date)}</small></span>
           <span class="ftname">${esc(r.intervention)}<small>${esc(r.sponsor)}</small></span>

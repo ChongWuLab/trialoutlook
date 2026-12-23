@@ -64,7 +64,7 @@ const pct1 = (a, b) => `${((100 * a) / b).toFixed(1)}%`;
     footer.innerHTML = `
       <footer class="foot"><div class="wrap">
         <div class="row">
-          <div>${S.name} · data cut ${fmtDate(S.snapshotDate)} · forecasts recorded before outcome disclosure</div>
+          <div>${S.name} · data cut ${fmtDate(S.snapshotDate)}</div>
           <div>Research resource only. Not medical, clinical or investment advice. <a href="forecasts.html#disclaimer">Disclaimer</a> · <a href="changelog.html">Change log</a></div>
         </div>
         <div class="lic">The contents of this site are available under a
