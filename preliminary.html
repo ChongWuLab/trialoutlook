@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Preliminary results · TrialOutlook</title>
-  <meta name="description" content="Prospective results of TrialOutlook: 45 benchmark readouts first disclosed from 7 November to 8 December 2026, 69 adjudicated readouts of the initial cohort and the 5,809 trial benchmark.">
+  <meta name="description" content="Prospective results of TrialOutlook: 66 benchmark readouts first disclosed from 7 November to 29 December 2026, 69 adjudicated readouts of the initial cohort and the 5,809 trial benchmark.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z' fill='%23C96442'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=31">
-  <script src="js/config.js?v=29"></script>
+  <script src="js/config.js?v=30"></script>
 </head>
 <body data-page="preliminary">
   <div id="site-header"></div>
@@ -29,18 +29,18 @@
       <ol class="tline">
         <li><b>Oct 2026</b><span>Evidence dossiers built for the 5,809 benchmark trials</span></li>
         <li><b>6 Nov</b><span>Forecasts locked</span></li>
-        <li><b>7 Nov to 8 Dec</b><span>45 readouts adjudicated under prespecified rules</span></li>
+        <li><b>7 Nov to 29 Dec</b><span>66 readouts adjudicated under prespecified rules</span></li>
       </ol>
       <div class="prtable">
         <table class="t">
           <thead><tr><th>Method</th><th class="num">ROC AUC</th><th class="num">AP</th>
             <th class="num">Sensitivity</th><th class="num">Specificity</th></tr></thead>
           <tbody>
-            <tr><td class="name">GPT 5 reasoning expert</td><td class="num">0.642</td><td class="num">0.720</td><td class="num">53.8% (14/26)</td><td class="num">63.2% (12/19)</td></tr>
-            <tr><td class="name">Claude Opus 5.5 reasoning expert</td><td class="num">0.780</td><td class="num">0.852</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
-            <tr><td class="name">Claude Opus 5.5 zero shot</td><td class="num">0.809</td><td class="num">0.859</td><td class="num">84.6% (22/26)</td><td class="num">57.9% (11/19)</td></tr>
-            <tr><td class="name">GPT 6.1 Sol zero shot</td><td class="num">0.784</td><td class="num">0.850</td><td class="num">96.2% (25/26)</td><td class="num">21.1% (4/19)</td></tr>
-            <tr><td class="name">Claude Fable 5.2 reasoning expert</td><td class="num">0.830</td><td class="num">0.892</td><td class="num">88.5% (23/26)</td><td class="num">47.4% (9/19)</td></tr>
+            <tr><td class="name">GPT 5 reasoning expert</td><td class="num">0.719</td><td class="num">0.762</td><td class="num">59.5% (22/37)</td><td class="num">72.4% (21/29)</td></tr>
+            <tr><td class="name">Claude Opus 5.5 reasoning expert</td><td class="num">0.808</td><td class="num">0.868</td><td class="num">89.2% (33/37)</td><td class="num">51.7% (15/29)</td></tr>
+            <tr><td class="name">Claude Opus 5.5 zero shot</td><td class="num">0.823</td><td class="num">0.867</td><td class="num">89.2% (33/37)</td><td class="num">44.8% (13/29)</td></tr>
+            <tr><td class="name">GPT 6.1 Sol zero shot</td><td class="num">0.821</td><td class="num">0.859</td><td class="num">97.3% (36/37)</td><td class="num">27.6% (8/29)</td></tr>
+            <tr><td class="name">Claude Fable 5.2 reasoning expert</td><td class="num">0.859</td><td class="num">0.875</td><td class="num">91.9% (34/37)</td><td class="num">51.7% (15/29)</td></tr>
           </tbody>
         </table>
       </div>

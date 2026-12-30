@@ -5,7 +5,7 @@
   const rows = await loadJSON("data/readouts.json");
 
   const GROUP = {
-    benchmark: "Benchmark trials · first disclosed 7 Nov to 8 Dec 2026",
+    benchmark: "Benchmark trials · first disclosed 7 Nov to 29 Dec 2026",
     initial: "Initial cohort · adjudicated by 20 Oct 2026",
   };
   const table = new Tabulator("#grid", {

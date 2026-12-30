@@ -1,4 +1,109 @@
 nct_id,method,success_probability
+NCT04057898,GPT 5 reasoning expert,0.1338
+NCT04057898,Claude Opus 5.5 reasoning expert,0.0850
+NCT04057898,Claude Opus 5.5 zero shot,0.0900
+NCT04057898,GPT 6.1 Sol zero shot,0.2000
+NCT04057898,Claude Fable 5.2 reasoning expert,0.0750
+NCT07656727,GPT 5 reasoning expert,0.4625
+NCT07656727,Claude Opus 5.5 reasoning expert,0.8700
+NCT07656727,Claude Opus 5.5 zero shot,0.9200
+NCT07656727,GPT 6.1 Sol zero shot,0.8400
+NCT07656727,Claude Fable 5.2 reasoning expert,0.8450
+NCT06129864,GPT 5 reasoning expert,0.1962
+NCT06129864,Claude Opus 5.5 reasoning expert,0.2800
+NCT06129864,Claude Opus 5.5 zero shot,0.2200
+NCT06129864,GPT 6.1 Sol zero shot,0.3200
+NCT06129864,Claude Fable 5.2 reasoning expert,0.2000
+NCT06015737,GPT 5 reasoning expert,0.5175
+NCT06015737,Claude Opus 5.5 reasoning expert,0.8150
+NCT06015737,Claude Opus 5.5 zero shot,0.7400
+NCT06015737,GPT 6.1 Sol zero shot,0.8100
+NCT06015737,Claude Fable 5.2 reasoning expert,0.7400
+NCT05133531,GPT 5 reasoning expert,0.7725
+NCT05133531,Claude Opus 5.5 reasoning expert,0.8050
+NCT05133531,Claude Opus 5.5 zero shot,0.8200
+NCT05133531,GPT 6.1 Sol zero shot,0.8200
+NCT05133531,Claude Fable 5.2 reasoning expert,0.8000
+NCT06959225,GPT 5 reasoning expert,0.3350
+NCT06959225,Claude Opus 5.5 reasoning expert,0.6600
+NCT06959225,Claude Opus 5.5 zero shot,0.6400
+NCT06959225,GPT 6.1 Sol zero shot,0.8000
+NCT06959225,Claude Fable 5.2 reasoning expert,0.6200
+NCT06958211,GPT 5 reasoning expert,0.4100
+NCT06958211,Claude Opus 5.5 reasoning expert,0.6500
+NCT06958211,Claude Opus 5.5 zero shot,0.6800
+NCT06958211,GPT 6.1 Sol zero shot,0.7700
+NCT06958211,Claude Fable 5.2 reasoning expert,0.6350
+NCT06730347,GPT 5 reasoning expert,0.2762
+NCT06730347,Claude Opus 5.5 reasoning expert,0.2800
+NCT06730347,Claude Opus 5.5 zero shot,0.5500
+NCT06730347,GPT 6.1 Sol zero shot,0.4000
+NCT06730347,Claude Fable 5.2 reasoning expert,0.1500
+NCT05653349,GPT 5 reasoning expert,0.4625
+NCT05653349,Claude Opus 5.5 reasoning expert,0.7500
+NCT05653349,Claude Opus 5.5 zero shot,0.7000
+NCT05653349,GPT 6.1 Sol zero shot,0.7400
+NCT05653349,Claude Fable 5.2 reasoning expert,0.6350
+NCT04779320,GPT 5 reasoning expert,0.6412
+NCT04779320,Claude Opus 5.5 reasoning expert,0.5500
+NCT04779320,Claude Opus 5.5 zero shot,0.5700
+NCT04779320,GPT 6.1 Sol zero shot,0.6800
+NCT04779320,Claude Fable 5.2 reasoning expert,0.7450
+NCT07717346,GPT 5 reasoning expert,0.5962
+NCT07717346,Claude Opus 5.5 reasoning expert,0.7750
+NCT07717346,Claude Opus 5.5 zero shot,0.8800
+NCT07717346,GPT 6.1 Sol zero shot,0.8500
+NCT07717346,Claude Fable 5.2 reasoning expert,0.8900
+NCT07216482,GPT 5 reasoning expert,0.7775
+NCT07216482,Claude Opus 5.5 reasoning expert,0.9750
+NCT07216482,Claude Opus 5.5 zero shot,0.9800
+NCT07216482,GPT 6.1 Sol zero shot,0.9800
+NCT07216482,Claude Fable 5.2 reasoning expert,0.9550
+NCT06843590,GPT 5 reasoning expert,0.4200
+NCT06843590,Claude Opus 5.5 reasoning expert,0.7600
+NCT06843590,Claude Opus 5.5 zero shot,0.7000
+NCT06843590,GPT 6.1 Sol zero shot,0.7000
+NCT06843590,Claude Fable 5.2 reasoning expert,0.5900
+NCT07176390,GPT 5 reasoning expert,0.3000
+NCT07176390,Claude Opus 5.5 reasoning expert,0.3850
+NCT07176390,Claude Opus 5.5 zero shot,0.5200
+NCT07176390,GPT 6.1 Sol zero shot,0.5800
+NCT07176390,Claude Fable 5.2 reasoning expert,0.3450
+NCT05889182,GPT 5 reasoning expert,0.5538
+NCT05889182,Claude Opus 5.5 reasoning expert,0.8400
+NCT05889182,Claude Opus 5.5 zero shot,0.8000
+NCT05889182,GPT 6.1 Sol zero shot,0.8200
+NCT05889182,Claude Fable 5.2 reasoning expert,0.7600
+NCT05702034,GPT 5 reasoning expert,0.2112
+NCT05702034,Claude Opus 5.5 reasoning expert,0.7500
+NCT05702034,Claude Opus 5.5 zero shot,0.6000
+NCT05702034,GPT 6.1 Sol zero shot,0.7200
+NCT05702034,Claude Fable 5.2 reasoning expert,0.6350
+NCT05704829,GPT 5 reasoning expert,0.4288
+NCT05704829,Claude Opus 5.5 reasoning expert,0.6350
+NCT05704829,Claude Opus 5.5 zero shot,0.5000
+NCT05704829,GPT 6.1 Sol zero shot,0.3800
+NCT05704829,Claude Fable 5.2 reasoning expert,0.1200
+NCT06874621,GPT 5 reasoning expert,0.5975
+NCT06874621,Claude Opus 5.5 reasoning expert,0.7100
+NCT06874621,Claude Opus 5.5 zero shot,0.7500
+NCT06874621,GPT 6.1 Sol zero shot,0.8400
+NCT06874621,Claude Fable 5.2 reasoning expert,0.8900
+NCT06537999,GPT 5 reasoning expert,0.7975
+NCT06537999,Claude Opus 5.5 reasoning expert,0.7750
+NCT06537999,Claude Opus 5.5 zero shot,0.8200
+NCT06537999,GPT 6.1 Sol zero shot,0.8900
+NCT06537999,Claude Fable 5.2 reasoning expert,0.8900
+NCT06310291,GPT 5 reasoning expert,0.5125
+NCT06310291,Claude Opus 5.5 reasoning expert,0.7300
+NCT06310291,Claude Opus 5.5 zero shot,0.8500
+NCT06310291,GPT 6.1 Sol zero shot,0.8100
+NCT06310291,Claude Fable 5.2 reasoning expert,0.8600
+NCT05548296,GPT 5 reasoning expert,0.3850
+NCT05548296,Claude Opus 5.5 reasoning expert,0.5700
+NCT05548296,Claude Opus 5.5 zero shot,0.7000
+NCT05548296,GPT 6.1 Sol zero shot,0.7000
+NCT05548296,Claude Fable 5.2 reasoning expert,0.4800
 NCT05201638,GPT 5 reasoning expert,0.6412
 NCT05201638,Claude Opus 5.5 reasoning expert,0.7400
 NCT05201638,Claude Opus 5.5 zero shot,0.7500
